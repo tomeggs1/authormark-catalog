@@ -12,6 +12,7 @@ Published at https://tomeggs1.github.io/authormark-catalog/
 ## Layout
 
 ```
+index.html               placeholder page for anyone who visits the site's root address
 manifest.json            the manifest: catalog version, and a hash for each author file
 manifest.sig             signature over the exact bytes of manifest.json
 authors/<author-id>.json one file per author
