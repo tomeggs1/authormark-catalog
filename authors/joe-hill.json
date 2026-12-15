@@ -1,0 +1,511 @@
+{
+  "id": "joe-hill",
+  "name": "Joe Hill",
+  "books": [
+    {
+      "id": "joe-hill.20th-century-ghosts-2007",
+      "title": "20th Century Ghosts",
+      "year": 2007,
+      "coAuthors": [],
+      "kind": "collection",
+      "editions": [
+        {
+          "id": "joe-hill.20th-century-ghosts-2007.9780061147975",
+          "format": "hardcover",
+          "publisher": "William Morrow",
+          "year": 2007,
+          "isbn13": "9780061147975",
+          "label": "First edition",
+          "cover": "covers/joe-hill.20th-century-ghosts-2007.9780061147975.jpg"
+        },
+        {
+          "id": "joe-hill.20th-century-ghosts-2007.ebook",
+          "format": "ebook",
+          "year": 2007
+        },
+        {
+          "id": "joe-hill.20th-century-ghosts-2007.9780061147982",
+          "format": "tradePaperback",
+          "publisher": "William Morrow Paperbacks",
+          "year": 2008,
+          "isbn13": "9780061147982",
+          "cover": "covers/joe-hill.20th-century-ghosts-2007.9780061147982.jpg"
+        }
+      ]
+    },
+    {
+      "id": "joe-hill.heart-shaped-box-2007",
+      "title": "Heart-Shaped Box",
+      "year": 2007,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "joe-hill.heart-shaped-box-2007.9780061147937",
+          "format": "hardcover",
+          "publisher": "William Morrow",
+          "year": 2007,
+          "isbn13": "9780061147937",
+          "label": "First edition",
+          "cover": "covers/joe-hill.heart-shaped-box-2007.9780061147937.jpg"
+        },
+        {
+          "id": "joe-hill.heart-shaped-box-2007.ebook",
+          "format": "ebook",
+          "year": 2010
+        },
+        {
+          "id": "joe-hill.heart-shaped-box-2007.audiobook",
+          "format": "audiobook",
+          "year": 2007
+        },
+        {
+          "id": "joe-hill.heart-shaped-box-2007.9780061147944",
+          "format": "tradePaperback",
+          "publisher": "Harper",
+          "year": 2008,
+          "isbn13": "9780061147944",
+          "cover": "covers/joe-hill.heart-shaped-box-2007.9780061147944.jpg"
+        }
+      ]
+    },
+    {
+      "id": "joe-hill.horns-2010",
+      "title": "Horns",
+      "year": 2010,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "joe-hill.horns-2010.9780061147951",
+          "format": "hardcover",
+          "publisher": "William Morrow",
+          "year": 2010,
+          "isbn13": "9780061147951",
+          "label": "First edition",
+          "cover": "covers/joe-hill.horns-2010.9780061147951.jpg"
+        },
+        {
+          "id": "joe-hill.horns-2010.ebook",
+          "format": "ebook",
+          "year": 2010
+        },
+        {
+          "id": "joe-hill.horns-2010.audiobook",
+          "format": "audiobook",
+          "year": 2010
+        },
+        {
+          "id": "joe-hill.horns-2010.9780061147968",
+          "format": "tradePaperback",
+          "publisher": "William Morrow Paperbacks",
+          "year": 2011,
+          "isbn13": "9780061147968",
+          "cover": "covers/joe-hill.horns-2010.9780061147968.jpg"
+        }
+      ]
+    },
+    {
+      "id": "joe-hill.nos4a2-2013",
+      "title": "NOS4A2",
+      "year": 2013,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "joe-hill.nos4a2-2013.9780062200570",
+          "format": "hardcover",
+          "publisher": "William Morrow",
+          "year": 2013,
+          "isbn13": "9780062200570",
+          "label": "First edition",
+          "cover": "covers/joe-hill.nos4a2-2013.9780062200570.jpg"
+        },
+        {
+          "id": "joe-hill.nos4a2-2013.ebook",
+          "format": "ebook",
+          "year": 2013
+        },
+        {
+          "id": "joe-hill.nos4a2-2013.audiobook",
+          "format": "audiobook",
+          "year": 2013
+        },
+        {
+          "id": "joe-hill.nos4a2-2013.9780062935045",
+          "format": "tradePaperback",
+          "publisher": "William Morrow Paperbacks",
+          "year": 2019,
+          "isbn13": "9780062935045",
+          "label": "TV tie-in",
+          "cover": "covers/joe-hill.nos4a2-2013.9780062935045.jpg"
+        }
+      ]
+    },
+    {
+      "id": "joe-hill.the-fireman-2016",
+      "title": "The Fireman",
+      "year": 2016,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "joe-hill.the-fireman-2016.9780062200631",
+          "format": "hardcover",
+          "publisher": "William Morrow",
+          "year": 2016,
+          "isbn13": "9780062200631",
+          "label": "First edition",
+          "cover": "covers/joe-hill.the-fireman-2016.9780062200631.jpg"
+        },
+        {
+          "id": "joe-hill.the-fireman-2016.ebook",
+          "format": "ebook",
+          "year": 2016
+        },
+        {
+          "id": "joe-hill.the-fireman-2016.audiobook",
+          "format": "audiobook",
+          "year": 2016
+        },
+        {
+          "id": "joe-hill.the-fireman-2016.9780062200648",
+          "format": "tradePaperback",
+          "publisher": "William Morrow Paperbacks",
+          "year": 2017,
+          "isbn13": "9780062200648",
+          "cover": "covers/joe-hill.the-fireman-2016.9780062200648.jpg"
+        }
+      ]
+    },
+    {
+      "id": "joe-hill.strange-weather-2017",
+      "title": "Strange Weather",
+      "year": 2017,
+      "coAuthors": [],
+      "kind": "collection",
+      "editions": [
+        {
+          "id": "joe-hill.strange-weather-2017.9780062663115",
+          "format": "hardcover",
+          "publisher": "William Morrow",
+          "year": 2017,
+          "isbn13": "9780062663115",
+          "label": "First edition",
+          "cover": "covers/joe-hill.strange-weather-2017.9780062663115.jpg"
+        },
+        {
+          "id": "joe-hill.strange-weather-2017.ebook",
+          "format": "ebook",
+          "year": 2017
+        },
+        {
+          "id": "joe-hill.strange-weather-2017.audiobook",
+          "format": "audiobook",
+          "year": 2017
+        }
+      ]
+    },
+    {
+      "id": "joe-hill.full-throttle-2019",
+      "title": "Full Throttle",
+      "year": 2019,
+      "coAuthors": [],
+      "kind": "collection",
+      "editions": [
+        {
+          "id": "joe-hill.full-throttle-2019.9780062200679",
+          "format": "hardcover",
+          "publisher": "William Morrow",
+          "year": 2019,
+          "isbn13": "9780062200679",
+          "label": "First edition",
+          "cover": "covers/joe-hill.full-throttle-2019.9780062200679.jpg"
+        },
+        {
+          "id": "joe-hill.full-throttle-2019.ebook",
+          "format": "ebook",
+          "year": 2019
+        },
+        {
+          "id": "joe-hill.full-throttle-2019.audiobook",
+          "format": "audiobook",
+          "year": 2019
+        },
+        {
+          "id": "joe-hill.full-throttle-2019.9780062200693",
+          "format": "tradePaperback",
+          "publisher": "William Morrow Paperbacks",
+          "year": 2020,
+          "isbn13": "9780062200693",
+          "label": "Film tie-in",
+          "cover": "covers/joe-hill.full-throttle-2019.9780062200693.jpg"
+        }
+      ]
+    },
+    {
+      "id": "joe-hill.king-sorrow-2025",
+      "title": "King Sorrow",
+      "year": 2025,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "joe-hill.king-sorrow-2025.9780062200600",
+          "format": "hardcover",
+          "publisher": "William Morrow",
+          "year": 2025,
+          "isbn13": "9780062200600",
+          "label": "First edition",
+          "cover": "covers/joe-hill.king-sorrow-2025.9780062200600.jpg"
+        },
+        {
+          "id": "joe-hill.king-sorrow-2025.ebook",
+          "format": "ebook",
+          "year": 2025
+        },
+        {
+          "id": "joe-hill.king-sorrow-2025.audiobook",
+          "format": "audiobook",
+          "year": 2025
+        }
+      ]
+    }
+  ],
+  "adaptations": [
+    {
+      "id": "joe-hill.adaptation.horns-2013",
+      "title": "Horns",
+      "year": 2013,
+      "kind": "film",
+      "sources": [{ "bookID": "joe-hill.horns-2010", "storyID": "joe-hill.story.horns" }]
+    },
+    {
+      "id": "joe-hill.adaptation.nos4a2-2019",
+      "title": "NOS4A2",
+      "year": 2019,
+      "kind": "series",
+      "sources": [{ "bookID": "joe-hill.nos4a2-2013", "storyID": "joe-hill.story.nos4a2" }]
+    },
+    {
+      "id": "joe-hill.adaptation.in-the-tall-grass-2019",
+      "title": "In the Tall Grass",
+      "year": 2019,
+      "kind": "film",
+      "sources": [{ "bookID": "joe-hill.full-throttle-2019", "story": "In the Tall Grass", "storyID": "joe-hill.story.in-the-tall-grass" }]
+    },
+    {
+      "id": "joe-hill.adaptation.the-black-phone-2021",
+      "title": "The Black Phone",
+      "year": 2021,
+      "kind": "film",
+      "sources": [{ "bookID": "joe-hill.20th-century-ghosts-2007", "story": "The Black Phone", "storyID": "joe-hill.story.the-black-phone" }]
+    },
+    {
+      "id": "joe-hill.adaptation.black-phone-2-2025",
+      "title": "Black Phone 2",
+      "year": 2025,
+      "kind": "film",
+      "sources": [{ "bookID": "joe-hill.20th-century-ghosts-2007", "story": "The Black Phone", "storyID": "joe-hill.story.the-black-phone" }]
+    }
+  ],
+  "stories": [
+    {
+      "id": "joe-hill.story.best-new-horror",
+      "title": "Best New Horror",
+      "appearances": [{ "bookID": "joe-hill.20th-century-ghosts-2007", "position": 1 }]
+    },
+    {
+      "id": "joe-hill.story.20th-century-ghost",
+      "title": "20th Century Ghost",
+      "appearances": [{ "bookID": "joe-hill.20th-century-ghosts-2007", "position": 2 }]
+    },
+    {
+      "id": "joe-hill.story.pop-art",
+      "title": "Pop Art",
+      "appearances": [{ "bookID": "joe-hill.20th-century-ghosts-2007", "position": 3 }]
+    },
+    {
+      "id": "joe-hill.story.you-will-hear-the-locusts-sing",
+      "title": "You Will Hear the Locusts Sing",
+      "appearances": [{ "bookID": "joe-hill.20th-century-ghosts-2007", "position": 4 }]
+    },
+    {
+      "id": "joe-hill.story.abrahams-boys",
+      "title": "Abraham’s Boys",
+      "appearances": [{ "bookID": "joe-hill.20th-century-ghosts-2007", "position": 5 }]
+    },
+    {
+      "id": "joe-hill.story.better-than-home",
+      "title": "Better Than Home",
+      "appearances": [{ "bookID": "joe-hill.20th-century-ghosts-2007", "position": 6 }]
+    },
+    {
+      "id": "joe-hill.story.the-black-phone",
+      "title": "The Black Phone",
+      "appearances": [{ "bookID": "joe-hill.20th-century-ghosts-2007", "position": 7 }]
+    },
+    {
+      "id": "joe-hill.story.in-the-rundown",
+      "title": "In the Rundown",
+      "appearances": [{ "bookID": "joe-hill.20th-century-ghosts-2007", "position": 8 }]
+    },
+    {
+      "id": "joe-hill.story.the-widows-breakfast",
+      "title": "The Widow’s Breakfast",
+      "appearances": [{ "bookID": "joe-hill.20th-century-ghosts-2007", "position": 9 }]
+    },
+    {
+      "id": "joe-hill.story.dead-wood",
+      "title": "Dead-Wood",
+      "appearances": [{ "bookID": "joe-hill.20th-century-ghosts-2007", "position": 10 }]
+    },
+    {
+      "id": "joe-hill.story.the-cape",
+      "title": "The Cape",
+      "appearances": [{ "bookID": "joe-hill.20th-century-ghosts-2007", "position": 11 }]
+    },
+    {
+      "id": "joe-hill.story.last-breath",
+      "title": "Last Breath",
+      "appearances": [{ "bookID": "joe-hill.20th-century-ghosts-2007", "position": 12 }]
+    },
+    {
+      "id": "joe-hill.story.scheherazades-typewriter",
+      "title": "Scheherazade’s Typewriter",
+      "appearances": [{ "bookID": "joe-hill.20th-century-ghosts-2007", "position": 13 }]
+    },
+    {
+      "id": "joe-hill.story.bobby-conroy-comes-back-from-the-dead",
+      "title": "Bobby Conroy Comes Back from the Dead",
+      "appearances": [{ "bookID": "joe-hill.20th-century-ghosts-2007", "position": 14 }]
+    },
+    {
+      "id": "joe-hill.story.my-fathers-mask",
+      "title": "My Father’s Mask",
+      "appearances": [{ "bookID": "joe-hill.20th-century-ghosts-2007", "position": 15 }]
+    },
+    {
+      "id": "joe-hill.story.voluntary-committal",
+      "title": "Voluntary Committal",
+      "appearances": [{ "bookID": "joe-hill.20th-century-ghosts-2007", "position": 16 }]
+    },
+    {
+      "id": "joe-hill.story.snapshot",
+      "title": "Snapshot",
+      "appearances": [{ "bookID": "joe-hill.strange-weather-2017", "position": 1 }]
+    },
+    {
+      "id": "joe-hill.story.loaded",
+      "title": "Loaded",
+      "appearances": [{ "bookID": "joe-hill.strange-weather-2017", "position": 2 }]
+    },
+    {
+      "id": "joe-hill.story.aloft",
+      "title": "Aloft",
+      "appearances": [{ "bookID": "joe-hill.strange-weather-2017", "position": 3 }]
+    },
+    {
+      "id": "joe-hill.story.rain",
+      "title": "Rain",
+      "appearances": [{ "bookID": "joe-hill.strange-weather-2017", "position": 4 }]
+    },
+    {
+      "id": "joe-hill.story.throttle",
+      "title": "Throttle",
+      "coAuthors": ["Stephen King"],
+      "appearances": [{ "bookID": "joe-hill.full-throttle-2019", "position": 1 }]
+    },
+    {
+      "id": "joe-hill.story.dark-carousel",
+      "title": "Dark Carousel",
+      "appearances": [{ "bookID": "joe-hill.full-throttle-2019", "position": 2 }]
+    },
+    {
+      "id": "joe-hill.story.wolverton-station",
+      "title": "Wolverton Station",
+      "appearances": [{ "bookID": "joe-hill.full-throttle-2019", "position": 3 }]
+    },
+    {
+      "id": "joe-hill.story.by-the-silver-water-of-lake-champlain",
+      "title": "By the Silver Water of Lake Champlain",
+      "appearances": [{ "bookID": "joe-hill.full-throttle-2019", "position": 4 }]
+    },
+    {
+      "id": "joe-hill.story.faun",
+      "title": "Faun",
+      "appearances": [{ "bookID": "joe-hill.full-throttle-2019", "position": 5 }]
+    },
+    {
+      "id": "joe-hill.story.late-returns",
+      "title": "Late Returns",
+      "appearances": [{ "bookID": "joe-hill.full-throttle-2019", "position": 6 }]
+    },
+    {
+      "id": "joe-hill.story.all-i-care-about-is-you",
+      "title": "All I Care About Is You",
+      "appearances": [{ "bookID": "joe-hill.full-throttle-2019", "position": 7 }]
+    },
+    {
+      "id": "joe-hill.story.thumbprint",
+      "title": "Thumbprint",
+      "appearances": [{ "bookID": "joe-hill.full-throttle-2019", "position": 8 }]
+    },
+    {
+      "id": "joe-hill.story.the-devil-on-the-staircase",
+      "title": "The Devil on the Staircase",
+      "appearances": [{ "bookID": "joe-hill.full-throttle-2019", "position": 9 }]
+    },
+    {
+      "id": "joe-hill.story.twittering-from-the-circus-of-the-dead",
+      "title": "Twittering from the Circus of the Dead",
+      "appearances": [{ "bookID": "joe-hill.full-throttle-2019", "position": 10 }]
+    },
+    {
+      "id": "joe-hill.story.mums",
+      "title": "Mums",
+      "appearances": [{ "bookID": "joe-hill.full-throttle-2019", "position": 11 }]
+    },
+    {
+      "id": "joe-hill.story.in-the-tall-grass",
+      "title": "In the Tall Grass",
+      "coAuthors": ["Stephen King"],
+      "appearances": [{ "bookID": "joe-hill.full-throttle-2019", "position": 12 }]
+    },
+    {
+      "id": "joe-hill.story.you-are-released",
+      "title": "You Are Released",
+      "appearances": [{ "bookID": "joe-hill.full-throttle-2019", "position": 13 }]
+    },
+    {
+      "id": "joe-hill.story.heart-shaped-box",
+      "title": "Heart-Shaped Box",
+      "year": 2007,
+      "appearances": [{ "bookID": "joe-hill.heart-shaped-box-2007", "position": 1 }]
+    },
+    {
+      "id": "joe-hill.story.horns",
+      "title": "Horns",
+      "year": 2010,
+      "appearances": [{ "bookID": "joe-hill.horns-2010", "position": 1 }]
+    },
+    {
+      "id": "joe-hill.story.nos4a2",
+      "title": "NOS4A2",
+      "year": 2013,
+      "appearances": [{ "bookID": "joe-hill.nos4a2-2013", "position": 1 }]
+    },
+    {
+      "id": "joe-hill.story.the-fireman",
+      "title": "The Fireman",
+      "year": 2016,
+      "appearances": [{ "bookID": "joe-hill.the-fireman-2016", "position": 1 }]
+    },
+    {
+      "id": "joe-hill.story.king-sorrow",
+      "title": "King Sorrow",
+      "year": 2025,
+      "appearances": [{ "bookID": "joe-hill.king-sorrow-2025", "position": 1 }]
+    }
+  ]
+}

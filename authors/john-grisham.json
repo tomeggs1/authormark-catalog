@@ -1,0 +1,3646 @@
+{
+  "id": "john-grisham",
+  "name": "John Grisham",
+  "books": [
+    {
+      "id": "john-grisham.a-time-to-kill-1989",
+      "title": "A Time to Kill",
+      "year": 1989,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Jake Brigance",
+      "editions": [
+        {
+          "id": "john-grisham.a-time-to-kill-1989.9780922066728",
+          "format": "hardcover",
+          "publisher": "Wynwood Press",
+          "year": 1989,
+          "isbn13": "9780922066728",
+          "label": "First edition",
+          "cover": "covers/john-grisham.a-time-to-kill-1989.9780922066728.jpg"
+        },
+        {
+          "id": "john-grisham.a-time-to-kill-1989.9780440211723",
+          "format": "massMarketPaperback",
+          "publisher": "Island Books",
+          "year": 1992,
+          "isbn13": "9780440211723",
+          "cover": "covers/john-grisham.a-time-to-kill-1989.9780440211723.jpg"
+        },
+        {
+          "id": "john-grisham.a-time-to-kill-1989.audiobook",
+          "format": "audiobook",
+          "year": 1992,
+          "cover": "covers/john-grisham.a-time-to-kill-1989.audiobook.jpg"
+        },
+        {
+          "id": "john-grisham.a-time-to-kill-1989.9780385470810",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 1993,
+          "isbn13": "9780385470810",
+          "cover": "covers/john-grisham.a-time-to-kill-1989.9780385470810.jpg"
+        },
+        {
+          "id": "john-grisham.a-time-to-kill-1989.9780385470780",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 1993,
+          "isbn13": "9780385470780",
+          "label": "Large print",
+          "cover": "covers/john-grisham.a-time-to-kill-1989.9780385470780.jpg"
+        },
+        {
+          "id": "john-grisham.a-time-to-kill-1989.9780816155903",
+          "format": "hardcover",
+          "publisher": "G.K. Hall",
+          "year": 1993,
+          "isbn13": "9780816155903",
+          "label": "Large print"
+        },
+        {
+          "id": "john-grisham.a-time-to-kill-1989.9780385471121",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 1993,
+          "isbn13": "9780385471121",
+          "label": "Limited edition",
+          "cover": "covers/john-grisham.a-time-to-kill-1989.9780385471121.jpg"
+        },
+        {
+          "id": "john-grisham.a-time-to-kill-1989.9780440211723-2",
+          "format": "massMarketPaperback",
+          "publisher": "Island Books",
+          "year": 1995,
+          "isbn13": "9780440211723",
+          "label": "Movie tie-in",
+          "cover": "covers/john-grisham.a-time-to-kill-1989.9780440211723-2.jpg"
+        },
+        {
+          "id": "john-grisham.a-time-to-kill-1989.9780385338608",
+          "format": "tradePaperback",
+          "publisher": "Delta Trade Paperbacks",
+          "year": 2004,
+          "isbn13": "9780385338608",
+          "cover": "covers/john-grisham.a-time-to-kill-1989.9780385338608.jpg"
+        },
+        {
+          "id": "john-grisham.a-time-to-kill-1989.9780375433504",
+          "format": "hardcover",
+          "publisher": "Random House Large Print",
+          "year": 2004,
+          "isbn13": "9780375433504",
+          "label": "Large print",
+          "cover": "covers/john-grisham.a-time-to-kill-1989.9780375433504.jpg"
+        },
+        {
+          "id": "john-grisham.a-time-to-kill-1989.9780440245919",
+          "format": "massMarketPaperback",
+          "publisher": "Dell",
+          "year": 2009,
+          "isbn13": "9780440245919",
+          "label": "Anniversary edition",
+          "cover": "covers/john-grisham.a-time-to-kill-1989.9780440245919.jpg"
+        },
+        {
+          "id": "john-grisham.a-time-to-kill-1989.ebook",
+          "format": "ebook",
+          "year": 2010,
+          "cover": "covers/john-grisham.a-time-to-kill-1989.ebook.jpg"
+        },
+        {
+          "id": "john-grisham.a-time-to-kill-1989.9780804121156",
+          "format": "tradePaperback",
+          "publisher": "Random House Large Print",
+          "year": 2012,
+          "isbn13": "9780804121156",
+          "label": "Large print",
+          "cover": "covers/john-grisham.a-time-to-kill-1989.9780804121156.jpg"
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.the-firm-1991",
+      "title": "The Firm",
+      "year": 1991,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "The Firm",
+      "editions": [
+        {
+          "id": "john-grisham.the-firm-1991.9780385416344",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 1991,
+          "isbn13": "9780385416344",
+          "label": "First edition",
+          "cover": "covers/john-grisham.the-firm-1991.9780385416344.jpg"
+        },
+        {
+          "id": "john-grisham.the-firm-1991.audiobook",
+          "format": "audiobook",
+          "year": 1991,
+          "cover": "covers/john-grisham.the-firm-1991.audiobook.jpg"
+        },
+        {
+          "id": "john-grisham.the-firm-1991.9780440211457",
+          "format": "massMarketPaperback",
+          "publisher": "Island Books",
+          "year": 1992,
+          "isbn13": "9780440211457",
+          "cover": "covers/john-grisham.the-firm-1991.9780440211457.jpg"
+        },
+        {
+          "id": "john-grisham.the-firm-1991.9780816153206",
+          "format": "hardcover",
+          "publisher": "G.K. Hall & Co.",
+          "year": 1992,
+          "isbn13": "9780816153206",
+          "label": "Large print",
+          "cover": "covers/john-grisham.the-firm-1991.9780816153206.jpg"
+        },
+        {
+          "id": "john-grisham.the-firm-1991.9780440211457-2",
+          "format": "massMarketPaperback",
+          "publisher": "Island Books",
+          "year": 1993,
+          "isbn13": "9780440211457",
+          "label": "Movie tie-in",
+          "cover": "covers/john-grisham.the-firm-1991.9780440211457-2.jpg"
+        },
+        {
+          "id": "john-grisham.the-firm-1991.9780385470476",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 1993,
+          "isbn13": "9780385470476",
+          "label": "Limited edition"
+        },
+        {
+          "id": "john-grisham.the-firm-1991.9780385319058",
+          "format": "tradePaperback",
+          "publisher": "Delta",
+          "year": 1997,
+          "isbn13": "9780385319058",
+          "cover": "covers/john-grisham.the-firm-1991.9780385319058.jpg"
+        },
+        {
+          "id": "john-grisham.the-firm-1991.9780375433467",
+          "format": "hardcover",
+          "publisher": "Random House Large Print",
+          "year": 2004,
+          "isbn13": "9780375433467",
+          "label": "Large print",
+          "cover": "covers/john-grisham.the-firm-1991.9780375433467.jpg"
+        },
+        {
+          "id": "john-grisham.the-firm-1991.9780440245926",
+          "format": "massMarketPaperback",
+          "publisher": "Dell",
+          "year": 2009,
+          "isbn13": "9780440245926",
+          "cover": "covers/john-grisham.the-firm-1991.9780440245926.jpg"
+        },
+        {
+          "id": "john-grisham.the-firm-1991.ebook",
+          "format": "ebook",
+          "year": 2010,
+          "cover": "covers/john-grisham.the-firm-1991.ebook.jpg"
+        },
+        {
+          "id": "john-grisham.the-firm-1991.9780345534965",
+          "format": "tradePaperback",
+          "publisher": "Bantam Books Trade Paperbacks",
+          "year": 2012,
+          "isbn13": "9780345534965",
+          "label": "Movie tie-in",
+          "cover": "covers/john-grisham.the-firm-1991.9780345534965.jpg"
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.the-pelican-brief-1992",
+      "title": "The Pelican Brief",
+      "year": 1992,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "john-grisham.the-pelican-brief-1992.9780385421980",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 1992,
+          "isbn13": "9780385421980",
+          "label": "First edition",
+          "cover": "covers/john-grisham.the-pelican-brief-1992.9780385421980.jpg"
+        },
+        {
+          "id": "john-grisham.the-pelican-brief-1992.ebook",
+          "format": "ebook",
+          "year": 1992,
+          "cover": "covers/john-grisham.the-pelican-brief-1992.ebook.jpg"
+        },
+        {
+          "id": "john-grisham.the-pelican-brief-1992.9780385423540",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 1992,
+          "isbn13": "9780385423540",
+          "label": "Large print",
+          "cover": "covers/john-grisham.the-pelican-brief-1992.9780385423540.jpg"
+        },
+        {
+          "id": "john-grisham.the-pelican-brief-1992.audiobook",
+          "format": "audiobook",
+          "year": 1992,
+          "cover": "covers/john-grisham.the-pelican-brief-1992.audiobook.jpg"
+        },
+        {
+          "id": "john-grisham.the-pelican-brief-1992.9780440214045",
+          "format": "massMarketPaperback",
+          "publisher": "Island Books",
+          "year": 1993,
+          "isbn13": "9780440214045",
+          "cover": "covers/john-grisham.the-pelican-brief-1992.9780440214045.jpg"
+        },
+        {
+          "id": "john-grisham.the-pelican-brief-1992.9780385470483",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 1993,
+          "isbn13": "9780385470483",
+          "label": "Limited edition"
+        },
+        {
+          "id": "john-grisham.the-pelican-brief-1992.9780375433481",
+          "format": "hardcover",
+          "publisher": "Random House Large Print",
+          "year": 2004,
+          "isbn13": "9780375433481",
+          "label": "Large print",
+          "cover": "covers/john-grisham.the-pelican-brief-1992.9780375433481.jpg"
+        },
+        {
+          "id": "john-grisham.the-pelican-brief-1992.9780385339704",
+          "format": "tradePaperback",
+          "publisher": "Delta",
+          "year": 2006,
+          "isbn13": "9780385339704",
+          "cover": "covers/john-grisham.the-pelican-brief-1992.9780385339704.jpg"
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.the-client-1993",
+      "title": "The Client",
+      "year": 1993,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "john-grisham.the-client-1993.9780385424714",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 1993,
+          "isbn13": "9780385424714",
+          "label": "First edition",
+          "cover": "covers/john-grisham.the-client-1993.9780385424714.jpg"
+        },
+        {
+          "id": "john-grisham.the-client-1993.audiobook",
+          "format": "audiobook",
+          "year": 1993,
+          "cover": "covers/john-grisham.the-client-1993.audiobook.jpg"
+        },
+        {
+          "id": "john-grisham.the-client-1993.9780440213529",
+          "format": "massMarketPaperback",
+          "publisher": "Island Books",
+          "year": 1994,
+          "isbn13": "9780440213529",
+          "cover": "covers/john-grisham.the-client-1993.9780440213529.jpg"
+        },
+        {
+          "id": "john-grisham.the-client-1993.9780375433498",
+          "format": "hardcover",
+          "publisher": "Random House Large Print",
+          "year": 2004,
+          "isbn13": "9780375433498",
+          "label": "Large print",
+          "cover": "covers/john-grisham.the-client-1993.9780375433498.jpg"
+        },
+        {
+          "id": "john-grisham.the-client-1993.9780385339087",
+          "format": "tradePaperback",
+          "publisher": "Bantam Dell",
+          "year": 2005,
+          "isbn13": "9780385339087",
+          "cover": "covers/john-grisham.the-client-1993.9780385339087.jpg"
+        },
+        {
+          "id": "john-grisham.the-client-1993.ebook",
+          "format": "ebook",
+          "year": 2010,
+          "cover": "covers/john-grisham.the-client-1993.ebook.jpg"
+        },
+        {
+          "id": "john-grisham.the-client-1993.9780345531926",
+          "format": "massMarketPaperback",
+          "publisher": "Dell",
+          "year": 2012,
+          "isbn13": "9780345531926",
+          "cover": "covers/john-grisham.the-client-1993.9780345531926.jpg"
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.the-chamber-1994",
+      "title": "The Chamber",
+      "year": 1994,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "john-grisham.the-chamber-1994.9780385424721",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 1994,
+          "isbn13": "9780385424721",
+          "label": "First edition",
+          "cover": "covers/john-grisham.the-chamber-1994.9780385424721.jpg"
+        },
+        {
+          "id": "john-grisham.the-chamber-1994.audiobook",
+          "format": "audiobook",
+          "year": 1994,
+          "cover": "covers/john-grisham.the-chamber-1994.audiobook.jpg"
+        },
+        {
+          "id": "john-grisham.the-chamber-1994.9780385474399",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 1994,
+          "isbn13": "9780385474399",
+          "label": "Large print",
+          "cover": "covers/john-grisham.the-chamber-1994.9780385474399.jpg"
+        },
+        {
+          "id": "john-grisham.the-chamber-1994.9780440220602",
+          "format": "massMarketPaperback",
+          "publisher": "Island Books",
+          "year": 1995,
+          "isbn13": "9780440220602",
+          "cover": "covers/john-grisham.the-chamber-1994.9780440220602.jpg"
+        },
+        {
+          "id": "john-grisham.the-chamber-1994.9780440220602-2",
+          "format": "massMarketPaperback",
+          "publisher": "Island Books",
+          "year": 1995,
+          "isbn13": "9780440220602",
+          "label": "Movie tie-in",
+          "cover": "covers/john-grisham.the-chamber-1994.9780440220602-2.jpg"
+        },
+        {
+          "id": "john-grisham.the-chamber-1994.9780375433511",
+          "format": "hardcover",
+          "publisher": "Random House Large Print",
+          "year": 2005,
+          "isbn13": "9780375433511",
+          "label": "Large print",
+          "cover": "covers/john-grisham.the-chamber-1994.9780375433511.jpg"
+        },
+        {
+          "id": "john-grisham.the-chamber-1994.9780385339667",
+          "format": "tradePaperback",
+          "publisher": "Delta Trade Paperbacks",
+          "year": 2006,
+          "isbn13": "9780385339667",
+          "cover": "covers/john-grisham.the-chamber-1994.9780385339667.jpg"
+        },
+        {
+          "id": "john-grisham.the-chamber-1994.ebook",
+          "format": "ebook",
+          "year": 2010,
+          "cover": "covers/john-grisham.the-chamber-1994.ebook.jpg"
+        },
+        {
+          "id": "john-grisham.the-chamber-1994.9780440245940",
+          "format": "massMarketPaperback",
+          "publisher": "Dell",
+          "year": 2012,
+          "isbn13": "9780440245940",
+          "cover": "covers/john-grisham.the-chamber-1994.9780440245940.jpg"
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.the-rainmaker-1995",
+      "title": "The Rainmaker",
+      "year": 1995,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "john-grisham.the-rainmaker-1995.9780440221654",
+          "format": "massMarketPaperback",
+          "publisher": "Island Books",
+          "year": 1995,
+          "isbn13": "9780440221654",
+          "cover": "covers/john-grisham.the-rainmaker-1995.9780440221654.jpg"
+        },
+        {
+          "id": "john-grisham.the-rainmaker-1995.9780385424738",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 1995,
+          "isbn13": "9780385424738",
+          "label": "First edition",
+          "cover": "covers/john-grisham.the-rainmaker-1995.9780385424738.jpg"
+        },
+        {
+          "id": "john-grisham.the-rainmaker-1995.audiobook",
+          "format": "audiobook",
+          "year": 1995,
+          "cover": "covers/john-grisham.the-rainmaker-1995.audiobook.jpg"
+        },
+        {
+          "id": "john-grisham.the-rainmaker-1995.9780385475136",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 1995,
+          "isbn13": "9780385475136",
+          "label": "Limited edition",
+          "cover": "covers/john-grisham.the-rainmaker-1995.9780385475136.jpg"
+        },
+        {
+          "id": "john-grisham.the-rainmaker-1995.9780385339605",
+          "format": "tradePaperback",
+          "publisher": "Delta Trade Paperbacks",
+          "year": 2005,
+          "isbn13": "9780385339605",
+          "cover": "covers/john-grisham.the-rainmaker-1995.9780385339605.jpg"
+        },
+        {
+          "id": "john-grisham.the-rainmaker-1995.9780375433528",
+          "format": "hardcover",
+          "publisher": "Random House Large Print",
+          "year": 2005,
+          "isbn13": "9780375433528",
+          "label": "Large print",
+          "cover": "covers/john-grisham.the-rainmaker-1995.9780375433528.jpg"
+        },
+        {
+          "id": "john-grisham.the-rainmaker-1995.ebook",
+          "format": "ebook",
+          "year": 2010
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.the-runaway-jury-1996",
+      "title": "The Runaway Jury",
+      "year": 1996,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "john-grisham.the-runaway-jury-1996.9780385472944",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 1996,
+          "isbn13": "9780385472944",
+          "label": "First edition",
+          "cover": "covers/john-grisham.the-runaway-jury-1996.9780385472944.jpg"
+        },
+        {
+          "id": "john-grisham.the-runaway-jury-1996.9780440221470",
+          "format": "massMarketPaperback",
+          "publisher": "Dell Publishing",
+          "year": 1996,
+          "isbn13": "9780440221470",
+          "cover": "covers/john-grisham.the-runaway-jury-1996.9780440221470.jpg"
+        },
+        {
+          "id": "john-grisham.the-runaway-jury-1996.audiobook",
+          "format": "audiobook",
+          "year": 1996,
+          "cover": "covers/john-grisham.the-runaway-jury-1996.audiobook.jpg"
+        },
+        {
+          "id": "john-grisham.the-runaway-jury-1996.OL24938561M",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 1996,
+          "label": "Book club"
+        },
+        {
+          "id": "john-grisham.the-runaway-jury-1996.9780385480154",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 1996,
+          "isbn13": "9780385480154",
+          "label": "Large print",
+          "cover": "covers/john-grisham.the-runaway-jury-1996.9780385480154.jpg"
+        },
+        {
+          "id": "john-grisham.the-runaway-jury-1996.9780375433443",
+          "format": "hardcover",
+          "publisher": "Random House Large Print",
+          "year": 2003,
+          "isbn13": "9780375433443",
+          "label": "Large print",
+          "cover": "covers/john-grisham.the-runaway-jury-1996.9780375433443.jpg"
+        },
+        {
+          "id": "john-grisham.the-runaway-jury-1996.9780385339698",
+          "format": "tradePaperback",
+          "publisher": "Delta",
+          "year": 2006,
+          "isbn13": "9780385339698",
+          "cover": "covers/john-grisham.the-runaway-jury-1996.9780385339698.jpg"
+        },
+        {
+          "id": "john-grisham.the-runaway-jury-1996.ebook",
+          "format": "ebook",
+          "year": 2010
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.the-partner-1997",
+      "title": "The Partner",
+      "year": 1997,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "john-grisham.the-partner-1997.9780385472951",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 1997,
+          "isbn13": "9780385472951",
+          "label": "First edition",
+          "cover": "covers/john-grisham.the-partner-1997.9780385472951.jpg"
+        },
+        {
+          "id": "john-grisham.the-partner-1997.9781568653143",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 1997,
+          "isbn13": "9781568653143",
+          "label": "Large print",
+          "cover": "covers/john-grisham.the-partner-1997.9781568653143.jpg"
+        },
+        {
+          "id": "john-grisham.the-partner-1997.9780385485920",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 1997,
+          "isbn13": "9780385485920",
+          "label": "Limited edition",
+          "cover": "covers/john-grisham.the-partner-1997.9780385485920.jpg"
+        },
+        {
+          "id": "john-grisham.the-partner-1997.audiobook",
+          "format": "audiobook",
+          "year": 1997,
+          "cover": "covers/john-grisham.the-partner-1997.audiobook.jpg"
+        },
+        {
+          "id": "john-grisham.the-partner-1997.9780440224761",
+          "format": "massMarketPaperback",
+          "publisher": "Island Books",
+          "year": 1998,
+          "isbn13": "9780440224761",
+          "cover": "covers/john-grisham.the-partner-1997.9780440224761.jpg"
+        },
+        {
+          "id": "john-grisham.the-partner-1997.9780385339100",
+          "format": "tradePaperback",
+          "publisher": "Delta",
+          "year": 2005,
+          "isbn13": "9780385339100",
+          "cover": "covers/john-grisham.the-partner-1997.9780385339100.jpg"
+        },
+        {
+          "id": "john-grisham.the-partner-1997.9780375433542",
+          "format": "hardcover",
+          "publisher": "Random House Large Print",
+          "year": 2005,
+          "isbn13": "9780375433542",
+          "label": "Large print",
+          "cover": "covers/john-grisham.the-partner-1997.9780375433542.jpg"
+        },
+        {
+          "id": "john-grisham.the-partner-1997.ebook",
+          "format": "ebook",
+          "year": 2010
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.legal-briefs-1998",
+      "title": "Legal Briefs",
+      "year": 1998,
+      "coAuthors": [],
+      "kind": "anthology",
+      "editions": [
+        {
+          "id": "john-grisham.legal-briefs-1998.9780385491389",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 1998,
+          "isbn13": "9780385491389",
+          "label": "First edition",
+          "cover": "covers/john-grisham.legal-briefs-1998.9780385491389.jpg"
+        },
+        {
+          "id": "john-grisham.legal-briefs-1998.9781568658612",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 1998,
+          "isbn13": "9781568658612",
+          "label": "Large print",
+          "cover": "covers/john-grisham.legal-briefs-1998.9781568658612.jpg"
+        },
+        {
+          "id": "john-grisham.legal-briefs-1998.audiobook",
+          "format": "audiobook",
+          "year": 1998,
+          "cover": "covers/john-grisham.legal-briefs-1998.audiobook.jpg"
+        },
+        {
+          "id": "john-grisham.legal-briefs-1998.9780440225713",
+          "format": "massMarketPaperback",
+          "publisher": "Dell",
+          "year": 1999,
+          "isbn13": "9780440225713",
+          "cover": "covers/john-grisham.legal-briefs-1998.9780440225713.jpg"
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.the-street-lawyer-1998",
+      "title": "The Street Lawyer",
+      "year": 1998,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "john-grisham.the-street-lawyer-1998.9780385490993",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 1998,
+          "isbn13": "9780385490993",
+          "label": "First edition",
+          "cover": "covers/john-grisham.the-street-lawyer-1998.9780385490993.jpg"
+        },
+        {
+          "id": "john-grisham.the-street-lawyer-1998.9781568656717",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 1998,
+          "isbn13": "9781568656717",
+          "label": "Large print",
+          "cover": "covers/john-grisham.the-street-lawyer-1998.9781568656717.jpg"
+        },
+        {
+          "id": "john-grisham.the-street-lawyer-1998.audiobook",
+          "format": "audiobook",
+          "year": 1998,
+          "cover": "covers/john-grisham.the-street-lawyer-1998.audiobook.jpg"
+        },
+        {
+          "id": "john-grisham.the-street-lawyer-1998.OL24238343M",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 1998,
+          "label": "Book club",
+          "cover": "covers/john-grisham.the-street-lawyer-1998.OL24238343M.jpg"
+        },
+        {
+          "id": "john-grisham.the-street-lawyer-1998.9780440225706",
+          "format": "massMarketPaperback",
+          "publisher": "Dell",
+          "year": 1999,
+          "isbn13": "9780440225706",
+          "cover": "covers/john-grisham.the-street-lawyer-1998.9780440225706.jpg"
+        },
+        {
+          "id": "john-grisham.the-street-lawyer-1998.9780375433474",
+          "format": "hardcover",
+          "publisher": "Random House Large Print",
+          "year": 2005,
+          "isbn13": "9780375433474",
+          "label": "Large print",
+          "cover": "covers/john-grisham.the-street-lawyer-1998.9780375433474.jpg"
+        },
+        {
+          "id": "john-grisham.the-street-lawyer-1998.9780385339094",
+          "format": "tradePaperback",
+          "publisher": "Delta",
+          "year": 2005,
+          "isbn13": "9780385339094",
+          "cover": "covers/john-grisham.the-street-lawyer-1998.9780385339094.jpg"
+        },
+        {
+          "id": "john-grisham.the-street-lawyer-1998.ebook",
+          "format": "ebook",
+          "year": 2010
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.the-testament-1999",
+      "title": "The Testament",
+      "year": 1999,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "john-grisham.the-testament-1999.9780385493802",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 1999,
+          "isbn13": "9780385493802",
+          "label": "First edition",
+          "cover": "covers/john-grisham.the-testament-1999.9780385493802.jpg"
+        },
+        {
+          "id": "john-grisham.the-testament-1999.9780440234746",
+          "format": "massMarketPaperback",
+          "publisher": "Island Books",
+          "year": 1999,
+          "isbn13": "9780440234746",
+          "cover": "covers/john-grisham.the-testament-1999.9780440234746.jpg"
+        },
+        {
+          "id": "john-grisham.the-testament-1999.audiobook",
+          "format": "audiobook",
+          "year": 1999,
+          "cover": "covers/john-grisham.the-testament-1999.audiobook.jpg"
+        },
+        {
+          "id": "john-grisham.the-testament-1999.9780385493819",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 1999,
+          "isbn13": "9780385493819",
+          "label": "Large print",
+          "cover": "covers/john-grisham.the-testament-1999.9780385493819.jpg"
+        },
+        {
+          "id": "john-grisham.the-testament-1999.9780375433535",
+          "format": "hardcover",
+          "publisher": "Random House Large Print",
+          "year": 2005,
+          "isbn13": "9780375433535",
+          "label": "Large print",
+          "cover": "covers/john-grisham.the-testament-1999.9780375433535.jpg"
+        },
+        {
+          "id": "john-grisham.the-testament-1999.ebook",
+          "format": "ebook",
+          "year": 2010
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.the-brethren-2000",
+      "title": "The Brethren",
+      "year": 2000,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "john-grisham.the-brethren-2000.9780375409721",
+          "format": "hardcover",
+          "publisher": "Random House Large Print",
+          "year": 2000,
+          "isbn13": "9780375409721",
+          "label": "Large print",
+          "cover": "covers/john-grisham.the-brethren-2000.9780375409721.jpg"
+        },
+        {
+          "id": "john-grisham.the-brethren-2000.9780385497466",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2000,
+          "isbn13": "9780385497466",
+          "label": "First edition",
+          "cover": "covers/john-grisham.the-brethren-2000.9780385497466.jpg"
+        },
+        {
+          "id": "john-grisham.the-brethren-2000.9780385497480",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2000,
+          "isbn13": "9780385497480",
+          "label": "Limited edition",
+          "cover": "covers/john-grisham.the-brethren-2000.9780385497480.jpg"
+        },
+        {
+          "id": "john-grisham.the-brethren-2000.9780739405796",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2000,
+          "isbn13": "9780739405796",
+          "label": "Large print",
+          "cover": "covers/john-grisham.the-brethren-2000.9780739405796.jpg"
+        },
+        {
+          "id": "john-grisham.the-brethren-2000.audiobook",
+          "format": "audiobook",
+          "year": 2000,
+          "cover": "covers/john-grisham.the-brethren-2000.audiobook.jpg"
+        },
+        {
+          "id": "john-grisham.the-brethren-2000.9780375727962",
+          "format": "tradePaperback",
+          "publisher": "Random House Large Print",
+          "year": 2000,
+          "isbn13": "9780375727962",
+          "label": "Large print",
+          "cover": "covers/john-grisham.the-brethren-2000.9780375727962.jpg"
+        },
+        {
+          "id": "john-grisham.the-brethren-2000.9780440236672",
+          "format": "massMarketPaperback",
+          "publisher": "Island Books",
+          "year": 2001,
+          "isbn13": "9780440236672",
+          "cover": "covers/john-grisham.the-brethren-2000.9780440236672.jpg"
+        },
+        {
+          "id": "john-grisham.the-brethren-2000.9780385339674",
+          "format": "tradePaperback",
+          "publisher": "Delta",
+          "year": 2005,
+          "isbn13": "9780385339674",
+          "cover": "covers/john-grisham.the-brethren-2000.9780385339674.jpg"
+        },
+        {
+          "id": "john-grisham.the-brethren-2000.ebook",
+          "format": "ebook",
+          "year": 2010
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.a-painted-house-2001",
+      "title": "A Painted House",
+      "year": 2001,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "john-grisham.a-painted-house-2001.9780385501200",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2001,
+          "isbn13": "9780385501200",
+          "label": "First edition",
+          "cover": "covers/john-grisham.a-painted-house-2001.9780385501200.jpg"
+        },
+        {
+          "id": "john-grisham.a-painted-house-2001.9780440237228",
+          "format": "massMarketPaperback",
+          "publisher": "Dell",
+          "year": 2001,
+          "isbn13": "9780440237228",
+          "cover": "covers/john-grisham.a-painted-house-2001.9780440237228.jpg"
+        },
+        {
+          "id": "john-grisham.a-painted-house-2001.9780375431012",
+          "format": "hardcover",
+          "publisher": "Random House Large Print",
+          "year": 2001,
+          "isbn13": "9780375431012",
+          "label": "Large print",
+          "cover": "covers/john-grisham.a-painted-house-2001.9780375431012.jpg"
+        },
+        {
+          "id": "john-grisham.a-painted-house-2001.audiobook",
+          "format": "audiobook",
+          "year": 2001,
+          "cover": "covers/john-grisham.a-painted-house-2001.audiobook.jpg"
+        },
+        {
+          "id": "john-grisham.a-painted-house-2001.9780739414149",
+          "format": "hardcover",
+          "publisher": "Doubleday Large Print",
+          "year": 2001,
+          "isbn13": "9780739414149",
+          "label": "Large print",
+          "cover": "covers/john-grisham.a-painted-house-2001.9780739414149.jpg"
+        },
+        {
+          "id": "john-grisham.a-painted-house-2001.9780385337939",
+          "format": "tradePaperback",
+          "publisher": "Delta",
+          "year": 2004,
+          "isbn13": "9780385337939",
+          "cover": "covers/john-grisham.a-painted-house-2001.9780385337939.jpg"
+        },
+        {
+          "id": "john-grisham.a-painted-house-2001.ebook",
+          "format": "ebook",
+          "year": 2010
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.skipping-christmas-2001",
+      "title": "Skipping Christmas",
+      "year": 2001,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "john-grisham.skipping-christmas-2001.9780385505833",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2001,
+          "isbn13": "9780385505833",
+          "label": "First edition",
+          "cover": "covers/john-grisham.skipping-christmas-2001.9780385505833.jpg"
+        },
+        {
+          "id": "john-grisham.skipping-christmas-2001.9780375431623",
+          "format": "hardcover",
+          "publisher": "Random House Large Print",
+          "year": 2001,
+          "isbn13": "9780375431623",
+          "label": "Large print",
+          "cover": "covers/john-grisham.skipping-christmas-2001.9780375431623.jpg"
+        },
+        {
+          "id": "john-grisham.skipping-christmas-2001.audiobook",
+          "format": "audiobook",
+          "year": 2002,
+          "cover": "covers/john-grisham.skipping-christmas-2001.audiobook.jpg"
+        },
+        {
+          "id": "john-grisham.skipping-christmas-2001.9780440242574",
+          "format": "massMarketPaperback",
+          "publisher": "Dell",
+          "year": 2004,
+          "isbn13": "9780440242574",
+          "label": "Movie tie-in",
+          "cover": "covers/john-grisham.skipping-christmas-2001.9780440242574.jpg"
+        },
+        {
+          "id": "john-grisham.skipping-christmas-2001.9780440242574-2",
+          "format": "massMarketPaperback",
+          "publisher": "Dell",
+          "year": 2004,
+          "isbn13": "9780440242574",
+          "cover": "covers/john-grisham.skipping-christmas-2001.9780440242574-2.jpg"
+        },
+        {
+          "id": "john-grisham.skipping-christmas-2001.9780440422976",
+          "format": "tradePaperback",
+          "publisher": "Bantam Books Trade Paperbacks",
+          "year": 2010,
+          "isbn13": "9780440422976",
+          "cover": "covers/john-grisham.skipping-christmas-2001.9780440422976.jpg"
+        },
+        {
+          "id": "john-grisham.skipping-christmas-2001.ebook",
+          "format": "ebook",
+          "year": 2010
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.the-summons-2002",
+      "title": "The Summons",
+      "year": 2002,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "john-grisham.the-summons-2002.9780440241072",
+          "format": "massMarketPaperback",
+          "publisher": "Dell",
+          "year": 2002,
+          "isbn13": "9780440241072",
+          "cover": "covers/john-grisham.the-summons-2002.9780440241072.jpg"
+        },
+        {
+          "id": "john-grisham.the-summons-2002.9780385503822",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2002,
+          "isbn13": "9780385503822",
+          "label": "First edition",
+          "cover": "covers/john-grisham.the-summons-2002.9780385503822.jpg"
+        },
+        {
+          "id": "john-grisham.the-summons-2002.audiobook",
+          "format": "audiobook",
+          "year": 2002,
+          "cover": "covers/john-grisham.the-summons-2002.audiobook.jpg"
+        },
+        {
+          "id": "john-grisham.the-summons-2002.9780375431487",
+          "format": "hardcover",
+          "publisher": "Random House Large Print",
+          "year": 2002,
+          "isbn13": "9780375431487",
+          "label": "Large print",
+          "cover": "covers/john-grisham.the-summons-2002.9780375431487.jpg"
+        },
+        {
+          "id": "john-grisham.the-summons-2002.9780385339599",
+          "format": "tradePaperback",
+          "publisher": "Delta",
+          "year": 2005,
+          "isbn13": "9780385339599",
+          "cover": "covers/john-grisham.the-summons-2002.9780385339599.jpg"
+        },
+        {
+          "id": "john-grisham.the-summons-2002.ebook",
+          "format": "ebook",
+          "year": 2010
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.bleachers-2003",
+      "title": "Bleachers",
+      "year": 2003,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "john-grisham.bleachers-2003.9780385511612",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2003,
+          "isbn13": "9780385511612",
+          "label": "First edition",
+          "cover": "covers/john-grisham.bleachers-2003.9780385511612.jpg"
+        },
+        {
+          "id": "john-grisham.bleachers-2003.9780385511971",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2003,
+          "isbn13": "9780385511971",
+          "label": "Limited edition"
+        },
+        {
+          "id": "john-grisham.bleachers-2003.audiobook",
+          "format": "audiobook",
+          "year": 2003,
+          "cover": "covers/john-grisham.bleachers-2003.audiobook.jpg"
+        },
+        {
+          "id": "john-grisham.bleachers-2003.9780375433306",
+          "format": "hardcover",
+          "publisher": "Random House Large Print",
+          "year": 2003,
+          "isbn13": "9780375433306",
+          "label": "Large print",
+          "cover": "covers/john-grisham.bleachers-2003.9780375433306.jpg"
+        },
+        {
+          "id": "john-grisham.bleachers-2003.9780440242000",
+          "format": "massMarketPaperback",
+          "publisher": "Dell",
+          "year": 2004,
+          "isbn13": "9780440242000",
+          "cover": "covers/john-grisham.bleachers-2003.9780440242000.jpg"
+        },
+        {
+          "id": "john-grisham.bleachers-2003.9780385340878",
+          "format": "tradePaperback",
+          "publisher": "Delta",
+          "year": 2007,
+          "isbn13": "9780385340878",
+          "cover": "covers/john-grisham.bleachers-2003.9780385340878.jpg"
+        },
+        {
+          "id": "john-grisham.bleachers-2003.ebook",
+          "format": "ebook",
+          "year": 2010
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.the-king-of-torts-2003",
+      "title": "The King of Torts",
+      "year": 2003,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "john-grisham.the-king-of-torts-2003.9780385508049",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2003,
+          "isbn13": "9780385508049",
+          "label": "First edition",
+          "cover": "covers/john-grisham.the-king-of-torts-2003.9780385508049.jpg"
+        },
+        {
+          "id": "john-grisham.the-king-of-torts-2003.9780440241539",
+          "format": "massMarketPaperback",
+          "publisher": "Dell",
+          "year": 2003,
+          "isbn13": "9780440241539",
+          "cover": "covers/john-grisham.the-king-of-torts-2003.9780440241539.jpg"
+        },
+        {
+          "id": "john-grisham.the-king-of-torts-2003.audiobook",
+          "format": "audiobook",
+          "year": 2003,
+          "cover": "covers/john-grisham.the-king-of-torts-2003.audiobook.jpg"
+        },
+        {
+          "id": "john-grisham.the-king-of-torts-2003.9780375431968",
+          "format": "hardcover",
+          "publisher": "Random House Large Print",
+          "year": 2003,
+          "isbn13": "9780375431968",
+          "label": "Large print",
+          "cover": "covers/john-grisham.the-king-of-torts-2003.9780375431968.jpg"
+        },
+        {
+          "id": "john-grisham.the-king-of-torts-2003.9780385339650",
+          "format": "tradePaperback",
+          "publisher": "Delta Trade Paperbacks",
+          "year": 2006,
+          "isbn13": "9780385339650",
+          "cover": "covers/john-grisham.the-king-of-torts-2003.9780385339650.jpg"
+        },
+        {
+          "id": "john-grisham.the-king-of-torts-2003.ebook",
+          "format": "ebook",
+          "year": 2010
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.the-last-juror-2004",
+      "title": "The Last Juror",
+      "year": 2004,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "john-grisham.the-last-juror-2004.9780440241577",
+          "format": "massMarketPaperback",
+          "publisher": "Dell",
+          "year": 2004,
+          "isbn13": "9780440241577",
+          "cover": "covers/john-grisham.the-last-juror-2004.9780440241577.jpg"
+        },
+        {
+          "id": "john-grisham.the-last-juror-2004.9780385510431",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2004,
+          "isbn13": "9780385510431",
+          "label": "First edition",
+          "cover": "covers/john-grisham.the-last-juror-2004.9780385510431.jpg"
+        },
+        {
+          "id": "john-grisham.the-last-juror-2004.9780375433078",
+          "format": "hardcover",
+          "publisher": "Random House Large Print",
+          "year": 2004,
+          "isbn13": "9780375433078",
+          "label": "Large print",
+          "cover": "covers/john-grisham.the-last-juror-2004.9780375433078.jpg"
+        },
+        {
+          "id": "john-grisham.the-last-juror-2004.9780385510448",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2004,
+          "isbn13": "9780385510448",
+          "label": "Limited edition"
+        },
+        {
+          "id": "john-grisham.the-last-juror-2004.9780739441657",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2004,
+          "isbn13": "9780739441657",
+          "label": "Large print"
+        },
+        {
+          "id": "john-grisham.the-last-juror-2004.audiobook",
+          "format": "audiobook",
+          "year": 2004,
+          "cover": "covers/john-grisham.the-last-juror-2004.audiobook.jpg"
+        },
+        {
+          "id": "john-grisham.the-last-juror-2004.9780385339681",
+          "format": "tradePaperback",
+          "publisher": "Delta",
+          "year": 2006,
+          "isbn13": "9780385339681",
+          "cover": "covers/john-grisham.the-last-juror-2004.9780385339681.jpg"
+        },
+        {
+          "id": "john-grisham.the-last-juror-2004.ebook",
+          "format": "ebook",
+          "year": 2010
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.the-broker-2005",
+      "title": "The Broker",
+      "year": 2005,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "john-grisham.the-broker-2005.9780375434396",
+          "format": "hardcover",
+          "publisher": "Random House Large Print",
+          "year": 2005,
+          "isbn13": "9780375434396",
+          "label": "Large print",
+          "cover": "covers/john-grisham.the-broker-2005.9780375434396.jpg"
+        },
+        {
+          "id": "john-grisham.the-broker-2005.9780440241584",
+          "format": "massMarketPaperback",
+          "publisher": "Dell",
+          "year": 2005,
+          "isbn13": "9780440241584",
+          "cover": "covers/john-grisham.the-broker-2005.9780440241584.jpg"
+        },
+        {
+          "id": "john-grisham.the-broker-2005.9780739325650",
+          "format": "tradePaperback",
+          "publisher": "Random House Large Print",
+          "year": 2005,
+          "isbn13": "9780739325650",
+          "label": "Large print",
+          "cover": "covers/john-grisham.the-broker-2005.9780739325650.jpg"
+        },
+        {
+          "id": "john-grisham.the-broker-2005.audiobook",
+          "format": "audiobook",
+          "year": 2005,
+          "cover": "covers/john-grisham.the-broker-2005.audiobook.jpg"
+        },
+        {
+          "id": "john-grisham.the-broker-2005.9780385510462",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2005,
+          "isbn13": "9780385510462",
+          "label": "Limited edition",
+          "cover": "covers/john-grisham.the-broker-2005.9780385510462.jpg"
+        },
+        {
+          "id": "john-grisham.the-broker-2005.9780385510455",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2005,
+          "isbn13": "9780385510455",
+          "label": "First edition",
+          "cover": "covers/john-grisham.the-broker-2005.9780385510455.jpg"
+        },
+        {
+          "id": "john-grisham.the-broker-2005.9780739449660",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2005,
+          "isbn13": "9780739449660",
+          "label": "Large print",
+          "cover": "covers/john-grisham.the-broker-2005.9780739449660.jpg"
+        },
+        {
+          "id": "john-grisham.the-broker-2005.9780385340540",
+          "format": "tradePaperback",
+          "publisher": "Delta",
+          "year": 2006,
+          "isbn13": "9780385340540",
+          "cover": "covers/john-grisham.the-broker-2005.9780385340540.jpg"
+        },
+        {
+          "id": "john-grisham.the-broker-2005.ebook",
+          "format": "ebook",
+          "year": 2010
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.the-innocent-man-2006",
+      "title": "The Innocent Man",
+      "year": 2006,
+      "coAuthors": [],
+      "kind": "nonfiction",
+      "editions": [
+        {
+          "id": "john-grisham.the-innocent-man-2006.9780739473993",
+          "format": "hardcover",
+          "publisher": "Doubleday Large Print",
+          "year": 2006,
+          "isbn13": "9780739473993",
+          "label": "Large print",
+          "cover": "covers/john-grisham.the-innocent-man-2006.9780739473993.jpg"
+        },
+        {
+          "id": "john-grisham.the-innocent-man-2006.audiobook",
+          "format": "audiobook",
+          "year": 2006,
+          "cover": "covers/john-grisham.the-innocent-man-2006.audiobook.jpg"
+        },
+        {
+          "id": "john-grisham.the-innocent-man-2006.9780385517232",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2006,
+          "isbn13": "9780385517232",
+          "label": "First edition",
+          "cover": "covers/john-grisham.the-innocent-man-2006.9780385517232.jpg"
+        },
+        {
+          "id": "john-grisham.the-innocent-man-2006.9780385521109",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2006,
+          "isbn13": "9780385521109",
+          "label": "Limited edition",
+          "cover": "covers/john-grisham.the-innocent-man-2006.9780385521109.jpg"
+        },
+        {
+          "id": "john-grisham.the-innocent-man-2006.9780739326732",
+          "format": "hardcover",
+          "publisher": "Random House Large Print",
+          "year": 2006,
+          "isbn13": "9780739326732",
+          "label": "Large print",
+          "cover": "covers/john-grisham.the-innocent-man-2006.9780739326732.jpg"
+        },
+        {
+          "id": "john-grisham.the-innocent-man-2006.9780385340915",
+          "format": "tradePaperback",
+          "publisher": "Delta",
+          "year": 2007,
+          "isbn13": "9780385340915",
+          "cover": "covers/john-grisham.the-innocent-man-2006.9780385340915.jpg"
+        },
+        {
+          "id": "john-grisham.the-innocent-man-2006.9780440243830",
+          "format": "massMarketPaperback",
+          "publisher": "Dell",
+          "year": 2007,
+          "isbn13": "9780440243830",
+          "cover": "covers/john-grisham.the-innocent-man-2006.9780440243830.jpg"
+        },
+        {
+          "id": "john-grisham.the-innocent-man-2006.ebook",
+          "format": "ebook",
+          "year": 2010
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.playing-for-pizza-2007",
+      "title": "Playing for Pizza",
+      "year": 2007,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "john-grisham.playing-for-pizza-2007.9780385525008",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2007,
+          "isbn13": "9780385525008",
+          "label": "First edition",
+          "cover": "covers/john-grisham.playing-for-pizza-2007.9780385525008.jpg"
+        },
+        {
+          "id": "john-grisham.playing-for-pizza-2007.9780739487891",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2007,
+          "isbn13": "9780739487891",
+          "label": "Large print",
+          "cover": "covers/john-grisham.playing-for-pizza-2007.9780739487891.jpg"
+        },
+        {
+          "id": "john-grisham.playing-for-pizza-2007.9780739327753",
+          "format": "hardcover",
+          "publisher": "Random House Large Print",
+          "year": 2007,
+          "isbn13": "9780739327753",
+          "label": "Large print",
+          "cover": "covers/john-grisham.playing-for-pizza-2007.9780739327753.jpg"
+        },
+        {
+          "id": "john-grisham.playing-for-pizza-2007.audiobook",
+          "format": "audiobook",
+          "year": 2007,
+          "cover": "covers/john-grisham.playing-for-pizza-2007.audiobook.jpg"
+        },
+        {
+          "id": "john-grisham.playing-for-pizza-2007.9780385525176",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2007,
+          "isbn13": "9780385525176",
+          "label": "Limited edition",
+          "cover": "covers/john-grisham.playing-for-pizza-2007.9780385525176.jpg"
+        },
+        {
+          "id": "john-grisham.playing-for-pizza-2007.9780440244714",
+          "format": "massMarketPaperback",
+          "publisher": "Dell",
+          "year": 2008,
+          "isbn13": "9780440244714",
+          "cover": "covers/john-grisham.playing-for-pizza-2007.9780440244714.jpg"
+        },
+        {
+          "id": "john-grisham.playing-for-pizza-2007.ebook",
+          "format": "ebook",
+          "year": 2010
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.the-appeal-2008",
+      "title": "The Appeal",
+      "year": 2008,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "john-grisham.the-appeal-2008.9780385515047",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2008,
+          "isbn13": "9780385515047",
+          "label": "First edition",
+          "cover": "covers/john-grisham.the-appeal-2008.9780385515047.jpg"
+        },
+        {
+          "id": "john-grisham.the-appeal-2008.9780440243816",
+          "format": "massMarketPaperback",
+          "publisher": "Dell",
+          "year": 2008,
+          "isbn13": "9780440243816",
+          "cover": "covers/john-grisham.the-appeal-2008.9780440243816.jpg"
+        },
+        {
+          "id": "john-grisham.the-appeal-2008.9780385342926",
+          "format": "tradePaperback",
+          "publisher": "Delta Trade Paperbacks",
+          "year": 2008,
+          "isbn13": "9780385342926",
+          "cover": "covers/john-grisham.the-appeal-2008.9780385342926.jpg"
+        },
+        {
+          "id": "john-grisham.the-appeal-2008.9780385526333",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2008,
+          "isbn13": "9780385526333",
+          "label": "Limited edition",
+          "cover": "covers/john-grisham.the-appeal-2008.9780385526333.jpg"
+        },
+        {
+          "id": "john-grisham.the-appeal-2008.9780739327661",
+          "format": "hardcover",
+          "publisher": "Random House Large Print",
+          "year": 2008,
+          "isbn13": "9780739327661",
+          "label": "Large print",
+          "cover": "covers/john-grisham.the-appeal-2008.9780739327661.jpg"
+        },
+        {
+          "id": "john-grisham.the-appeal-2008.audiobook",
+          "format": "audiobook",
+          "year": 2008,
+          "cover": "covers/john-grisham.the-appeal-2008.audiobook.jpg"
+        },
+        {
+          "id": "john-grisham.the-appeal-2008.ebook",
+          "format": "ebook",
+          "year": 2010
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.delta-blues-2009",
+      "title": "Delta Blues",
+      "year": 2009,
+      "coAuthors": [
+        "Carolyn Haines"
+      ],
+      "kind": "anthology",
+      "editions": [
+        {
+          "id": "john-grisham.delta-blues-2009.manual",
+          "format": "hardcover",
+          "publisher": "Tyrus Books",
+          "year": 2010,
+          "isbn13": "9781935562078"
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.ford-county-2009",
+      "title": "Ford County",
+      "year": 2009,
+      "coAuthors": [],
+      "kind": "collection",
+      "editions": [
+        {
+          "id": "john-grisham.ford-county-2009.9780385532457",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2009,
+          "isbn13": "9780385532457",
+          "label": "First edition",
+          "cover": "covers/john-grisham.ford-county-2009.9780385532457.jpg"
+        },
+        {
+          "id": "john-grisham.ford-county-2009.9780739377383",
+          "format": "hardcover",
+          "publisher": "Random House Large Print",
+          "year": 2009,
+          "isbn13": "9780739377383",
+          "label": "Large print",
+          "cover": "covers/john-grisham.ford-county-2009.9780739377383.jpg"
+        },
+        {
+          "id": "john-grisham.ford-county-2009.audiobook",
+          "format": "audiobook",
+          "year": 2009
+        },
+        {
+          "id": "john-grisham.ford-county-2009.9780440246213",
+          "format": "massMarketPaperback",
+          "publisher": "Dell",
+          "year": 2010,
+          "isbn13": "9780440246213",
+          "cover": "covers/john-grisham.ford-county-2009.9780440246213.jpg"
+        },
+        {
+          "id": "john-grisham.ford-county-2009.9780553386813",
+          "format": "tradePaperback",
+          "publisher": "Bantam Books Trade Paperbacks",
+          "year": 2010,
+          "isbn13": "9780553386813",
+          "cover": "covers/john-grisham.ford-county-2009.9780553386813.jpg"
+        },
+        {
+          "id": "john-grisham.ford-county-2009.ebook",
+          "format": "ebook",
+          "year": 2010,
+          "cover": "covers/john-grisham.ford-county-2009.ebook.jpg"
+        },
+        {
+          "id": "john-grisham.ford-county-2009.9780385533409",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2010,
+          "isbn13": "9780385533409",
+          "label": "Limited edition",
+          "cover": "covers/john-grisham.ford-county-2009.9780385533409.jpg"
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.the-associate-2009",
+      "title": "The Associate",
+      "year": 2009,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "john-grisham.the-associate-2009.9780440243823",
+          "format": "massMarketPaperback",
+          "publisher": "Dell",
+          "year": 2009,
+          "isbn13": "9780440243823",
+          "cover": "covers/john-grisham.the-associate-2009.9780440243823.jpg"
+        },
+        {
+          "id": "john-grisham.the-associate-2009.9781607510918",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2009,
+          "isbn13": "9781607510918",
+          "label": "Large print",
+          "cover": "covers/john-grisham.the-associate-2009.9781607510918.jpg"
+        },
+        {
+          "id": "john-grisham.the-associate-2009.9780385528030",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2009,
+          "isbn13": "9780385528030",
+          "label": "Limited edition",
+          "cover": "covers/john-grisham.the-associate-2009.9780385528030.jpg"
+        },
+        {
+          "id": "john-grisham.the-associate-2009.audiobook",
+          "format": "audiobook",
+          "year": 2009,
+          "cover": "covers/john-grisham.the-associate-2009.audiobook.jpg"
+        },
+        {
+          "id": "john-grisham.the-associate-2009.9780385517836",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2009,
+          "isbn13": "9780385517836",
+          "label": "First edition",
+          "cover": "covers/john-grisham.the-associate-2009.9780385517836.jpg"
+        },
+        {
+          "id": "john-grisham.the-associate-2009.9780739328231",
+          "format": "hardcover",
+          "publisher": "Random House Large Print",
+          "year": 2009,
+          "isbn13": "9780739328231",
+          "label": "Large print",
+          "cover": "covers/john-grisham.the-associate-2009.9780739328231.jpg"
+        },
+        {
+          "id": "john-grisham.the-associate-2009.ebook",
+          "format": "ebook",
+          "year": 2010
+        },
+        {
+          "id": "john-grisham.the-associate-2009.9780345525727",
+          "format": "tradePaperback",
+          "publisher": "Bantam Books Trade Paperbacks",
+          "year": 2011,
+          "isbn13": "9780345525727",
+          "cover": "covers/john-grisham.the-associate-2009.9780345525727.jpg"
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.the-confession-2010",
+      "title": "The Confession",
+      "year": 2010,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "john-grisham.the-confession-2010.9780385528047",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2010,
+          "isbn13": "9780385528047",
+          "label": "First edition",
+          "cover": "covers/john-grisham.the-confession-2010.9780385528047.jpg"
+        },
+        {
+          "id": "john-grisham.the-confession-2010.9780385528054",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2010,
+          "isbn13": "9780385528054",
+          "label": "Limited edition",
+          "cover": "covers/john-grisham.the-confession-2010.9780385528054.jpg"
+        },
+        {
+          "id": "john-grisham.the-confession-2010.ebook",
+          "format": "ebook",
+          "year": 2010,
+          "cover": "covers/john-grisham.the-confession-2010.ebook.jpg"
+        },
+        {
+          "id": "john-grisham.the-confession-2010.audiobook",
+          "format": "audiobook",
+          "year": 2010,
+          "cover": "covers/john-grisham.the-confession-2010.audiobook.jpg"
+        },
+        {
+          "id": "john-grisham.the-confession-2010.9780739377895",
+          "format": "hardcover",
+          "publisher": "Random House Large Print",
+          "year": 2010,
+          "isbn13": "9780739377895",
+          "label": "Large print",
+          "cover": "covers/john-grisham.the-confession-2010.9780739377895.jpg"
+        },
+        {
+          "id": "john-grisham.the-confession-2010.9780440245117",
+          "format": "massMarketPaperback",
+          "publisher": "Dell",
+          "year": 2011,
+          "isbn13": "9780440245117",
+          "cover": "covers/john-grisham.the-confession-2010.9780440245117.jpg"
+        },
+        {
+          "id": "john-grisham.the-confession-2010.9780345534552",
+          "format": "tradePaperback",
+          "publisher": "Bantam Books Trade Paperbacks",
+          "year": 2012,
+          "isbn13": "9780345534552",
+          "cover": "covers/john-grisham.the-confession-2010.9780345534552.jpg"
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.theodore-boone-kid-lawyer-2010",
+      "title": "Theodore Boone: Kid Lawyer",
+      "year": 2010,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Theodore Boone",
+      "editions": [
+        {
+          "id": "john-grisham.theodore-boone-kid-lawyer-2010.9781410430502",
+          "format": "hardcover",
+          "publisher": "Thorndike Press",
+          "year": 2010,
+          "isbn13": "9781410430502",
+          "label": "Large print"
+        },
+        {
+          "id": "john-grisham.theodore-boone-kid-lawyer-2010.audiobook",
+          "format": "audiobook",
+          "year": 2010,
+          "cover": "covers/john-grisham.theodore-boone-kid-lawyer-2010.audiobook.jpg"
+        },
+        {
+          "id": "john-grisham.theodore-boone-kid-lawyer-2010.9780525423843",
+          "format": "hardcover",
+          "publisher": "Dutton Children's Books",
+          "year": 2010,
+          "isbn13": "9780525423843",
+          "label": "First edition",
+          "cover": "covers/john-grisham.theodore-boone-kid-lawyer-2010.9780525423843.jpg"
+        },
+        {
+          "id": "john-grisham.theodore-boone-kid-lawyer-2010.ebook",
+          "format": "ebook",
+          "year": 2010
+        },
+        {
+          "id": "john-grisham.theodore-boone-kid-lawyer-2010.9780142418666",
+          "format": "tradePaperback",
+          "publisher": "Puffin Books / Penguin",
+          "year": 2011,
+          "isbn13": "9780142418666",
+          "cover": "covers/john-grisham.theodore-boone-kid-lawyer-2010.9780142418666.jpg"
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.casino-2011",
+      "title": "Casino",
+      "year": 2011,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "john-grisham.casino-2011.ebook",
+          "format": "ebook",
+          "year": 2011,
+          "cover": "covers/john-grisham.casino-2011.ebook.jpg"
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.fetching-raymond-2011",
+      "title": "Fetching Raymond",
+      "year": 2011,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "john-grisham.fetching-raymond-2011.ebook",
+          "format": "ebook",
+          "year": 2011
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.fish-files-2011",
+      "title": "Fish Files",
+      "year": 2011,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "john-grisham.fish-files-2011.ebook",
+          "format": "ebook",
+          "year": 2011
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.quiet-haven-2011",
+      "title": "Quiet Haven",
+      "year": 2011,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "john-grisham.quiet-haven-2011.ebook",
+          "format": "ebook",
+          "year": 2011
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.the-abduction-2011",
+      "title": "The Abduction",
+      "year": 2011,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Theodore Boone",
+      "editions": [
+        {
+          "id": "john-grisham.the-abduction-2011.manual",
+          "format": "hardcover",
+          "publisher": "Dutton Children's Books",
+          "year": 2011,
+          "label": "First edition"
+        },
+        {
+          "id": "john-grisham.the-abduction-2011.audiobook",
+          "format": "audiobook",
+          "year": 2011
+        },
+        {
+          "id": "john-grisham.the-abduction-2011.ebook",
+          "format": "ebook",
+          "year": 2011
+        },
+        {
+          "id": "john-grisham.the-abduction-2011.9780142421376",
+          "format": "tradePaperback",
+          "publisher": "Puffin Books",
+          "year": 2012,
+          "isbn13": "9780142421376",
+          "cover": "covers/john-grisham.the-abduction-2011.9780142421376.jpg"
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.the-litigators-2011",
+      "title": "The Litigators",
+      "year": 2011,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "john-grisham.the-litigators-2011.9780739378335",
+          "format": "hardcover",
+          "publisher": "Random House Large Print",
+          "year": 2011,
+          "isbn13": "9780739378335",
+          "label": "Large print",
+          "cover": "covers/john-grisham.the-litigators-2011.9780739378335.jpg"
+        },
+        {
+          "id": "john-grisham.the-litigators-2011.9780385535137",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2011,
+          "isbn13": "9780385535137",
+          "label": "First edition",
+          "cover": "covers/john-grisham.the-litigators-2011.9780385535137.jpg"
+        },
+        {
+          "id": "john-grisham.the-litigators-2011.audiobook",
+          "format": "audiobook",
+          "year": 2011,
+          "cover": "covers/john-grisham.the-litigators-2011.audiobook.jpg"
+        },
+        {
+          "id": "john-grisham.the-litigators-2011.ebook",
+          "format": "ebook",
+          "year": 2011
+        },
+        {
+          "id": "john-grisham.the-litigators-2011.9780345536884",
+          "format": "tradePaperback",
+          "publisher": "Bantam",
+          "year": 2012,
+          "isbn13": "9780345536884",
+          "cover": "covers/john-grisham.the-litigators-2011.9780345536884.jpg"
+        },
+        {
+          "id": "john-grisham.the-litigators-2011.9780345530561",
+          "format": "massMarketPaperback",
+          "publisher": "Dell",
+          "year": 2012,
+          "isbn13": "9780345530561",
+          "cover": "covers/john-grisham.the-litigators-2011.9780345530561.jpg"
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.calico-joe-2012",
+      "title": "Calico Joe",
+      "year": 2012,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "john-grisham.calico-joe-2012.9780385536073",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2012,
+          "isbn13": "9780385536073",
+          "label": "First edition",
+          "cover": "covers/john-grisham.calico-joe-2012.9780385536073.jpg"
+        },
+        {
+          "id": "john-grisham.calico-joe-2012.9780385536097",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2012,
+          "isbn13": "9780385536097",
+          "label": "Limited edition",
+          "cover": "covers/john-grisham.calico-joe-2012.9780385536097.jpg"
+        },
+        {
+          "id": "john-grisham.calico-joe-2012.audiobook",
+          "format": "audiobook",
+          "year": 2012,
+          "cover": "covers/john-grisham.calico-joe-2012.audiobook.jpg"
+        },
+        {
+          "id": "john-grisham.calico-joe-2012.9780307990747",
+          "format": "hardcover",
+          "publisher": "Random House Large Print",
+          "year": 2012,
+          "isbn13": "9780307990747",
+          "label": "Large print",
+          "cover": "covers/john-grisham.calico-joe-2012.9780307990747.jpg"
+        },
+        {
+          "id": "john-grisham.calico-joe-2012.ebook",
+          "format": "ebook",
+          "year": 2012
+        },
+        {
+          "id": "john-grisham.calico-joe-2012.9780345536648",
+          "format": "tradePaperback",
+          "publisher": "Bantam Books Trade Paperbacks",
+          "year": 2013,
+          "isbn13": "9780345536648",
+          "cover": "covers/john-grisham.calico-joe-2012.9780345536648.jpg"
+        },
+        {
+          "id": "john-grisham.calico-joe-2012.9780345541338",
+          "format": "massMarketPaperback",
+          "publisher": "Dell",
+          "year": 2013,
+          "isbn13": "9780345541338",
+          "cover": "covers/john-grisham.calico-joe-2012.9780345541338.jpg"
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.the-accused-2012",
+      "title": "The Accused",
+      "year": 2012,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Theodore Boone",
+      "editions": [
+        {
+          "id": "john-grisham.the-accused-2012.9780525425762",
+          "format": "hardcover",
+          "publisher": "Dutton Children's Books",
+          "year": 2012,
+          "isbn13": "9780525425762",
+          "label": "First edition",
+          "cover": "covers/john-grisham.the-accused-2012.9780525425762.jpg"
+        },
+        {
+          "id": "john-grisham.the-accused-2012.audiobook",
+          "format": "audiobook",
+          "year": 2012
+        },
+        {
+          "id": "john-grisham.the-accused-2012.ebook",
+          "format": "ebook",
+          "year": 2012
+        },
+        {
+          "id": "john-grisham.the-accused-2012.9780142426135",
+          "format": "tradePaperback",
+          "publisher": "Puffin Books",
+          "year": 2013,
+          "isbn13": "9780142426135",
+          "cover": "covers/john-grisham.the-accused-2012.9780142426135.jpg"
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.the-racketeer-2012",
+      "title": "The Racketeer",
+      "year": 2012,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "john-grisham.the-racketeer-2012.9780385535144",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2012,
+          "isbn13": "9780385535144",
+          "label": "First edition",
+          "cover": "covers/john-grisham.the-racketeer-2012.9780385535144.jpg"
+        },
+        {
+          "id": "john-grisham.the-racketeer-2012.9780385536899",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2012,
+          "isbn13": "9780385536899",
+          "label": "Limited edition",
+          "cover": "covers/john-grisham.the-racketeer-2012.9780385536899.jpg"
+        },
+        {
+          "id": "john-grisham.the-racketeer-2012.ebook",
+          "format": "ebook",
+          "year": 2012
+        },
+        {
+          "id": "john-grisham.the-racketeer-2012.9780345545336",
+          "format": "tradePaperback",
+          "publisher": "Bantam Books Trade Paperbacks",
+          "year": 2013,
+          "isbn13": "9780345545336",
+          "cover": "covers/john-grisham.the-racketeer-2012.9780345545336.jpg"
+        },
+        {
+          "id": "john-grisham.the-racketeer-2012.audiobook",
+          "format": "audiobook",
+          "year": 2013,
+          "cover": "covers/john-grisham.the-racketeer-2012.audiobook.jpg"
+        },
+        {
+          "id": "john-grisham.the-racketeer-2012.9780345530578",
+          "format": "massMarketPaperback",
+          "publisher": "Dell",
+          "year": 2013,
+          "isbn13": "9780345530578",
+          "cover": "covers/john-grisham.the-racketeer-2012.9780345530578.jpg"
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.sycamore-row-2013",
+      "title": "Sycamore Row",
+      "year": 2013,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Jake Brigance",
+      "editions": [
+        {
+          "id": "john-grisham.sycamore-row-2013.9780385537131",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2013,
+          "isbn13": "9780385537131",
+          "label": "First edition",
+          "cover": "covers/john-grisham.sycamore-row-2013.9780385537131.jpg"
+        },
+        {
+          "id": "john-grisham.sycamore-row-2013.9780385363150",
+          "format": "hardcover",
+          "publisher": "Random House Large Print",
+          "year": 2013,
+          "isbn13": "9780385363150",
+          "label": "Large print",
+          "cover": "covers/john-grisham.sycamore-row-2013.9780385363150.jpg"
+        },
+        {
+          "id": "john-grisham.sycamore-row-2013.ebook",
+          "format": "ebook",
+          "year": 2013
+        },
+        {
+          "id": "john-grisham.sycamore-row-2013.audiobook",
+          "format": "audiobook",
+          "year": 2013
+        },
+        {
+          "id": "john-grisham.sycamore-row-2013.9780345543240",
+          "format": "massMarketPaperback",
+          "publisher": "Dell",
+          "year": 2014,
+          "isbn13": "9780345543240",
+          "cover": "covers/john-grisham.sycamore-row-2013.9780345543240.jpg"
+        },
+        {
+          "id": "john-grisham.sycamore-row-2013.9780553393613",
+          "format": "tradePaperback",
+          "publisher": "Bantam Books",
+          "year": 2014,
+          "isbn13": "9780553393613",
+          "cover": "covers/john-grisham.sycamore-row-2013.9780553393613.jpg"
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.the-activist-2013",
+      "title": "The Activist",
+      "year": 2013,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Theodore Boone",
+      "editions": [
+        {
+          "id": "john-grisham.the-activist-2013.manual",
+          "format": "hardcover",
+          "publisher": "Dutton Children's Books",
+          "year": 2013,
+          "label": "First edition"
+        },
+        {
+          "id": "john-grisham.the-activist-2013.audiobook",
+          "format": "audiobook",
+          "year": 2013
+        },
+        {
+          "id": "john-grisham.the-activist-2013.ebook",
+          "format": "ebook",
+          "year": 2013
+        },
+        {
+          "id": "john-grisham.the-activist-2013.9780147512789",
+          "format": "massMarketPaperback",
+          "publisher": "Penguin Group (USA) Inc.",
+          "year": 2014,
+          "isbn13": "9780147512789",
+          "cover": "covers/john-grisham.the-activist-2013.9780147512789.jpg"
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.gray-mountain-2014",
+      "title": "Gray Mountain",
+      "year": 2014,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "john-grisham.gray-mountain-2014.9780385537148",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2014,
+          "isbn13": "9780385537148",
+          "label": "First edition",
+          "cover": "covers/john-grisham.gray-mountain-2014.9780385537148.jpg"
+        },
+        {
+          "id": "john-grisham.gray-mountain-2014.ebook",
+          "format": "ebook",
+          "year": 2014
+        },
+        {
+          "id": "john-grisham.gray-mountain-2014.9780345543257",
+          "format": "massMarketPaperback",
+          "publisher": "Dell",
+          "year": 2015,
+          "isbn13": "9780345543257",
+          "cover": "covers/john-grisham.gray-mountain-2014.9780345543257.jpg"
+        },
+        {
+          "id": "john-grisham.gray-mountain-2014.audiobook",
+          "format": "audiobook",
+          "year": 2015,
+          "cover": "covers/john-grisham.gray-mountain-2014.audiobook.jpg"
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.rogue-lawyer-2015",
+      "title": "Rogue Lawyer",
+      "year": 2015,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "john-grisham.rogue-lawyer-2015.audiobook",
+          "format": "audiobook",
+          "year": 2015,
+          "cover": "covers/john-grisham.rogue-lawyer-2015.audiobook.jpg"
+        },
+        {
+          "id": "john-grisham.rogue-lawyer-2015.9780385539456",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2015,
+          "isbn13": "9780385539456",
+          "label": "Limited edition",
+          "cover": "covers/john-grisham.rogue-lawyer-2015.9780385539456.jpg"
+        },
+        {
+          "id": "john-grisham.rogue-lawyer-2015.9780385539432",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2015,
+          "isbn13": "9780385539432",
+          "label": "First edition",
+          "cover": "covers/john-grisham.rogue-lawyer-2015.9780385539432.jpg"
+        },
+        {
+          "id": "john-grisham.rogue-lawyer-2015.9780804194792",
+          "format": "tradePaperback",
+          "publisher": "Random House Large Print",
+          "year": 2015,
+          "isbn13": "9780804194792",
+          "label": "Large print",
+          "cover": "covers/john-grisham.rogue-lawyer-2015.9780804194792.jpg"
+        },
+        {
+          "id": "john-grisham.rogue-lawyer-2015.ebook",
+          "format": "ebook",
+          "year": 2015
+        },
+        {
+          "id": "john-grisham.rogue-lawyer-2015.9780553393484",
+          "format": "massMarketPaperback",
+          "publisher": "Dell",
+          "year": 2016,
+          "isbn13": "9780553393484",
+          "cover": "covers/john-grisham.rogue-lawyer-2015.9780553393484.jpg"
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.the-fugitive-2015",
+      "title": "The Fugitive",
+      "year": 2015,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Theodore Boone",
+      "editions": [
+        {
+          "id": "john-grisham.the-fugitive-2015.9780525426387",
+          "format": "hardcover",
+          "publisher": "Dutton Children's Books",
+          "year": 2015,
+          "isbn13": "9780525426387",
+          "label": "First edition",
+          "cover": "covers/john-grisham.the-fugitive-2015.9780525426387.jpg"
+        },
+        {
+          "id": "john-grisham.the-fugitive-2015.audiobook",
+          "format": "audiobook",
+          "year": 2015
+        },
+        {
+          "id": "john-grisham.the-fugitive-2015.ebook",
+          "format": "ebook",
+          "year": 2015
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.the-tumor-2015",
+      "title": "The Tumor",
+      "year": 2015,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "john-grisham.the-tumor-2015.ebook",
+          "format": "ebook",
+          "year": 2015
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.partners-2016",
+      "title": "Partners",
+      "year": 2016,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "john-grisham.partners-2016.ebook",
+          "format": "ebook",
+          "year": 2016
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.the-scandal-2016",
+      "title": "The Scandal",
+      "year": 2016,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Theodore Boone",
+      "editions": [
+        {
+          "id": "john-grisham.the-scandal-2016.9780147510198",
+          "format": "tradePaperback",
+          "publisher": "Puffin Books",
+          "year": 2016,
+          "isbn13": "9780147510198",
+          "cover": "covers/john-grisham.the-scandal-2016.9780147510198.jpg"
+        },
+        {
+          "id": "john-grisham.the-scandal-2016.manual",
+          "format": "hardcover",
+          "publisher": "Dutton Children's Books",
+          "year": 2016,
+          "label": "First edition"
+        },
+        {
+          "id": "john-grisham.the-scandal-2016.audiobook",
+          "format": "audiobook",
+          "year": 2016
+        },
+        {
+          "id": "john-grisham.the-scandal-2016.ebook",
+          "format": "ebook",
+          "year": 2016
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.the-whistler-2016",
+      "title": "The Whistler",
+      "year": 2016,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "The Whistler",
+      "editions": [
+        {
+          "id": "john-grisham.the-whistler-2016.9780385541190",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2016,
+          "isbn13": "9780385541190",
+          "label": "First edition",
+          "cover": "covers/john-grisham.the-whistler-2016.9780385541190.jpg"
+        },
+        {
+          "id": "john-grisham.the-whistler-2016.ebook",
+          "format": "ebook",
+          "year": 2016
+        },
+        {
+          "id": "john-grisham.the-whistler-2016.audiobook",
+          "format": "audiobook",
+          "year": 2017,
+          "cover": "covers/john-grisham.the-whistler-2016.audiobook.jpg"
+        },
+        {
+          "id": "john-grisham.the-whistler-2016.9781101967676",
+          "format": "tradePaperback",
+          "publisher": "Bantam Books",
+          "year": 2017,
+          "isbn13": "9781101967676",
+          "cover": "covers/john-grisham.the-whistler-2016.9781101967676.jpg"
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.witness-to-a-trial-2016",
+      "title": "Witness to a Trial",
+      "year": 2016,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "The Whistler",
+      "editions": [
+        {
+          "id": "john-grisham.witness-to-a-trial-2016.ebook",
+          "format": "ebook",
+          "year": 2016
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.camino-island-2017",
+      "title": "Camino Island",
+      "year": 2017,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Camino Island",
+      "editions": [
+        {
+          "id": "john-grisham.camino-island-2017.9780385543026",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2017,
+          "isbn13": "9780385543026",
+          "label": "First edition",
+          "cover": "covers/john-grisham.camino-island-2017.9780385543026.jpg"
+        },
+        {
+          "id": "john-grisham.camino-island-2017.ebook",
+          "format": "ebook",
+          "year": 2017
+        },
+        {
+          "id": "john-grisham.camino-island-2017.audiobook",
+          "format": "audiobook",
+          "year": 2017,
+          "cover": "covers/john-grisham.camino-island-2017.audiobook.jpg"
+        },
+        {
+          "id": "john-grisham.camino-island-2017.9780525527459",
+          "format": "tradePaperback",
+          "publisher": "Random House Large Print",
+          "year": 2017,
+          "isbn13": "9780525527459",
+          "label": "Large print"
+        },
+        {
+          "id": "john-grisham.camino-island-2017.9781524797140",
+          "format": "tradePaperback",
+          "publisher": "Bantam",
+          "year": 2018,
+          "isbn13": "9781524797140",
+          "cover": "covers/john-grisham.camino-island-2017.9781524797140.jpg"
+        },
+        {
+          "id": "john-grisham.camino-island-2017.9781524797157",
+          "format": "massMarketPaperback",
+          "publisher": "Dell books",
+          "year": 2018,
+          "isbn13": "9781524797157",
+          "cover": "covers/john-grisham.camino-island-2017.9781524797157.jpg"
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.the-rooster-bar-2017",
+      "title": "The Rooster Bar",
+      "year": 2017,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "john-grisham.the-rooster-bar-2017.9780385541176",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2017,
+          "isbn13": "9780385541176",
+          "label": "First edition",
+          "cover": "covers/john-grisham.the-rooster-bar-2017.9780385541176.jpg"
+        },
+        {
+          "id": "john-grisham.the-rooster-bar-2017.ebook",
+          "format": "ebook",
+          "year": 2017
+        },
+        {
+          "id": "john-grisham.the-rooster-bar-2017.audiobook",
+          "format": "audiobook",
+          "year": 2017,
+          "cover": "covers/john-grisham.the-rooster-bar-2017.audiobook.jpg"
+        },
+        {
+          "id": "john-grisham.the-rooster-bar-2017.9780385544122",
+          "format": "hardcover",
+          "publisher": "Random House (Large print)",
+          "year": 2017,
+          "isbn13": "9780385544122",
+          "label": "Large print",
+          "cover": "covers/john-grisham.the-rooster-bar-2017.9780385544122.jpg"
+        },
+        {
+          "id": "john-grisham.the-rooster-bar-2017.9780385541183",
+          "format": "massMarketPaperback",
+          "publisher": "Dell",
+          "year": 2017,
+          "isbn13": "9780385541183",
+          "cover": "covers/john-grisham.the-rooster-bar-2017.9780385541183.jpg"
+        },
+        {
+          "id": "john-grisham.the-rooster-bar-2017.9780399565199",
+          "format": "hardcover",
+          "publisher": "Random House Large Print",
+          "year": 2017,
+          "isbn13": "9780399565199",
+          "label": "Large print",
+          "cover": "covers/john-grisham.the-rooster-bar-2017.9780399565199.jpg"
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.the-reckoning-2018",
+      "title": "The Reckoning",
+      "year": 2018,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "john-grisham.the-reckoning-2018.9780385544153",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2018,
+          "isbn13": "9780385544153",
+          "label": "First edition",
+          "cover": "covers/john-grisham.the-reckoning-2018.9780385544153.jpg"
+        },
+        {
+          "id": "john-grisham.the-reckoning-2018.audiobook",
+          "format": "audiobook",
+          "year": 2018,
+          "cover": "covers/john-grisham.the-reckoning-2018.audiobook.jpg"
+        },
+        {
+          "id": "john-grisham.the-reckoning-2018.9780525639312",
+          "format": "tradePaperback",
+          "publisher": "Random House Large Print",
+          "year": 2018,
+          "isbn13": "9780525639312",
+          "label": "Large print",
+          "cover": "covers/john-grisham.the-reckoning-2018.9780525639312.jpg"
+        },
+        {
+          "id": "john-grisham.the-reckoning-2018.ebook",
+          "format": "ebook",
+          "year": 2018
+        },
+        {
+          "id": "john-grisham.the-reckoning-2018.9781984819581",
+          "format": "tradePaperback",
+          "publisher": "Bantam",
+          "year": 2019,
+          "isbn13": "9781984819581",
+          "cover": "covers/john-grisham.the-reckoning-2018.9781984819581.jpg"
+        },
+        {
+          "id": "john-grisham.the-reckoning-2018.9780525620938",
+          "format": "massMarketPaperback",
+          "publisher": "Dell Books",
+          "year": 2019,
+          "isbn13": "9780525620938",
+          "cover": "covers/john-grisham.the-reckoning-2018.9780525620938.jpg"
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.the-guardians-2019",
+      "title": "The Guardians",
+      "year": 2019,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "john-grisham.the-guardians-2019.9780385544184",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2019,
+          "isbn13": "9780385544184",
+          "label": "First edition",
+          "cover": "covers/john-grisham.the-guardians-2019.9780385544184.jpg"
+        },
+        {
+          "id": "john-grisham.the-guardians-2019.9780385544207",
+          "format": "hardcover",
+          "publisher": "Knopf Doubleday Publishing Group",
+          "year": 2019,
+          "isbn13": "9780385544207",
+          "label": "Limited edition"
+        },
+        {
+          "id": "john-grisham.the-guardians-2019.audiobook",
+          "format": "audiobook",
+          "year": 2019
+        },
+        {
+          "id": "john-grisham.the-guardians-2019.ebook",
+          "format": "ebook",
+          "year": 2019
+        },
+        {
+          "id": "john-grisham.the-guardians-2019.9780593129982",
+          "format": "tradePaperback",
+          "publisher": "Bantam Books",
+          "year": 2020,
+          "isbn13": "9780593129982",
+          "cover": "covers/john-grisham.the-guardians-2019.9780593129982.jpg"
+        },
+        {
+          "id": "john-grisham.the-guardians-2019.9780593159217",
+          "format": "massMarketPaperback",
+          "publisher": "Dell",
+          "year": 2020,
+          "isbn13": "9780593159217",
+          "cover": "covers/john-grisham.the-guardians-2019.9780593159217.jpg"
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.theodore-boone-the-accomplice-2019",
+      "title": "Theodore Boone: The Accomplice",
+      "year": 2019,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Theodore Boone",
+      "editions": [
+        {
+          "id": "john-grisham.theodore-boone-the-accomplice-2019.9780525556268",
+          "format": "hardcover",
+          "publisher": "Dutton Children's Books",
+          "year": 2019,
+          "isbn13": "9780525556268",
+          "label": "First edition",
+          "cover": "covers/john-grisham.theodore-boone-the-accomplice-2019.9780525556268.jpg"
+        },
+        {
+          "id": "john-grisham.theodore-boone-the-accomplice-2019.audiobook",
+          "format": "audiobook",
+          "year": 2019
+        },
+        {
+          "id": "john-grisham.theodore-boone-the-accomplice-2019.ebook",
+          "format": "ebook",
+          "year": 2019
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.a-time-for-mercy-2020",
+      "title": "A Time for Mercy",
+      "year": 2020,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Jake Brigance",
+      "editions": [
+        {
+          "id": "john-grisham.a-time-for-mercy-2020.9780385545969",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2020,
+          "isbn13": "9780385545969",
+          "label": "First edition",
+          "cover": "covers/john-grisham.a-time-for-mercy-2020.9780385545969.jpg"
+        },
+        {
+          "id": "john-grisham.a-time-for-mercy-2020.audiobook",
+          "format": "audiobook",
+          "year": 2020,
+          "cover": "covers/john-grisham.a-time-for-mercy-2020.audiobook.jpg"
+        },
+        {
+          "id": "john-grisham.a-time-for-mercy-2020.9780593168592",
+          "format": "tradePaperback",
+          "publisher": "Random House Large Print",
+          "year": 2020,
+          "isbn13": "9780593168592",
+          "label": "Large print",
+          "cover": "covers/john-grisham.a-time-for-mercy-2020.9780593168592.jpg"
+        },
+        {
+          "id": "john-grisham.a-time-for-mercy-2020.ebook",
+          "format": "ebook",
+          "year": 2020
+        },
+        {
+          "id": "john-grisham.a-time-for-mercy-2020.9780593157817",
+          "format": "massMarketPaperback",
+          "publisher": "Dell",
+          "year": 2021,
+          "isbn13": "9780593157817",
+          "cover": "covers/john-grisham.a-time-for-mercy-2020.9780593157817.jpg"
+        },
+        {
+          "id": "john-grisham.a-time-for-mercy-2020.9780593157824",
+          "format": "tradePaperback",
+          "publisher": "Bantam",
+          "year": 2021,
+          "isbn13": "9780593157824",
+          "cover": "covers/john-grisham.a-time-for-mercy-2020.9780593157824.jpg"
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.camino-winds-2020",
+      "title": "Camino Winds",
+      "year": 2020,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Camino Island",
+      "editions": [
+        {
+          "id": "john-grisham.camino-winds-2020.9780385545952",
+          "format": "hardcover",
+          "publisher": "Knopf Doubleday Publishing Group",
+          "year": 2020,
+          "isbn13": "9780385545952",
+          "label": "Limited edition"
+        },
+        {
+          "id": "john-grisham.camino-winds-2020.ebook",
+          "format": "ebook",
+          "year": 2020
+        },
+        {
+          "id": "john-grisham.camino-winds-2020.audiobook",
+          "format": "audiobook",
+          "year": 2020,
+          "cover": "covers/john-grisham.camino-winds-2020.audiobook.jpg"
+        },
+        {
+          "id": "john-grisham.camino-winds-2020.9780385545938",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2020,
+          "isbn13": "9780385545938",
+          "label": "First edition",
+          "cover": "covers/john-grisham.camino-winds-2020.9780385545938.jpg"
+        },
+        {
+          "id": "john-grisham.camino-winds-2020.9780593168615",
+          "format": "tradePaperback",
+          "publisher": "Random House Large Print",
+          "year": 2020,
+          "isbn13": "9780593168615",
+          "label": "Large print",
+          "cover": "covers/john-grisham.camino-winds-2020.9780593168615.jpg"
+        },
+        {
+          "id": "john-grisham.camino-winds-2020.9780593157770",
+          "format": "massMarketPaperback",
+          "publisher": "Dell",
+          "year": 2021,
+          "isbn13": "9780593157770",
+          "cover": "covers/john-grisham.camino-winds-2020.9780593157770.jpg"
+        },
+        {
+          "id": "john-grisham.camino-winds-2020.9780593157787",
+          "format": "tradePaperback",
+          "publisher": "Bantam",
+          "year": 2021,
+          "isbn13": "9780593157787",
+          "cover": "covers/john-grisham.camino-winds-2020.9780593157787.jpg"
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.sooley-2021",
+      "title": "Sooley",
+      "year": 2021,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "john-grisham.sooley-2021.9780385547680",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2021,
+          "isbn13": "9780385547680",
+          "label": "First edition",
+          "cover": "covers/john-grisham.sooley-2021.9780385547680.jpg"
+        },
+        {
+          "id": "john-grisham.sooley-2021.audiobook",
+          "format": "audiobook",
+          "year": 2021,
+          "cover": "covers/john-grisham.sooley-2021.audiobook.jpg"
+        },
+        {
+          "id": "john-grisham.sooley-2021.ebook",
+          "format": "ebook",
+          "year": 2021
+        },
+        {
+          "id": "john-grisham.sooley-2021.9780593459317",
+          "format": "tradePaperback",
+          "publisher": "Random House Large Print",
+          "year": 2021,
+          "isbn13": "9780593459317",
+          "label": "Large print",
+          "cover": "covers/john-grisham.sooley-2021.9780593459317.jpg"
+        },
+        {
+          "id": "john-grisham.sooley-2021.9780593359532",
+          "format": "tradePaperback",
+          "publisher": "Anchor Books",
+          "year": 2022,
+          "isbn13": "9780593359532",
+          "cover": "covers/john-grisham.sooley-2021.9780593359532.jpg"
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.the-judges-list-2021",
+      "title": "The Judge’s List",
+      "year": 2021,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "The Whistler",
+      "editions": [
+        {
+          "id": "john-grisham.the-judges-list-2021.audiobook",
+          "format": "audiobook",
+          "year": 2021,
+          "cover": "covers/john-grisham.the-judges-list-2021.audiobook.jpg"
+        },
+        {
+          "id": "john-grisham.the-judges-list-2021.9780385546027",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2021,
+          "isbn13": "9780385546027",
+          "label": "First edition",
+          "cover": "covers/john-grisham.the-judges-list-2021.9780385546027.jpg"
+        },
+        {
+          "id": "john-grisham.the-judges-list-2021.9780593168530",
+          "format": "tradePaperback",
+          "publisher": "Random House Large Print",
+          "year": 2021,
+          "isbn13": "9780593168530",
+          "label": "Large print",
+          "cover": "covers/john-grisham.the-judges-list-2021.9780593168530.jpg"
+        },
+        {
+          "id": "john-grisham.the-judges-list-2021.ebook",
+          "format": "ebook",
+          "year": 2021
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.sparring-partners-2022",
+      "title": "Sparring Partners",
+      "year": 2022,
+      "coAuthors": [],
+      "kind": "collection",
+      "editions": [
+        {
+          "id": "john-grisham.sparring-partners-2022.9780385549325",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2022,
+          "isbn13": "9780385549325",
+          "label": "First edition",
+          "cover": "covers/john-grisham.sparring-partners-2022.9780385549325.jpg"
+        },
+        {
+          "id": "john-grisham.sparring-partners-2022.audiobook",
+          "format": "audiobook",
+          "year": 2022,
+          "cover": "covers/john-grisham.sparring-partners-2022.audiobook.jpg"
+        },
+        {
+          "id": "john-grisham.sparring-partners-2022.ebook",
+          "format": "ebook",
+          "year": 2023,
+          "cover": "covers/john-grisham.sparring-partners-2022.ebook.jpg"
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.the-boys-from-biloxi-2022",
+      "title": "The Boys from Biloxi",
+      "year": 2022,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "john-grisham.the-boys-from-biloxi-2022.audiobook",
+          "format": "audiobook",
+          "year": 2022,
+          "cover": "covers/john-grisham.the-boys-from-biloxi-2022.audiobook.jpg"
+        },
+        {
+          "id": "john-grisham.the-boys-from-biloxi-2022.9780385548922",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2022,
+          "isbn13": "9780385548922",
+          "label": "First edition",
+          "cover": "covers/john-grisham.the-boys-from-biloxi-2022.9780385548922.jpg"
+        },
+        {
+          "id": "john-grisham.the-boys-from-biloxi-2022.ebook",
+          "format": "ebook",
+          "year": 2022
+        },
+        {
+          "id": "john-grisham.the-boys-from-biloxi-2022.9780593469507",
+          "format": "tradePaperback",
+          "publisher": "Anchor Books",
+          "year": 2023,
+          "isbn13": "9780593469507",
+          "cover": "covers/john-grisham.the-boys-from-biloxi-2022.9780593469507.jpg"
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.the-exchange-2023",
+      "title": "The Exchange",
+      "year": 2023,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "The Firm",
+      "editions": [
+        {
+          "id": "john-grisham.the-exchange-2023.ebook",
+          "format": "ebook",
+          "year": 2023
+        },
+        {
+          "id": "john-grisham.the-exchange-2023.audiobook",
+          "format": "audiobook",
+          "year": 2023
+        },
+        {
+          "id": "john-grisham.the-exchange-2023.9780385548953",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2023,
+          "isbn13": "9780385548953",
+          "label": "First edition",
+          "cover": "covers/john-grisham.the-exchange-2023.9780385548953.jpg"
+        },
+        {
+          "id": "john-grisham.the-exchange-2023.9780593669891",
+          "format": "tradePaperback",
+          "publisher": "Random House Large Print",
+          "year": 2023,
+          "isbn13": "9780593669891",
+          "label": "Large print",
+          "cover": "covers/john-grisham.the-exchange-2023.9780593669891.jpg"
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.camino-ghosts-2024",
+      "title": "Camino Ghosts",
+      "year": 2024,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Camino Island",
+      "editions": [
+        {
+          "id": "john-grisham.camino-ghosts-2024.ebook",
+          "format": "ebook",
+          "year": 2024
+        },
+        {
+          "id": "john-grisham.camino-ghosts-2024.9780385545990",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2024,
+          "isbn13": "9780385545990",
+          "label": "First edition",
+          "cover": "covers/john-grisham.camino-ghosts-2024.9780385545990.jpg"
+        },
+        {
+          "id": "john-grisham.camino-ghosts-2024.audiobook",
+          "format": "audiobook",
+          "year": 2024
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.fourteen-days-2024",
+      "title": "Fourteen Days",
+      "year": 2024,
+      "coAuthors": [],
+      "kind": "anthology",
+      "editions": [
+        {
+          "id": "john-grisham.fourteen-days-2024.audiobook",
+          "format": "audiobook",
+          "year": 2024,
+          "cover": "covers/john-grisham.fourteen-days-2024.audiobook.jpg"
+        },
+        {
+          "id": "john-grisham.fourteen-days-2024.9780358616382",
+          "format": "hardcover",
+          "publisher": "Houghton Mifflin Harcourt Publishing Company",
+          "year": 2024,
+          "isbn13": "9780358616382",
+          "label": "First edition",
+          "cover": "covers/john-grisham.fourteen-days-2024.9780358616382.jpg"
+        },
+        {
+          "id": "john-grisham.fourteen-days-2024.ebook",
+          "format": "ebook",
+          "year": 2024
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.framed-2024",
+      "title": "Framed",
+      "year": 2024,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "john-grisham.framed-2024.ebook",
+          "format": "ebook",
+          "year": 2024
+        },
+        {
+          "id": "john-grisham.framed-2024.9780385550444",
+          "format": "hardcover",
+          "publisher": "Knopf Doubleday Publishing Group",
+          "year": 2024,
+          "isbn13": "9780385550444",
+          "label": "First edition",
+          "cover": "covers/john-grisham.framed-2024.9780385550444.jpg"
+        },
+        {
+          "id": "john-grisham.framed-2024.audiobook",
+          "format": "audiobook",
+          "year": 2024
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.the-widow-2025",
+      "title": "The Widow",
+      "year": 2025,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "john-grisham.the-widow-2025.9780385548984",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2025,
+          "isbn13": "9780385548984",
+          "label": "First edition",
+          "cover": "covers/john-grisham.the-widow-2025.9780385548984.jpg"
+        },
+        {
+          "id": "john-grisham.the-widow-2025.audiobook",
+          "format": "audiobook",
+          "year": 2025
+        },
+        {
+          "id": "john-grisham.the-widow-2025.ebook",
+          "format": "ebook",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.the-french-illusion-2026",
+      "title": "The French Illusion",
+      "year": 2026,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "john-grisham.the-french-illusion-2026.9780385550543",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2026,
+          "isbn13": "9780385550543",
+          "label": "First edition",
+          "cover": "covers/john-grisham.the-french-illusion-2026.9780385550543.jpg"
+        },
+        {
+          "id": "john-grisham.the-french-illusion-2026.audiobook",
+          "format": "audiobook",
+          "year": 2026
+        },
+        {
+          "id": "john-grisham.the-french-illusion-2026.ebook",
+          "format": "ebook",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.the-law-student-2026",
+      "title": "The Law Student",
+      "year": 2026,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "john-grisham.the-law-student-2026.manual",
+          "format": "ebook",
+          "publisher": "Doubleday",
+          "year": 2026,
+          "isbn13": "9780385553834"
+        }
+      ]
+    },
+    {
+      "id": "john-grisham.shaken-2028",
+      "title": "Shaken",
+      "year": 2028,
+      "coAuthors": [],
+      "kind": "nonfiction",
+      "editions": [
+        {
+          "id": "john-grisham.shaken-2028.manual",
+          "format": "ebook",
+          "publisher": "Doubleday",
+          "year": 2028,
+          "isbn13": "9780385552707",
+          "label": "First edition",
+          "cover": "covers/john-grisham.shaken-2028.manual.jpg"
+        }
+      ]
+    }
+  ],
+  "adaptations": [
+    {
+      "id": "john-grisham.adaptation.the-firm-1993",
+      "title": "The Firm",
+      "year": 1993,
+      "kind": "film",
+      "sources": [{ "bookID": "john-grisham.the-firm-1991", "storyID": "john-grisham.story.the-firm" }]
+    },
+    {
+      "id": "john-grisham.adaptation.the-pelican-brief-1993",
+      "title": "The Pelican Brief",
+      "year": 1993,
+      "kind": "film",
+      "sources": [{ "bookID": "john-grisham.the-pelican-brief-1992", "storyID": "john-grisham.story.the-pelican-brief" }]
+    },
+    {
+      "id": "john-grisham.adaptation.the-client-1994",
+      "title": "The Client",
+      "year": 1994,
+      "kind": "film",
+      "sources": [{ "bookID": "john-grisham.the-client-1993", "storyID": "john-grisham.story.the-client" }]
+    },
+    {
+      "id": "john-grisham.adaptation.the-client-1995",
+      "title": "The Client",
+      "year": 1995,
+      "kind": "series",
+      "sources": [{ "bookID": "john-grisham.the-client-1993", "storyID": "john-grisham.story.the-client" }]
+    },
+    {
+      "id": "john-grisham.adaptation.a-time-to-kill-1996",
+      "title": "A Time to Kill",
+      "year": 1996,
+      "kind": "film",
+      "sources": [{ "bookID": "john-grisham.a-time-to-kill-1989", "storyID": "john-grisham.story.a-time-to-kill" }]
+    },
+    {
+      "id": "john-grisham.adaptation.the-chamber-1996",
+      "title": "The Chamber",
+      "year": 1996,
+      "kind": "film",
+      "sources": [{ "bookID": "john-grisham.the-chamber-1994", "storyID": "john-grisham.story.the-chamber" }]
+    },
+    {
+      "id": "john-grisham.adaptation.the-rainmaker-1997",
+      "title": "The Rainmaker",
+      "year": 1997,
+      "kind": "film",
+      "sources": [{ "bookID": "john-grisham.the-rainmaker-1995", "storyID": "john-grisham.story.the-rainmaker" }]
+    },
+    {
+      "id": "john-grisham.adaptation.runaway-jury-2003",
+      "title": "Runaway Jury",
+      "year": 2003,
+      "kind": "film",
+      "sources": [{ "bookID": "john-grisham.the-runaway-jury-1996", "storyID": "john-grisham.story.the-runaway-jury" }]
+    },
+    {
+      "id": "john-grisham.adaptation.a-painted-house-2003",
+      "title": "A Painted House",
+      "year": 2003,
+      "kind": "film",
+      "sources": [{ "bookID": "john-grisham.a-painted-house-2001", "storyID": "john-grisham.story.a-painted-house" }]
+    },
+    {
+      "id": "john-grisham.adaptation.christmas-with-the-kranks-2004",
+      "title": "Christmas with the Kranks",
+      "year": 2004,
+      "kind": "film",
+      "sources": [{ "bookID": "john-grisham.skipping-christmas-2001", "storyID": "john-grisham.story.skipping-christmas" }]
+    },
+    {
+      "id": "john-grisham.adaptation.the-firm-2012",
+      "title": "The Firm",
+      "year": 2012,
+      "kind": "series",
+      "sources": [{ "bookID": "john-grisham.the-firm-1991", "storyID": "john-grisham.story.the-firm" }]
+    },
+    {
+      "id": "john-grisham.adaptation.the-innocent-man-2018",
+      "title": "The Innocent Man",
+      "year": 2018,
+      "kind": "series",
+      "sources": [{ "bookID": "john-grisham.the-innocent-man-2006", "storyID": "john-grisham.story.the-innocent-man" }]
+    },
+    {
+      "id": "john-grisham.adaptation.the-rainmaker-2025",
+      "title": "The Rainmaker",
+      "year": 2025,
+      "kind": "series",
+      "sources": [{ "bookID": "john-grisham.the-rainmaker-1995", "storyID": "john-grisham.story.the-rainmaker" }]
+    }
+  ],
+  "stories": [
+    {
+      "id": "john-grisham.story.homecoming",
+      "title": "Homecoming",
+      "appearances": [{ "bookID": "john-grisham.sparring-partners-2022", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.strawberry-moon",
+      "title": "Strawberry Moon",
+      "appearances": [{ "bookID": "john-grisham.sparring-partners-2022", "position": 2 }]
+    },
+    {
+      "id": "john-grisham.story.sparring-partners",
+      "title": "Sparring Partners",
+      "appearances": [{ "bookID": "john-grisham.sparring-partners-2022", "position": 3 }]
+    },
+    {
+      "id": "john-grisham.story.blood-drive",
+      "title": "Blood Drive",
+      "appearances": [{ "bookID": "john-grisham.ford-county-2009", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.fetching-raymond",
+      "title": "Fetching Raymond",
+      "appearances": [{ "bookID": "john-grisham.ford-county-2009", "position": 2, "isPrimary": true }, { "bookID": "john-grisham.delta-blues-2009", "position": 18 }, { "bookID": "john-grisham.fetching-raymond-2011", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.fish-files",
+      "title": "Fish Files",
+      "appearances": [{ "bookID": "john-grisham.ford-county-2009", "position": 3, "isPrimary": true }, { "bookID": "john-grisham.fish-files-2011", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.casino",
+      "title": "Casino",
+      "appearances": [{ "bookID": "john-grisham.ford-county-2009", "position": 4, "isPrimary": true }, { "bookID": "john-grisham.casino-2011", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.michaels-room",
+      "title": "Michael’s Room",
+      "appearances": [{ "bookID": "john-grisham.ford-county-2009", "position": 5 }]
+    },
+    {
+      "id": "john-grisham.story.quiet-haven",
+      "title": "Quiet Haven",
+      "appearances": [{ "bookID": "john-grisham.ford-county-2009", "position": 6, "isPrimary": true }, { "bookID": "john-grisham.quiet-haven-2011", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.funny-boy",
+      "title": "Funny Boy",
+      "appearances": [{ "bookID": "john-grisham.ford-county-2009", "position": 7 }]
+    },
+    {
+      "id": "john-grisham.story.the-birthday",
+      "title": "The Birthday",
+      "appearances": [{ "bookID": "john-grisham.legal-briefs-1998", "position": 9 }]
+    },
+    {
+      "id": "john-grisham.story.a-time-to-kill",
+      "title": "A Time to Kill",
+      "year": 1989,
+      "appearances": [{ "bookID": "john-grisham.a-time-to-kill-1989", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.the-firm",
+      "title": "The Firm",
+      "year": 1991,
+      "appearances": [{ "bookID": "john-grisham.the-firm-1991", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.the-pelican-brief",
+      "title": "The Pelican Brief",
+      "year": 1992,
+      "appearances": [{ "bookID": "john-grisham.the-pelican-brief-1992", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.the-client",
+      "title": "The Client",
+      "year": 1993,
+      "appearances": [{ "bookID": "john-grisham.the-client-1993", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.the-chamber",
+      "title": "The Chamber",
+      "year": 1994,
+      "appearances": [{ "bookID": "john-grisham.the-chamber-1994", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.the-rainmaker",
+      "title": "The Rainmaker",
+      "year": 1995,
+      "appearances": [{ "bookID": "john-grisham.the-rainmaker-1995", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.the-runaway-jury",
+      "title": "The Runaway Jury",
+      "year": 1996,
+      "appearances": [{ "bookID": "john-grisham.the-runaway-jury-1996", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.the-partner",
+      "title": "The Partner",
+      "year": 1997,
+      "appearances": [{ "bookID": "john-grisham.the-partner-1997", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.the-street-lawyer",
+      "title": "The Street Lawyer",
+      "year": 1998,
+      "appearances": [{ "bookID": "john-grisham.the-street-lawyer-1998", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.the-testament",
+      "title": "The Testament",
+      "year": 1999,
+      "appearances": [{ "bookID": "john-grisham.the-testament-1999", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.the-brethren",
+      "title": "The Brethren",
+      "year": 2000,
+      "appearances": [{ "bookID": "john-grisham.the-brethren-2000", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.a-painted-house",
+      "title": "A Painted House",
+      "year": 2001,
+      "appearances": [{ "bookID": "john-grisham.a-painted-house-2001", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.skipping-christmas",
+      "title": "Skipping Christmas",
+      "year": 2001,
+      "appearances": [{ "bookID": "john-grisham.skipping-christmas-2001", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.the-summons",
+      "title": "The Summons",
+      "year": 2002,
+      "appearances": [{ "bookID": "john-grisham.the-summons-2002", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.bleachers",
+      "title": "Bleachers",
+      "year": 2003,
+      "appearances": [{ "bookID": "john-grisham.bleachers-2003", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.the-king-of-torts",
+      "title": "The King of Torts",
+      "year": 2003,
+      "appearances": [{ "bookID": "john-grisham.the-king-of-torts-2003", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.the-last-juror",
+      "title": "The Last Juror",
+      "year": 2004,
+      "appearances": [{ "bookID": "john-grisham.the-last-juror-2004", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.the-broker",
+      "title": "The Broker",
+      "year": 2005,
+      "appearances": [{ "bookID": "john-grisham.the-broker-2005", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.the-innocent-man",
+      "title": "The Innocent Man",
+      "year": 2006,
+      "appearances": [{ "bookID": "john-grisham.the-innocent-man-2006", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.playing-for-pizza",
+      "title": "Playing for Pizza",
+      "year": 2007,
+      "appearances": [{ "bookID": "john-grisham.playing-for-pizza-2007", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.the-appeal",
+      "title": "The Appeal",
+      "year": 2008,
+      "appearances": [{ "bookID": "john-grisham.the-appeal-2008", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.the-associate",
+      "title": "The Associate",
+      "year": 2009,
+      "appearances": [{ "bookID": "john-grisham.the-associate-2009", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.the-confession",
+      "title": "The Confession",
+      "year": 2010,
+      "appearances": [{ "bookID": "john-grisham.the-confession-2010", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.theodore-boone-kid-lawyer",
+      "title": "Theodore Boone: Kid Lawyer",
+      "year": 2010,
+      "appearances": [{ "bookID": "john-grisham.theodore-boone-kid-lawyer-2010", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.the-abduction",
+      "title": "The Abduction",
+      "year": 2011,
+      "appearances": [{ "bookID": "john-grisham.the-abduction-2011", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.the-litigators",
+      "title": "The Litigators",
+      "year": 2011,
+      "appearances": [{ "bookID": "john-grisham.the-litigators-2011", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.calico-joe",
+      "title": "Calico Joe",
+      "year": 2012,
+      "appearances": [{ "bookID": "john-grisham.calico-joe-2012", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.the-accused",
+      "title": "The Accused",
+      "year": 2012,
+      "appearances": [{ "bookID": "john-grisham.the-accused-2012", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.the-racketeer",
+      "title": "The Racketeer",
+      "year": 2012,
+      "appearances": [{ "bookID": "john-grisham.the-racketeer-2012", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.sycamore-row",
+      "title": "Sycamore Row",
+      "year": 2013,
+      "appearances": [{ "bookID": "john-grisham.sycamore-row-2013", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.the-activist",
+      "title": "The Activist",
+      "year": 2013,
+      "appearances": [{ "bookID": "john-grisham.the-activist-2013", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.gray-mountain",
+      "title": "Gray Mountain",
+      "year": 2014,
+      "appearances": [{ "bookID": "john-grisham.gray-mountain-2014", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.rogue-lawyer",
+      "title": "Rogue Lawyer",
+      "year": 2015,
+      "appearances": [{ "bookID": "john-grisham.rogue-lawyer-2015", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.the-fugitive",
+      "title": "The Fugitive",
+      "year": 2015,
+      "appearances": [{ "bookID": "john-grisham.the-fugitive-2015", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.the-tumor",
+      "title": "The Tumor",
+      "year": 2015,
+      "appearances": [{ "bookID": "john-grisham.the-tumor-2015", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.partners",
+      "title": "Partners",
+      "year": 2016,
+      "appearances": [{ "bookID": "john-grisham.partners-2016", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.the-scandal",
+      "title": "The Scandal",
+      "year": 2016,
+      "appearances": [{ "bookID": "john-grisham.the-scandal-2016", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.the-whistler",
+      "title": "The Whistler",
+      "year": 2016,
+      "appearances": [{ "bookID": "john-grisham.the-whistler-2016", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.witness-to-a-trial",
+      "title": "Witness to a Trial",
+      "year": 2016,
+      "appearances": [{ "bookID": "john-grisham.witness-to-a-trial-2016", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.camino-island",
+      "title": "Camino Island",
+      "year": 2017,
+      "appearances": [{ "bookID": "john-grisham.camino-island-2017", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.the-rooster-bar",
+      "title": "The Rooster Bar",
+      "year": 2017,
+      "appearances": [{ "bookID": "john-grisham.the-rooster-bar-2017", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.the-reckoning",
+      "title": "The Reckoning",
+      "year": 2018,
+      "appearances": [{ "bookID": "john-grisham.the-reckoning-2018", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.the-guardians",
+      "title": "The Guardians",
+      "year": 2019,
+      "appearances": [{ "bookID": "john-grisham.the-guardians-2019", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.theodore-boone-the-accomplice",
+      "title": "Theodore Boone: The Accomplice",
+      "year": 2019,
+      "appearances": [{ "bookID": "john-grisham.theodore-boone-the-accomplice-2019", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.a-time-for-mercy",
+      "title": "A Time for Mercy",
+      "year": 2020,
+      "appearances": [{ "bookID": "john-grisham.a-time-for-mercy-2020", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.camino-winds",
+      "title": "Camino Winds",
+      "year": 2020,
+      "appearances": [{ "bookID": "john-grisham.camino-winds-2020", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.sooley",
+      "title": "Sooley",
+      "year": 2021,
+      "appearances": [{ "bookID": "john-grisham.sooley-2021", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.the-judges-list",
+      "title": "The Judge’s List",
+      "year": 2021,
+      "appearances": [{ "bookID": "john-grisham.the-judges-list-2021", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.the-boys-from-biloxi",
+      "title": "The Boys from Biloxi",
+      "year": 2022,
+      "appearances": [{ "bookID": "john-grisham.the-boys-from-biloxi-2022", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.the-exchange",
+      "title": "The Exchange",
+      "year": 2023,
+      "appearances": [{ "bookID": "john-grisham.the-exchange-2023", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.camino-ghosts",
+      "title": "Camino Ghosts",
+      "year": 2024,
+      "appearances": [{ "bookID": "john-grisham.camino-ghosts-2024", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.fourteen-days",
+      "title": "Fourteen Days",
+      "year": 2024,
+      "appearances": [{ "bookID": "john-grisham.fourteen-days-2024", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.framed",
+      "title": "Framed",
+      "year": 2024,
+      "appearances": [{ "bookID": "john-grisham.framed-2024", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.the-widow",
+      "title": "The Widow",
+      "year": 2025,
+      "appearances": [{ "bookID": "john-grisham.the-widow-2025", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.the-french-illusion",
+      "title": "The French Illusion",
+      "year": 2026,
+      "appearances": [{ "bookID": "john-grisham.the-french-illusion-2026", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.the-law-student",
+      "title": "The Law Student",
+      "year": 2026,
+      "appearances": [{ "bookID": "john-grisham.the-law-student-2026", "position": 1 }]
+    },
+    {
+      "id": "john-grisham.story.shaken",
+      "title": "Shaken",
+      "year": 2028,
+      "appearances": [{ "bookID": "john-grisham.shaken-2028", "position": 1 }]
+    }
+  ]
+}

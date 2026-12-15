@@ -1,0 +1,1520 @@
+{
+  "id": "peter-straub",
+  "name": "Peter Straub",
+  "books": [
+    {
+      "id": "peter-straub.marriages-1973",
+      "title": "Marriages",
+      "year": 1973,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "peter-straub.marriages-1973.9780233963846",
+          "format": "hardcover",
+          "publisher": "André Deutsch",
+          "year": 1973,
+          "isbn13": "9780233963846",
+          "cover": "covers/peter-straub.marriages-1973.9780233963846.jpg"
+        },
+        {
+          "id": "peter-straub.marriages-1973.9780698104860",
+          "format": "hardcover",
+          "publisher": "Coward, McCann & Geoghegan",
+          "year": 1973,
+          "isbn13": "9780698104860"
+        }
+      ]
+    },
+    {
+      "id": "peter-straub.julia-1975",
+      "title": "Julia",
+      "year": 1975,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "peter-straub.julia-1975.9780698106956",
+          "format": "hardcover",
+          "publisher": "Coward, McCann & Geoghegan",
+          "year": 1975,
+          "isbn13": "9780698106956",
+          "label": "First edition",
+          "cover": "covers/peter-straub.julia-1975.9780698106956.jpg"
+        },
+        {
+          "id": "peter-straub.julia-1975.9780224011914",
+          "format": "hardcover",
+          "publisher": "Jonathan Cape",
+          "year": 1976,
+          "isbn13": "9780224011914"
+        },
+        {
+          "id": "peter-straub.julia-1975.9780671807511",
+          "format": "massMarketPaperback",
+          "publisher": "Pocket Books",
+          "year": 1977,
+          "isbn13": "9780671807511"
+        },
+        {
+          "id": "peter-straub.julia-1975.9780345438652",
+          "format": "massMarketPaperback",
+          "publisher": "Ballantine Books",
+          "year": 2000,
+          "isbn13": "9780345438652",
+          "cover": "covers/peter-straub.julia-1975.9780345438652.jpg"
+        },
+        {
+          "id": "peter-straub.julia-1975.ebook",
+          "format": "ebook",
+          "year": 2014,
+          "cover": "covers/peter-straub.julia-1975.ebook.jpg"
+        }
+      ]
+    },
+    {
+      "id": "peter-straub.if-you-could-see-me-now-1977",
+      "title": "If You Could See Me Now",
+      "year": 1977,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "peter-straub.if-you-could-see-me-now-1977.9780698108172",
+          "format": "hardcover",
+          "publisher": "Coward, McCann & Geoghegan",
+          "year": 1977,
+          "isbn13": "9780698108172",
+          "label": "First edition",
+          "cover": "covers/peter-straub.if-you-could-see-me-now-1977.9780698108172.jpg"
+        },
+        {
+          "id": "peter-straub.if-you-could-see-me-now-1977.9780224013451",
+          "format": "hardcover",
+          "publisher": "Jonathan Cape",
+          "year": 1977,
+          "isbn13": "9780224013451"
+        },
+        {
+          "id": "peter-straub.if-you-could-see-me-now-1977.9780671506339",
+          "format": "massMarketPaperback",
+          "publisher": "Pocket Books",
+          "year": 1983,
+          "isbn13": "9780671506339"
+        },
+        {
+          "id": "peter-straub.if-you-could-see-me-now-1977.9780345438676",
+          "format": "massMarketPaperback",
+          "publisher": "Ballantine Books",
+          "year": 2000,
+          "isbn13": "9780345438676",
+          "cover": "covers/peter-straub.if-you-could-see-me-now-1977.9780345438676.jpg"
+        },
+        {
+          "id": "peter-straub.if-you-could-see-me-now-1977.ebook",
+          "format": "ebook",
+          "year": 2015,
+          "cover": "covers/peter-straub.if-you-could-see-me-now-1977.ebook.jpg"
+        }
+      ]
+    },
+    {
+      "id": "peter-straub.ghost-story-1979",
+      "title": "Ghost Story",
+      "year": 1979,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "peter-straub.ghost-story-1979.9780698109599",
+          "format": "hardcover",
+          "publisher": "Coward, McCann & Geoghegan",
+          "year": 1979,
+          "isbn13": "9780698109599",
+          "label": "First edition",
+          "cover": "covers/peter-straub.ghost-story-1979.9780698109599.jpg"
+        },
+        {
+          "id": "peter-straub.ghost-story-1979.9780224016865",
+          "format": "hardcover",
+          "publisher": "Jonathan Cape",
+          "year": 1979,
+          "isbn13": "9780224016865"
+        },
+        {
+          "id": "peter-straub.ghost-story-1979.9780671826857",
+          "format": "massMarketPaperback",
+          "publisher": "Pocket Books",
+          "year": 1980,
+          "isbn13": "9780671826857",
+          "cover": "covers/peter-straub.ghost-story-1979.9780671826857.jpg"
+        },
+        {
+          "id": "peter-straub.ghost-story-1979.9780575084643",
+          "format": "tradePaperback",
+          "publisher": "Gollancz",
+          "year": 2008,
+          "isbn13": "9780575084643",
+          "cover": "covers/peter-straub.ghost-story-1979.9780575084643.jpg"
+        },
+        {
+          "id": "peter-straub.ghost-story-1979.9780593198100",
+          "format": "tradePaperback",
+          "publisher": "Berkley",
+          "year": 2020,
+          "isbn13": "9780593198100",
+          "cover": "covers/peter-straub.ghost-story-1979.9780593198100.jpg"
+        },
+        {
+          "id": "peter-straub.ghost-story-1979.audiobook",
+          "format": "audiobook",
+          "year": 2015,
+          "cover": "covers/peter-straub.ghost-story-1979.audiobook.jpg"
+        }
+      ]
+    },
+    {
+      "id": "peter-straub.shadowland-1980",
+      "title": "Shadowland",
+      "year": 1980,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "peter-straub.shadowland-1980.9780698110458",
+          "format": "hardcover",
+          "publisher": "Coward, McCann & Geoghegan",
+          "year": 1980,
+          "isbn13": "9780698110458",
+          "label": "First edition",
+          "cover": "covers/peter-straub.shadowland-1980.9780698110458.jpg"
+        },
+        {
+          "id": "peter-straub.shadowland-1980.9780425050569",
+          "format": "massMarketPaperback",
+          "publisher": "Berkley Books",
+          "year": 1981,
+          "isbn13": "9780425050569",
+          "cover": "covers/peter-straub.shadowland-1980.9780425050569.jpg"
+        },
+        {
+          "id": "peter-straub.shadowland-1980.9781887368001",
+          "format": "hardcover",
+          "publisher": "Gauntlet Press",
+          "year": 1995,
+          "isbn13": "9781887368001"
+        },
+        {
+          "id": "peter-straub.shadowland-1980.9780007119578",
+          "format": "tradePaperback",
+          "publisher": "Voyager",
+          "year": 2001,
+          "isbn13": "9780007119578",
+          "cover": "covers/peter-straub.shadowland-1980.9780007119578.jpg"
+        },
+        {
+          "id": "peter-straub.shadowland-1980.9780425188224",
+          "format": "massMarketPaperback",
+          "publisher": "Berkley Books",
+          "year": 2003,
+          "isbn13": "9780425188224",
+          "cover": "covers/peter-straub.shadowland-1980.9780425188224.jpg"
+        },
+        {
+          "id": "peter-straub.shadowland-1980.audiobook",
+          "format": "audiobook",
+          "year": 2003,
+          "cover": "covers/peter-straub.shadowland-1980.audiobook.jpg"
+        }
+      ]
+    },
+    {
+      "id": "peter-straub.floating-dragon-1982",
+      "title": "Floating Dragon",
+      "year": 1982,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "peter-straub.floating-dragon-1982.9780934438681",
+          "format": "hardcover",
+          "publisher": "Underwood-Miller",
+          "year": 1982,
+          "isbn13": "9780934438681",
+          "label": "Limited edition, signed",
+          "cover": "covers/peter-straub.floating-dragon-1982.9780934438681.jpg"
+        },
+        {
+          "id": "peter-straub.floating-dragon-1982.9780399127724",
+          "format": "hardcover",
+          "publisher": "G.P. Putnam's Sons",
+          "year": 1983,
+          "isbn13": "9780399127724",
+          "label": "First trade edition",
+          "cover": "covers/peter-straub.floating-dragon-1982.9780399127724.jpg"
+        },
+        {
+          "id": "peter-straub.floating-dragon-1982.9780425062852",
+          "format": "massMarketPaperback",
+          "publisher": "Berkley Books",
+          "year": 1984,
+          "isbn13": "9780425062852",
+          "cover": "covers/peter-straub.floating-dragon-1982.9780425062852.jpg"
+        },
+        {
+          "id": "peter-straub.floating-dragon-1982.9781587671807",
+          "format": "hardcover",
+          "publisher": "Cemetery Dance Publications",
+          "year": 2013,
+          "isbn13": "9781587671807",
+          "cover": "covers/peter-straub.floating-dragon-1982.9781587671807.jpg"
+        },
+        {
+          "id": "peter-straub.floating-dragon-1982.ebook",
+          "format": "ebook",
+          "year": 2021,
+          "cover": "covers/peter-straub.floating-dragon-1982.ebook.jpg"
+        }
+      ]
+    },
+    {
+      "id": "peter-straub.the-talisman-1984",
+      "title": "The Talisman",
+      "year": 1984,
+      "coAuthors": [
+        "Stephen King"
+      ],
+      "kind": "novel",
+      "series": "Talisman",
+      "editions": [
+        {
+          "id": "peter-straub.the-talisman-1984.9780670691999",
+          "format": "hardcover",
+          "publisher": "Viking / G.P. Putnam's Sons",
+          "year": 1984,
+          "isbn13": "9780670691999",
+          "label": "First edition",
+          "cover": "covers/peter-straub.the-talisman-1984.9780670691999.jpg"
+        },
+        {
+          "id": "peter-straub.the-talisman-1984.9780425081815",
+          "format": "massMarketPaperback",
+          "publisher": "Berkley Books",
+          "year": 1985,
+          "isbn13": "9780425081815",
+          "cover": "covers/peter-straub.the-talisman-1984.9780425081815.jpg"
+        },
+        {
+          "id": "peter-straub.the-talisman-1984.9780345444882",
+          "format": "massMarketPaperback",
+          "publisher": "Ballantine Books",
+          "year": 2001,
+          "isbn13": "9780345444882",
+          "cover": "covers/peter-straub.the-talisman-1984.9780345444882.jpg"
+        },
+        {
+          "id": "peter-straub.the-talisman-1984.audiobook",
+          "format": "audiobook",
+          "year": 2001,
+          "cover": "covers/peter-straub.the-talisman-1984.audiobook.jpg"
+        },
+        {
+          "id": "peter-straub.the-talisman-1984.ebook",
+          "format": "ebook",
+          "year": 2001,
+          "cover": "covers/peter-straub.the-talisman-1984.ebook.jpg"
+        },
+        {
+          "id": "peter-straub.the-talisman-1984.9780375507779",
+          "format": "hardcover",
+          "publisher": "Random House",
+          "year": 2001,
+          "isbn13": "9780375507779",
+          "cover": "covers/peter-straub.the-talisman-1984.9780375507779.jpg"
+        },
+        {
+          "id": "peter-straub.the-talisman-1984.9781451697216",
+          "format": "massMarketPaperback",
+          "publisher": "Pocket Books",
+          "year": 2012,
+          "isbn13": "9781451697216"
+        },
+        {
+          "id": "peter-straub.the-talisman-1984.9781501192272",
+          "format": "tradePaperback",
+          "publisher": "Gallery Books",
+          "year": 2018,
+          "isbn13": "9781501192272",
+          "cover": "covers/peter-straub.the-talisman-1984.9781501192272.jpg"
+        },
+        {
+          "id": "peter-straub.the-talisman-1984.9781668035061",
+          "format": "massMarketPaperback",
+          "publisher": "Pocket Books",
+          "year": 2024,
+          "isbn13": "9781668035061"
+        }
+      ]
+    },
+    {
+      "id": "peter-straub.wild-animals-1984",
+      "title": "Wild Animals",
+      "year": 1984,
+      "coAuthors": [],
+      "kind": "collection",
+      "editions": [
+        {
+          "id": "peter-straub.wild-animals-1984.9780399130137",
+          "format": "hardcover",
+          "publisher": "G.P. Putnam's Sons",
+          "year": 1984,
+          "isbn13": "9780399130137",
+          "label": "First edition",
+          "cover": "covers/peter-straub.wild-animals-1984.9780399130137.jpg"
+        }
+      ]
+    },
+    {
+      "id": "peter-straub.under-venus-1985",
+      "title": "Under Venus",
+      "year": 1985,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "peter-straub.under-venus-1985.9780425070338",
+          "format": "massMarketPaperback",
+          "publisher": "Berkley Books",
+          "year": 1985,
+          "isbn13": "9780425070338",
+          "label": "First edition",
+          "cover": "covers/peter-straub.under-venus-1985.9780425070338.jpg"
+        },
+        {
+          "id": "peter-straub.under-venus-1985.9781588810014",
+          "format": "hardcover",
+          "publisher": "Stealth Press",
+          "year": 2000,
+          "isbn13": "9781588810014",
+          "cover": "covers/peter-straub.under-venus-1985.9781588810014.jpg"
+        }
+      ]
+    },
+    {
+      "id": "peter-straub.blue-rose-1985",
+      "title": "Blue Rose",
+      "year": 1985,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "peter-straub.blue-rose-1985.9780887330056",
+          "format": "hardcover",
+          "publisher": "Underwood-Miller",
+          "year": 1985,
+          "isbn13": "9780887330056",
+          "label": "Limited edition, signed"
+        },
+        {
+          "id": "peter-straub.blue-rose-1985.9780146001079",
+          "format": "massMarketPaperback",
+          "publisher": "Penguin Books",
+          "year": 1995,
+          "isbn13": "9780146001079",
+          "cover": "covers/peter-straub.blue-rose-1985.9780146001079.jpg"
+        }
+      ]
+    },
+    {
+      "id": "peter-straub.koko-1988",
+      "title": "Koko",
+      "year": 1988,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Blue Rose",
+      "editions": [
+        {
+          "id": "peter-straub.koko-1988.9780525246602",
+          "format": "hardcover",
+          "publisher": "E.P. Dutton",
+          "year": 1988,
+          "isbn13": "9780525246602",
+          "label": "First edition",
+          "cover": "covers/peter-straub.koko-1988.9780525246602.jpg"
+        },
+        {
+          "id": "peter-straub.koko-1988.9780670801312",
+          "format": "hardcover",
+          "publisher": "Viking",
+          "year": 1988,
+          "isbn13": "9780670801312"
+        },
+        {
+          "id": "peter-straub.koko-1988.9780451162144",
+          "format": "massMarketPaperback",
+          "publisher": "Signet",
+          "year": 1989,
+          "isbn13": "9780451162144",
+          "cover": "covers/peter-straub.koko-1988.9780451162144.jpg"
+        },
+        {
+          "id": "peter-straub.koko-1988.9780007103676",
+          "format": "tradePaperback",
+          "publisher": "HarperCollins",
+          "year": 2001,
+          "isbn13": "9780007103676",
+          "cover": "covers/peter-straub.koko-1988.9780007103676.jpg"
+        },
+        {
+          "id": "peter-straub.koko-1988.ebook",
+          "format": "ebook",
+          "year": 2009,
+          "cover": "covers/peter-straub.koko-1988.ebook.jpg"
+        },
+        {
+          "id": "peter-straub.koko-1988.audiobook",
+          "format": "audiobook",
+          "year": 1999,
+          "cover": "covers/peter-straub.koko-1988.audiobook.jpg"
+        }
+      ]
+    },
+    {
+      "id": "peter-straub.mystery-1990",
+      "title": "Mystery",
+      "year": 1990,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Blue Rose",
+      "editions": [
+        {
+          "id": "peter-straub.mystery-1990.9780525248187",
+          "format": "hardcover",
+          "publisher": "E.P. Dutton",
+          "year": 1990,
+          "isbn13": "9780525248187",
+          "label": "First edition",
+          "cover": "covers/peter-straub.mystery-1990.9780525248187.jpg"
+        },
+        {
+          "id": "peter-straub.mystery-1990.9780451168696",
+          "format": "massMarketPaperback",
+          "publisher": "Signet",
+          "year": 1991,
+          "isbn13": "9780451168696",
+          "cover": "covers/peter-straub.mystery-1990.9780451168696.jpg"
+        },
+        {
+          "id": "peter-straub.mystery-1990.9780586209585",
+          "format": "tradePaperback",
+          "publisher": "HarperCollins",
+          "year": 2001,
+          "isbn13": "9780586209585",
+          "cover": "covers/peter-straub.mystery-1990.9780586209585.jpg"
+        },
+        {
+          "id": "peter-straub.mystery-1990.ebook",
+          "format": "ebook",
+          "year": 2010,
+          "cover": "covers/peter-straub.mystery-1990.ebook.jpg"
+        },
+        {
+          "id": "peter-straub.mystery-1990.audiobook",
+          "format": "audiobook",
+          "year": 1999,
+          "cover": "covers/peter-straub.mystery-1990.audiobook.jpg"
+        }
+      ]
+    },
+    {
+      "id": "peter-straub.houses-without-doors-1990",
+      "title": "Houses Without Doors",
+      "year": 1990,
+      "coAuthors": [],
+      "kind": "collection",
+      "editions": [
+        {
+          "id": "peter-straub.houses-without-doors-1990.9780525249245",
+          "format": "hardcover",
+          "publisher": "E.P. Dutton",
+          "year": 1990,
+          "isbn13": "9780525249245",
+          "label": "First edition",
+          "cover": "covers/peter-straub.houses-without-doors-1990.9780525249245.jpg"
+        },
+        {
+          "id": "peter-straub.houses-without-doors-1990.9780451170828",
+          "format": "massMarketPaperback",
+          "publisher": "Signet",
+          "year": 1991,
+          "isbn13": "9780451170828",
+          "cover": "covers/peter-straub.houses-without-doors-1990.9780451170828.jpg"
+        },
+        {
+          "id": "peter-straub.houses-without-doors-1990.audiobook",
+          "format": "audiobook",
+          "year": 2015,
+          "cover": "covers/peter-straub.houses-without-doors-1990.audiobook.jpg"
+        }
+      ]
+    },
+    {
+      "id": "peter-straub.mrs-god-1990",
+      "title": "Mrs. God",
+      "year": 1990,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "peter-straub.mrs-god-1990.9780937986967",
+          "format": "hardcover",
+          "publisher": "Donald M. Grant",
+          "year": 1990,
+          "isbn13": "9780937986967",
+          "label": "Deluxe limited edition, signed"
+        },
+        {
+          "id": "peter-straub.mrs-god-1990.9780937986974",
+          "format": "hardcover",
+          "publisher": "Donald M. Grant",
+          "year": 1991,
+          "isbn13": "9780937986974",
+          "label": "Trade edition"
+        },
+        {
+          "id": "peter-straub.mrs-god-1990.9781605984070",
+          "format": "tradePaperback",
+          "publisher": "Pegasus Crime",
+          "year": 2013,
+          "isbn13": "9781605984070",
+          "cover": "covers/peter-straub.mrs-god-1990.9781605984070.jpg"
+        },
+        {
+          "id": "peter-straub.mrs-god-1990.ebook",
+          "format": "ebook",
+          "year": 2012,
+          "cover": "covers/peter-straub.mrs-god-1990.ebook.jpg"
+        },
+        {
+          "id": "peter-straub.mrs-god-1990.audiobook",
+          "format": "audiobook",
+          "year": 1991,
+          "cover": "covers/peter-straub.mrs-god-1990.audiobook.jpg"
+        }
+      ]
+    },
+    {
+      "id": "peter-straub.the-throat-1993",
+      "title": "The Throat",
+      "year": 1993,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Blue Rose",
+      "editions": [
+        {
+          "id": "peter-straub.the-throat-1993.9780525935032",
+          "format": "hardcover",
+          "publisher": "E.P. Dutton",
+          "year": 1993,
+          "isbn13": "9780525935032",
+          "label": "First edition",
+          "cover": "covers/peter-straub.the-throat-1993.9780525935032.jpg"
+        },
+        {
+          "id": "peter-straub.the-throat-1993.9780451179180",
+          "format": "massMarketPaperback",
+          "publisher": "Signet",
+          "year": 1994,
+          "isbn13": "9780451179180",
+          "cover": "covers/peter-straub.the-throat-1993.9780451179180.jpg"
+        },
+        {
+          "id": "peter-straub.the-throat-1993.ebook",
+          "format": "ebook",
+          "year": 2010,
+          "cover": "covers/peter-straub.the-throat-1993.ebook.jpg"
+        },
+        {
+          "id": "peter-straub.the-throat-1993.audiobook",
+          "format": "audiobook",
+          "year": 2011,
+          "cover": "covers/peter-straub.the-throat-1993.audiobook.jpg"
+        }
+      ]
+    },
+    {
+      "id": "peter-straub.the-hellfire-club-1996",
+      "title": "The Hellfire Club",
+      "year": 1996,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "peter-straub.the-hellfire-club-1996.9780679401377",
+          "format": "hardcover",
+          "publisher": "Random House",
+          "year": 1996,
+          "isbn13": "9780679401377",
+          "label": "First edition",
+          "cover": "covers/peter-straub.the-hellfire-club-1996.9780679401377.jpg"
+        },
+        {
+          "id": "peter-straub.the-hellfire-club-1996.9780345477279",
+          "format": "massMarketPaperback",
+          "publisher": "Ballantine Books",
+          "year": 2004,
+          "isbn13": "9780345477279",
+          "cover": "covers/peter-straub.the-hellfire-club-1996.9780345477279.jpg"
+        },
+        {
+          "id": "peter-straub.the-hellfire-club-1996.ebook",
+          "format": "ebook",
+          "year": 2004,
+          "cover": "covers/peter-straub.the-hellfire-club-1996.ebook.jpg"
+        }
+      ]
+    },
+    {
+      "id": "peter-straub.mr-x-1999",
+      "title": "Mr. X",
+      "year": 1999,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "peter-straub.mr-x-1999.9780679401384",
+          "format": "hardcover",
+          "publisher": "Random House",
+          "year": 1999,
+          "isbn13": "9780679401384",
+          "label": "First edition",
+          "cover": "covers/peter-straub.mr-x-1999.9780679401384.jpg"
+        },
+        {
+          "id": "peter-straub.mr-x-1999.9780449149904",
+          "format": "tradePaperback",
+          "publisher": "Ballantine Books",
+          "year": 2000,
+          "isbn13": "9780449149904",
+          "cover": "covers/peter-straub.mr-x-1999.9780449149904.jpg"
+        },
+        {
+          "id": "peter-straub.mr-x-1999.9780002259552",
+          "format": "tradePaperback",
+          "publisher": "HarperCollins",
+          "year": 2000,
+          "isbn13": "9780002259552",
+          "cover": "covers/peter-straub.mr-x-1999.9780002259552.jpg"
+        },
+        {
+          "id": "peter-straub.mr-x-1999.audiobook",
+          "format": "audiobook",
+          "year": 1999,
+          "cover": "covers/peter-straub.mr-x-1999.audiobook.jpg"
+        }
+      ]
+    },
+    {
+      "id": "peter-straub.pork-pie-hat-1999",
+      "title": "Pork Pie Hat",
+      "year": 1999,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "peter-straub.pork-pie-hat-1999.9780752825120",
+          "format": "hardcover",
+          "publisher": "Orion",
+          "year": 1999,
+          "isbn13": "9780752825120",
+          "label": "First edition",
+          "cover": "covers/peter-straub.pork-pie-hat-1999.9780752825120.jpg"
+        },
+        {
+          "id": "peter-straub.pork-pie-hat-1999.9781587672323",
+          "format": "hardcover",
+          "publisher": "Cemetery Dance Publications",
+          "year": 2010,
+          "isbn13": "9781587672323",
+          "cover": "covers/peter-straub.pork-pie-hat-1999.9781587672323.jpg"
+        }
+      ]
+    },
+    {
+      "id": "peter-straub.magic-terror-2000",
+      "title": "Magic Terror",
+      "year": 2000,
+      "coAuthors": [],
+      "kind": "collection",
+      "editions": [
+        {
+          "id": "peter-straub.magic-terror-2000.9780375503931",
+          "format": "hardcover",
+          "publisher": "Random House",
+          "year": 2000,
+          "isbn13": "9780375503931",
+          "label": "First edition",
+          "cover": "covers/peter-straub.magic-terror-2000.9780375503931.jpg"
+        },
+        {
+          "id": "peter-straub.magic-terror-2000.9780449006887",
+          "format": "massMarketPaperback",
+          "publisher": "Fawcett",
+          "year": 2001,
+          "isbn13": "9780449006887",
+          "cover": "covers/peter-straub.magic-terror-2000.9780449006887.jpg"
+        },
+        {
+          "id": "peter-straub.magic-terror-2000.9780007109913",
+          "format": "tradePaperback",
+          "publisher": "HarperCollins",
+          "year": 2002,
+          "isbn13": "9780007109913",
+          "cover": "covers/peter-straub.magic-terror-2000.9780007109913.jpg"
+        },
+        {
+          "id": "peter-straub.magic-terror-2000.ebook",
+          "format": "ebook",
+          "year": 2000,
+          "cover": "covers/peter-straub.magic-terror-2000.ebook.jpg"
+        }
+      ]
+    },
+    {
+      "id": "peter-straub.black-house-2001",
+      "title": "Black House",
+      "year": 2001,
+      "coAuthors": [
+        "Stephen King"
+      ],
+      "kind": "novel",
+      "series": "Talisman",
+      "editions": [
+        {
+          "id": "peter-straub.black-house-2001.audiobook",
+          "format": "audiobook",
+          "year": 2001,
+          "cover": "covers/peter-straub.black-house-2001.audiobook.jpg"
+        },
+        {
+          "id": "peter-straub.black-house-2001.9780375504396",
+          "format": "hardcover",
+          "publisher": "Random House",
+          "year": 2001,
+          "isbn13": "9780375504396",
+          "label": "First edition",
+          "cover": "covers/peter-straub.black-house-2001.9780375504396.jpg"
+        },
+        {
+          "id": "peter-straub.black-house-2001.ebook",
+          "format": "ebook",
+          "year": 2001,
+          "cover": "covers/peter-straub.black-house-2001.ebook.jpg"
+        },
+        {
+          "id": "peter-straub.black-house-2001.9780345441034",
+          "format": "massMarketPaperback",
+          "publisher": "Ballantine Books",
+          "year": 2002,
+          "isbn13": "9780345441034",
+          "cover": "covers/peter-straub.black-house-2001.9780345441034.jpg"
+        },
+        {
+          "id": "peter-straub.black-house-2001.9780345470638",
+          "format": "tradePaperback",
+          "publisher": "Ballantine Books",
+          "year": 2003,
+          "isbn13": "9780345470638",
+          "cover": "covers/peter-straub.black-house-2001.9780345470638.jpg"
+        },
+        {
+          "id": "peter-straub.black-house-2001.9781451697735",
+          "format": "massMarketPaperback",
+          "publisher": "Pocket Books",
+          "year": 2012,
+          "isbn13": "9781451697735"
+        },
+        {
+          "id": "peter-straub.black-house-2001.9781501192296",
+          "format": "tradePaperback",
+          "publisher": "Gallery Books",
+          "year": 2018,
+          "isbn13": "9781501192296",
+          "cover": "covers/peter-straub.black-house-2001.9781501192296.jpg"
+        }
+      ]
+    },
+    {
+      "id": "peter-straub.lost-boy-lost-girl-2003",
+      "title": "lost boy lost girl",
+      "year": 2003,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Underhill",
+      "editions": [
+        {
+          "id": "peter-straub.lost-boy-lost-girl-2003.9781400060924",
+          "format": "hardcover",
+          "publisher": "Random House",
+          "year": 2003,
+          "isbn13": "9781400060924",
+          "label": "First edition",
+          "cover": "covers/peter-straub.lost-boy-lost-girl-2003.9781400060924.jpg"
+        },
+        {
+          "id": "peter-straub.lost-boy-lost-girl-2003.9780007142309",
+          "format": "hardcover",
+          "publisher": "HarperCollins",
+          "year": 2003,
+          "isbn13": "9780007142309",
+          "cover": "covers/peter-straub.lost-boy-lost-girl-2003.9780007142309.jpg"
+        },
+        {
+          "id": "peter-straub.lost-boy-lost-girl-2003.ebook",
+          "format": "ebook",
+          "year": 2003,
+          "cover": "covers/peter-straub.lost-boy-lost-girl-2003.ebook.jpg"
+        }
+      ]
+    },
+    {
+      "id": "peter-straub.in-the-night-room-2004",
+      "title": "In the Night Room",
+      "year": 2004,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Underhill",
+      "editions": [
+        {
+          "id": "peter-straub.in-the-night-room-2004.9781400062522",
+          "format": "hardcover",
+          "publisher": "Random House",
+          "year": 2004,
+          "isbn13": "9781400062522",
+          "label": "First edition",
+          "cover": "covers/peter-straub.in-the-night-room-2004.9781400062522.jpg"
+        },
+        {
+          "id": "peter-straub.in-the-night-room-2004.9780007184408",
+          "format": "hardcover",
+          "publisher": "HarperCollins",
+          "year": 2004,
+          "isbn13": "9780007184408",
+          "cover": "covers/peter-straub.in-the-night-room-2004.9780007184408.jpg"
+        },
+        {
+          "id": "peter-straub.in-the-night-room-2004.9780345470447",
+          "format": "tradePaperback",
+          "publisher": "Ballantine Books",
+          "year": 2005,
+          "isbn13": "9780345470447",
+          "cover": "covers/peter-straub.in-the-night-room-2004.9780345470447.jpg"
+        },
+        {
+          "id": "peter-straub.in-the-night-room-2004.9780345491329",
+          "format": "massMarketPaperback",
+          "publisher": "Ballantine Books",
+          "year": 2006,
+          "isbn13": "9780345491329",
+          "cover": "covers/peter-straub.in-the-night-room-2004.9780345491329.jpg"
+        },
+        {
+          "id": "peter-straub.in-the-night-room-2004.ebook",
+          "format": "ebook",
+          "year": 2004,
+          "cover": "covers/peter-straub.in-the-night-room-2004.ebook.jpg"
+        },
+        {
+          "id": "peter-straub.in-the-night-room-2004.audiobook",
+          "format": "audiobook",
+          "year": 2004,
+          "cover": "covers/peter-straub.in-the-night-room-2004.audiobook.jpg"
+        }
+      ]
+    },
+    {
+      "id": "peter-straub.sides-2007",
+      "title": "Sides",
+      "year": 2007,
+      "coAuthors": [],
+      "kind": "nonfiction",
+      "editions": [
+        {
+          "id": "peter-straub.sides-2007.9781587671654",
+          "format": "hardcover",
+          "publisher": "Cemetery Dance Publications",
+          "year": 2007,
+          "isbn13": "9781587671654",
+          "label": "First edition",
+          "cover": "covers/peter-straub.sides-2007.9781587671654.jpg"
+        },
+        {
+          "id": "peter-straub.sides-2007.ebook",
+          "format": "ebook",
+          "year": 2011,
+          "cover": "covers/peter-straub.sides-2007.ebook.jpg"
+        }
+      ]
+    },
+    {
+      "id": "peter-straub.5-stories-2008",
+      "title": "5 Stories",
+      "year": 2008,
+      "coAuthors": [],
+      "kind": "collection",
+      "editions": [
+        {
+          "id": "peter-straub.5-stories-2008.9781880325919",
+          "format": "tradePaperback",
+          "publisher": "Borderlands Press",
+          "year": 2008,
+          "isbn13": "9781880325919",
+          "cover": "covers/peter-straub.5-stories-2008.9781880325919.jpg"
+        },
+        {
+          "id": "peter-straub.5-stories-2008.9781880325032",
+          "format": "tradePaperback",
+          "publisher": "Borderlands Press",
+          "year": 2008,
+          "isbn13": "9781880325032"
+        }
+      ]
+    },
+    {
+      "id": "peter-straub.a-dark-matter-2010",
+      "title": "A Dark Matter",
+      "year": 2010,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "peter-straub.a-dark-matter-2010.9780385516389",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2010,
+          "isbn13": "9780385516389",
+          "label": "First edition",
+          "cover": "covers/peter-straub.a-dark-matter-2010.9780385516389.jpg"
+        },
+        {
+          "id": "peter-straub.a-dark-matter-2010.9780752891835",
+          "format": "hardcover",
+          "publisher": "Orion",
+          "year": 2010,
+          "isbn13": "9780752891835",
+          "cover": "covers/peter-straub.a-dark-matter-2010.9780752891835.jpg"
+        },
+        {
+          "id": "peter-straub.a-dark-matter-2010.9781400096725",
+          "format": "tradePaperback",
+          "publisher": "Anchor Books",
+          "year": 2011,
+          "isbn13": "9781400096725",
+          "cover": "covers/peter-straub.a-dark-matter-2010.9781400096725.jpg"
+        },
+        {
+          "id": "peter-straub.a-dark-matter-2010.ebook",
+          "format": "ebook",
+          "year": 2010,
+          "cover": "covers/peter-straub.a-dark-matter-2010.ebook.jpg"
+        },
+        {
+          "id": "peter-straub.a-dark-matter-2010.audiobook",
+          "format": "audiobook",
+          "year": 2010,
+          "cover": "covers/peter-straub.a-dark-matter-2010.audiobook.jpg"
+        }
+      ]
+    },
+    {
+      "id": "peter-straub.the-juniper-tree-and-other-blue-rose-stories-2010",
+      "title": "The Juniper Tree and Other Blue Rose Stories",
+      "year": 2010,
+      "coAuthors": [],
+      "kind": "collection",
+      "editions": [
+        {
+          "id": "peter-straub.the-juniper-tree-and-other-blue-rose-stories-2010.9781596062955",
+          "format": "hardcover",
+          "publisher": "Subterranean Press",
+          "year": 2010,
+          "isbn13": "9781596062955",
+          "label": "First edition",
+          "cover": "covers/peter-straub.the-juniper-tree-and-other-blue-rose-stories-2010.9781596062955.jpg"
+        }
+      ]
+    },
+    {
+      "id": "peter-straub.a-special-place-the-heart-of-a-dark-matter-2010",
+      "title": "A Special Place: The Heart of a Dark Matter",
+      "year": 2010,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "peter-straub.a-special-place-the-heart-of-a-dark-matter-2010.9781605981024",
+          "format": "tradePaperback",
+          "publisher": "Pegasus Books",
+          "year": 2010,
+          "isbn13": "9781605981024",
+          "label": "First edition",
+          "cover": "covers/peter-straub.a-special-place-the-heart-of-a-dark-matter-2010.9781605981024.jpg"
+        }
+      ]
+    },
+    {
+      "id": "peter-straub.the-ballad-of-ballard-and-sandrine-2011",
+      "title": "The Ballad of Ballard and Sandrine",
+      "year": 2011,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "peter-straub.the-ballad-of-ballard-and-sandrine-2011.9781596064416",
+          "format": "hardcover",
+          "publisher": "Subterranean Press",
+          "year": 2011,
+          "isbn13": "9781596064416",
+          "label": "First edition",
+          "cover": "covers/peter-straub.the-ballad-of-ballard-and-sandrine-2011.9781596064416.jpg"
+        },
+        {
+          "id": "peter-straub.the-ballad-of-ballard-and-sandrine-2011.ebook",
+          "format": "ebook",
+          "year": 2012,
+          "cover": "covers/peter-straub.the-ballad-of-ballard-and-sandrine-2011.ebook.jpg"
+        },
+        {
+          "id": "peter-straub.the-ballad-of-ballard-and-sandrine-2011.audiobook",
+          "format": "audiobook",
+          "year": 2012,
+          "cover": "covers/peter-straub.the-ballad-of-ballard-and-sandrine-2011.audiobook.jpg"
+        }
+      ]
+    },
+    {
+      "id": "peter-straub.the-buffalo-hunter-2012",
+      "title": "The Buffalo Hunter",
+      "year": 2012,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "peter-straub.the-buffalo-hunter-2012.9781587672361",
+          "format": "hardcover",
+          "publisher": "Cemetery Dance Publications",
+          "year": 2012,
+          "isbn13": "9781587672361",
+          "label": "First edition",
+          "cover": "covers/peter-straub.the-buffalo-hunter-2012.9781587672361.jpg"
+        }
+      ]
+    },
+    {
+      "id": "peter-straub.perdido-a-fragment-from-a-work-in-progress-2015",
+      "title": "Perdido: A Fragment from a Work in Progress",
+      "year": 2015,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "peter-straub.perdido-a-fragment-from-a-work-in-progress-2015.9781596066809",
+          "format": "hardcover",
+          "publisher": "Subterranean Press",
+          "year": 2015,
+          "isbn13": "9781596066809",
+          "label": "First edition"
+        },
+        {
+          "id": "peter-straub.perdido-a-fragment-from-a-work-in-progress-2015.ebook",
+          "format": "ebook",
+          "year": 2015
+        }
+      ]
+    },
+    {
+      "id": "peter-straub.interior-darkness-selected-stories-2016",
+      "title": "Interior Darkness: Selected Stories",
+      "year": 2016,
+      "coAuthors": [],
+      "kind": "collection",
+      "editions": [
+        {
+          "id": "peter-straub.interior-darkness-selected-stories-2016.9780385541053",
+          "format": "hardcover",
+          "publisher": "Doubleday",
+          "year": 2016,
+          "isbn13": "9780385541053",
+          "label": "First edition",
+          "cover": "covers/peter-straub.interior-darkness-selected-stories-2016.9780385541053.jpg"
+        },
+        {
+          "id": "peter-straub.interior-darkness-selected-stories-2016.9781101971222",
+          "format": "tradePaperback",
+          "publisher": "Anchor Books",
+          "year": 2017,
+          "isbn13": "9781101971222",
+          "cover": "covers/peter-straub.interior-darkness-selected-stories-2016.9781101971222.jpg"
+        },
+        {
+          "id": "peter-straub.interior-darkness-selected-stories-2016.ebook",
+          "format": "ebook",
+          "year": 2016,
+          "cover": "covers/peter-straub.interior-darkness-selected-stories-2016.ebook.jpg"
+        }
+      ]
+    },
+    {
+      "id": "peter-straub.the-process-is-a-process-all-its-own-2017",
+      "title": "The Process (Is a Process All Its Own)",
+      "year": 2017,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "peter-straub.the-process-is-a-process-all-its-own-2017.9781596068353",
+          "format": "hardcover",
+          "publisher": "Subterranean Press",
+          "year": 2017,
+          "isbn13": "9781596068353",
+          "label": "First edition",
+          "cover": "covers/peter-straub.the-process-is-a-process-all-its-own-2017.9781596068353.jpg"
+        }
+      ]
+    },
+    {
+      "id": "peter-straub.other-worlds-than-these-2026",
+      "title": "Other Worlds Than These",
+      "year": 2026,
+      "coAuthors": [
+        "Stephen King"
+      ],
+      "kind": "novel",
+      "series": "Talisman",
+      "editions": [
+        {
+          "id": "peter-straub.other-worlds-than-these-2026.9781668233092",
+          "format": "hardcover",
+          "publisher": "Scribner",
+          "year": 2026,
+          "isbn13": "9781668233092",
+          "label": "First edition",
+          "cover": "covers/peter-straub.other-worlds-than-these-2026.9781668233092.jpg"
+        },
+        {
+          "id": "peter-straub.other-worlds-than-these-2026.audiobook",
+          "format": "audiobook",
+          "year": 2026,
+          "cover": "covers/peter-straub.other-worlds-than-these-2026.audiobook.jpg"
+        },
+        {
+          "id": "peter-straub.other-worlds-than-these-2026.ebook",
+          "format": "ebook",
+          "year": 2026,
+          "cover": "covers/peter-straub.other-worlds-than-these-2026.ebook.jpg"
+        }
+      ]
+    }
+  ],
+  "adaptations": [
+    {
+      "id": "peter-straub.adaptation.full-circle-1977",
+      "title": "Full Circle",
+      "year": 1977,
+      "kind": "film",
+      "sources": [{ "bookID": "peter-straub.julia-1975", "storyID": "peter-straub.story.julia" }]
+    },
+    {
+      "id": "peter-straub.adaptation.ghost-story-1981",
+      "title": "Ghost Story",
+      "year": 1981,
+      "kind": "film",
+      "sources": [{ "bookID": "peter-straub.ghost-story-1979", "storyID": "peter-straub.story.ghost-story" }]
+    }
+  ],
+  "stories": [
+    {
+      "id": "peter-straub.story.marriages",
+      "title": "Marriages",
+      "year": 1973,
+      "appearances": [{ "bookID": "peter-straub.marriages-1973", "position": 1 }]
+    },
+    {
+      "id": "peter-straub.story.julia",
+      "title": "Julia",
+      "year": 1975,
+      "appearances": [{ "bookID": "peter-straub.wild-animals-1984", "position": 1, "isPrimary": true }, { "bookID": "peter-straub.julia-1975", "position": 1 }]
+    },
+    {
+      "id": "peter-straub.story.if-you-could-see-me-now",
+      "title": "If You Could See Me Now",
+      "year": 1977,
+      "appearances": [{ "bookID": "peter-straub.wild-animals-1984", "position": 2, "isPrimary": true }, { "bookID": "peter-straub.if-you-could-see-me-now-1977", "position": 1 }]
+    },
+    {
+      "id": "peter-straub.story.ghost-story",
+      "title": "Ghost Story",
+      "year": 1979,
+      "appearances": [{ "bookID": "peter-straub.ghost-story-1979", "position": 1 }]
+    },
+    {
+      "id": "peter-straub.story.shadowland",
+      "title": "Shadowland",
+      "year": 1980,
+      "appearances": [{ "bookID": "peter-straub.shadowland-1980", "position": 1 }]
+    },
+    {
+      "id": "peter-straub.story.floating-dragon",
+      "title": "Floating Dragon",
+      "year": 1982,
+      "appearances": [{ "bookID": "peter-straub.floating-dragon-1982", "position": 1 }]
+    },
+    {
+      "id": "peter-straub.story.the-talisman",
+      "title": "The Talisman",
+      "year": 1984,
+      "appearances": [{ "bookID": "peter-straub.the-talisman-1984", "position": 1 }]
+    },
+    {
+      "id": "peter-straub.story.under-venus",
+      "title": "Under Venus",
+      "year": 1984,
+      "appearances": [{ "bookID": "peter-straub.wild-animals-1984", "position": 3, "isPrimary": true }, { "bookID": "peter-straub.under-venus-1985", "position": 1 }]
+    },
+    {
+      "id": "peter-straub.story.koko",
+      "title": "Koko",
+      "year": 1988,
+      "appearances": [{ "bookID": "peter-straub.koko-1988", "position": 1 }]
+    },
+    {
+      "id": "peter-straub.story.mystery",
+      "title": "Mystery",
+      "year": 1990,
+      "appearances": [{ "bookID": "peter-straub.mystery-1990", "position": 1 }]
+    },
+    {
+      "id": "peter-straub.story.the-throat",
+      "title": "The Throat",
+      "year": 1993,
+      "appearances": [{ "bookID": "peter-straub.the-throat-1993", "position": 1 }]
+    },
+    {
+      "id": "peter-straub.story.the-hellfire-club",
+      "title": "The Hellfire Club",
+      "year": 1996,
+      "appearances": [{ "bookID": "peter-straub.the-hellfire-club-1996", "position": 1 }]
+    },
+    {
+      "id": "peter-straub.story.mr-x",
+      "title": "Mr. X",
+      "year": 1999,
+      "appearances": [{ "bookID": "peter-straub.mr-x-1999", "position": 1 }]
+    },
+    {
+      "id": "peter-straub.story.black-house",
+      "title": "Black House",
+      "year": 2001,
+      "appearances": [{ "bookID": "peter-straub.black-house-2001", "position": 1 }]
+    },
+    {
+      "id": "peter-straub.story.lost-boy-lost-girl",
+      "title": "lost boy lost girl",
+      "year": 2003,
+      "appearances": [{ "bookID": "peter-straub.lost-boy-lost-girl-2003", "position": 1 }]
+    },
+    {
+      "id": "peter-straub.story.in-the-night-room",
+      "title": "In the Night Room",
+      "year": 2004,
+      "appearances": [{ "bookID": "peter-straub.in-the-night-room-2004", "position": 1 }]
+    },
+    {
+      "id": "peter-straub.story.sides",
+      "title": "Sides",
+      "year": 2007,
+      "appearances": [{ "bookID": "peter-straub.sides-2007", "position": 1 }]
+    },
+    {
+      "id": "peter-straub.story.a-dark-matter",
+      "title": "A Dark Matter",
+      "year": 2010,
+      "appearances": [{ "bookID": "peter-straub.a-dark-matter-2010", "position": 1 }]
+    },
+    {
+      "id": "peter-straub.story.a-special-place-the-heart-of-a-dark-matter",
+      "title": "A Special Place: The Heart of a Dark Matter",
+      "year": 2010,
+      "appearances": [{ "bookID": "peter-straub.a-special-place-the-heart-of-a-dark-matter-2010", "position": 1 }]
+    },
+    {
+      "id": "peter-straub.story.perdido-a-fragment-from-a-work-in-progress",
+      "title": "Perdido: A Fragment from a Work in Progress",
+      "year": 2015,
+      "appearances": [{ "bookID": "peter-straub.perdido-a-fragment-from-a-work-in-progress-2015", "position": 1 }]
+    },
+    {
+      "id": "peter-straub.story.the-process-is-a-process-all-its-own",
+      "title": "The Process (Is a Process All Its Own)",
+      "year": 2017,
+      "appearances": [{ "bookID": "peter-straub.the-process-is-a-process-all-its-own-2017", "position": 1 }]
+    },
+    {
+      "id": "peter-straub.story.other-worlds-than-these",
+      "title": "Other Worlds Than These",
+      "year": 2026,
+      "appearances": [{ "bookID": "peter-straub.other-worlds-than-these-2026", "position": 1 }]
+    },
+    {
+      "id": "peter-straub.story.she-saw-a-young-man",
+      "title": "She Saw a Young Man",
+      "appearances": [{ "bookID": "peter-straub.houses-without-doors-1990", "position": 1 }]
+    },
+    {
+      "id": "peter-straub.story.blue-rose",
+      "title": "Blue Rose",
+      "year": 1985,
+      "appearances": [{ "bookID": "peter-straub.houses-without-doors-1990", "position": 2, "isPrimary": true }, { "bookID": "peter-straub.blue-rose-1985", "position": 1 }, { "bookID": "peter-straub.the-juniper-tree-and-other-blue-rose-stories-2010", "position": 1 }, { "bookID": "peter-straub.interior-darkness-selected-stories-2016", "position": 1 }]
+    },
+    {
+      "id": "peter-straub.story.in-the-realm-of-dreams",
+      "title": "In the Realm of Dreams",
+      "appearances": [{ "bookID": "peter-straub.houses-without-doors-1990", "position": 3, "isPrimary": true }, { "bookID": "peter-straub.interior-darkness-selected-stories-2016", "position": 2 }]
+    },
+    {
+      "id": "peter-straub.story.the-juniper-tree",
+      "title": "The Juniper Tree",
+      "year": 1988,
+      "appearances": [{ "bookID": "peter-straub.houses-without-doors-1990", "position": 4, "isPrimary": true }, { "bookID": "peter-straub.the-juniper-tree-and-other-blue-rose-stories-2010", "position": 2 }, { "bookID": "peter-straub.interior-darkness-selected-stories-2016", "position": 3 }]
+    },
+    {
+      "id": "peter-straub.story.going-home",
+      "title": "Going Home",
+      "appearances": [{ "bookID": "peter-straub.houses-without-doors-1990", "position": 5, "isPrimary": true }, { "bookID": "peter-straub.interior-darkness-selected-stories-2016", "position": 4 }]
+    },
+    {
+      "id": "peter-straub.story.a-short-guide-to-the-city",
+      "title": "A Short Guide to the City",
+      "year": 1990,
+      "appearances": [{ "bookID": "peter-straub.houses-without-doors-1990", "position": 6, "isPrimary": true }, { "bookID": "peter-straub.interior-darkness-selected-stories-2016", "position": 7 }]
+    },
+    {
+      "id": "peter-straub.story.the-poetry-reading",
+      "title": "The Poetry Reading",
+      "appearances": [{ "bookID": "peter-straub.houses-without-doors-1990", "position": 7 }]
+    },
+    {
+      "id": "peter-straub.story.the-buffalo-hunter",
+      "title": "The Buffalo Hunter",
+      "year": 1990,
+      "appearances": [{ "bookID": "peter-straub.houses-without-doors-1990", "position": 8, "isPrimary": true }, { "bookID": "peter-straub.the-buffalo-hunter-2012", "position": 1 }, { "bookID": "peter-straub.interior-darkness-selected-stories-2016", "position": 5 }]
+    },
+    {
+      "id": "peter-straub.story.bar-talk",
+      "title": "Bar Talk",
+      "appearances": [{ "bookID": "peter-straub.houses-without-doors-1990", "position": 9, "isPrimary": true }, { "bookID": "peter-straub.interior-darkness-selected-stories-2016", "position": 6 }]
+    },
+    {
+      "id": "peter-straub.story.something-about-a-death-something-about-a-fire",
+      "title": "Something About a Death, Something About a Fire",
+      "appearances": [{ "bookID": "peter-straub.houses-without-doors-1990", "position": 10 }]
+    },
+    {
+      "id": "peter-straub.story.the-veteran",
+      "title": "The Veteran",
+      "appearances": [{ "bookID": "peter-straub.houses-without-doors-1990", "position": 11 }]
+    },
+    {
+      "id": "peter-straub.story.mrs-god",
+      "title": "Mrs. God",
+      "year": 1990,
+      "appearances": [{ "bookID": "peter-straub.houses-without-doors-1990", "position": 12, "isPrimary": true }, { "bookID": "peter-straub.mrs-god-1990", "position": 1 }]
+    },
+    {
+      "id": "peter-straub.story.then-one-day-she-saw-him-again",
+      "title": "Then One Day She Saw Him Again",
+      "appearances": [{ "bookID": "peter-straub.houses-without-doors-1990", "position": 13 }]
+    },
+    {
+      "id": "peter-straub.story.ashputtle",
+      "title": "Ashputtle",
+      "year": 1994,
+      "appearances": [{ "bookID": "peter-straub.magic-terror-2000", "position": 1, "isPrimary": true }, { "bookID": "peter-straub.interior-darkness-selected-stories-2016", "position": 8 }]
+    },
+    {
+      "id": "peter-straub.story.isnt-it-romantic",
+      "title": "Isn't It Romantic?",
+      "appearances": [{ "bookID": "peter-straub.magic-terror-2000", "position": 2 }]
+    },
+    {
+      "id": "peter-straub.story.the-ghost-village",
+      "title": "The Ghost Village",
+      "year": 1993,
+      "appearances": [{ "bookID": "peter-straub.magic-terror-2000", "position": 3, "isPrimary": true }, { "bookID": "peter-straub.the-juniper-tree-and-other-blue-rose-stories-2010", "position": 4 }]
+    },
+    {
+      "id": "peter-straub.story.bunny-is-good-bread",
+      "title": "Bunny Is Good Bread",
+      "year": 1993,
+      "appearances": [{ "bookID": "peter-straub.magic-terror-2000", "position": 4, "isPrimary": true }, { "bookID": "peter-straub.the-juniper-tree-and-other-blue-rose-stories-2010", "position": 3 }]
+    },
+    {
+      "id": "peter-straub.story.pork-pie-hat",
+      "title": "Pork Pie Hat",
+      "year": 1999,
+      "appearances": [{ "bookID": "peter-straub.magic-terror-2000", "position": 5, "isPrimary": true }, { "bookID": "peter-straub.pork-pie-hat-1999", "position": 1 }, { "bookID": "peter-straub.interior-darkness-selected-stories-2016", "position": 9 }]
+    },
+    {
+      "id": "peter-straub.story.hunger-an-introduction",
+      "title": "Hunger, an Introduction",
+      "appearances": [{ "bookID": "peter-straub.magic-terror-2000", "position": 6 }]
+    },
+    {
+      "id": "peter-straub.story.mr-clubb-and-mr-cuff",
+      "title": "Mr. Clubb and Mr. Cuff",
+      "year": 1997,
+      "appearances": [{ "bookID": "peter-straub.magic-terror-2000", "position": 7, "isPrimary": true }, { "bookID": "peter-straub.interior-darkness-selected-stories-2016", "position": 10 }]
+    },
+    {
+      "id": "peter-straub.story.the-ballad-of-ballard-and-sandrine",
+      "title": "The Ballad of Ballard and Sandrine",
+      "year": 2011,
+      "appearances": [{ "bookID": "peter-straub.interior-darkness-selected-stories-2016", "position": 15, "isPrimary": true }, { "bookID": "peter-straub.the-ballad-of-ballard-and-sandrine-2011", "position": 1 }]
+    },
+    {
+      "id": "peter-straub.story.little-reds-tango",
+      "title": "Little Red's Tango",
+      "appearances": [{ "bookID": "peter-straub.5-stories-2008", "position": 1, "isPrimary": true }, { "bookID": "peter-straub.interior-darkness-selected-stories-2016", "position": 11 }]
+    },
+    {
+      "id": "peter-straub.story.lapland-or-film-noir",
+      "title": "Lapland, or Film Noir",
+      "appearances": [{ "bookID": "peter-straub.5-stories-2008", "position": 2, "isPrimary": true }, { "bookID": "peter-straub.interior-darkness-selected-stories-2016", "position": 12 }]
+    },
+    {
+      "id": "peter-straub.story.donald-duck",
+      "title": "Donald Duck",
+      "appearances": [{ "bookID": "peter-straub.5-stories-2008", "position": 3 }]
+    },
+    {
+      "id": "peter-straub.story.the-geezers",
+      "title": "The Geezers",
+      "appearances": [{ "bookID": "peter-straub.5-stories-2008", "position": 4 }]
+    },
+    {
+      "id": "peter-straub.story.mr-aickmans-air-rifle",
+      "title": "Mr. Aickman's Air Rifle",
+      "appearances": [{ "bookID": "peter-straub.5-stories-2008", "position": 5, "isPrimary": true }, { "bookID": "peter-straub.interior-darkness-selected-stories-2016", "position": 13 }]
+    },
+    {
+      "id": "peter-straub.story.mallon-the-guru",
+      "title": "Mallon the Guru",
+      "appearances": [{ "bookID": "peter-straub.interior-darkness-selected-stories-2016", "position": 14 }]
+    },
+    {
+      "id": "peter-straub.story.the-collected-stories-of-freddie-prothero",
+      "title": "The Collected Stories of Freddie Prothero",
+      "appearances": [{ "bookID": "peter-straub.interior-darkness-selected-stories-2016", "position": 16 }]
+    }
+  ]
+}

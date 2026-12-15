@@ -1,0 +1,204 @@
+{
+  "id": "owen-king",
+  "name": "Owen King",
+  "books": [
+    {
+      "id": "owen-king.were-all-in-this-together-2005",
+      "title": "We're All in This Together",
+      "year": 2005,
+      "coAuthors": [],
+      "kind": "collection",
+      "editions": [
+        {
+          "id": "owen-king.were-all-in-this-together-2005.9781582345857",
+          "format": "hardcover",
+          "publisher": "Bloomsbury USA",
+          "year": 2005,
+          "isbn13": "9781582345857",
+          "label": "First edition",
+          "cover": "covers/owen-king.were-all-in-this-together-2005.9781582345857.jpg"
+        },
+        {
+          "id": "owen-king.were-all-in-this-together-2005.ebook",
+          "format": "ebook",
+          "year": 2005
+        },
+        {
+          "id": "owen-king.were-all-in-this-together-2005.9781582345888",
+          "format": "tradePaperback",
+          "publisher": "Bloomsbury USA",
+          "year": 2006,
+          "isbn13": "9781582345888",
+          "cover": "covers/owen-king.were-all-in-this-together-2005.9781582345888.jpg"
+        }
+      ]
+    },
+    {
+      "id": "owen-king.double-feature-2013",
+      "title": "Double Feature",
+      "year": 2013,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "owen-king.double-feature-2013.9781451676891",
+          "format": "hardcover",
+          "publisher": "Scribner",
+          "year": 2013,
+          "isbn13": "9781451676891",
+          "label": "First edition",
+          "cover": "covers/owen-king.double-feature-2013.9781451676891.jpg"
+        },
+        {
+          "id": "owen-king.double-feature-2013.ebook",
+          "format": "ebook",
+          "year": 2013
+        },
+        {
+          "id": "owen-king.double-feature-2013.audiobook",
+          "format": "audiobook",
+          "year": 2013
+        },
+        {
+          "id": "owen-king.double-feature-2013.9781451676907",
+          "format": "tradePaperback",
+          "publisher": "Scribner",
+          "year": 2014,
+          "isbn13": "9781451676907",
+          "cover": "covers/owen-king.double-feature-2013.9781451676907.jpg"
+        }
+      ]
+    },
+    {
+      "id": "owen-king.sleeping-beauties-2017",
+      "title": "Sleeping Beauties",
+      "year": 2017,
+      "coAuthors": [
+        "Stephen King"
+      ],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "owen-king.sleeping-beauties-2017.9781432842406",
+          "format": "hardcover",
+          "publisher": "Thorndike Press",
+          "year": 2017,
+          "isbn13": "9781432842406",
+          "label": "Large print",
+          "cover": "covers/owen-king.sleeping-beauties-2017.9781432842406.jpg"
+        },
+        {
+          "id": "owen-king.sleeping-beauties-2017.9781501163401",
+          "format": "hardcover",
+          "publisher": "Scribner",
+          "year": 2017,
+          "isbn13": "9781501163401",
+          "label": "First edition",
+          "cover": "covers/owen-king.sleeping-beauties-2017.9781501163401.jpg"
+        },
+        {
+          "id": "owen-king.sleeping-beauties-2017.audiobook",
+          "format": "audiobook",
+          "year": 2017,
+          "cover": "covers/owen-king.sleeping-beauties-2017.audiobook.jpg"
+        },
+        {
+          "id": "owen-king.sleeping-beauties-2017.ebook",
+          "format": "ebook",
+          "year": 2017,
+          "cover": "covers/owen-king.sleeping-beauties-2017.ebook.jpg"
+        },
+        {
+          "id": "owen-king.sleeping-beauties-2017.9781432842413",
+          "format": "tradePaperback",
+          "publisher": "Large Print Press",
+          "year": 2018,
+          "isbn13": "9781432842413",
+          "label": "Large print",
+          "cover": "covers/owen-king.sleeping-beauties-2017.9781432842413.jpg"
+        },
+        {
+          "id": "owen-king.sleeping-beauties-2017.9781501163418",
+          "format": "tradePaperback",
+          "publisher": "Gallery Books",
+          "year": 2018,
+          "isbn13": "9781501163418",
+          "cover": "covers/owen-king.sleeping-beauties-2017.9781501163418.jpg"
+        }
+      ]
+    },
+    {
+      "id": "owen-king.the-curator-2023",
+      "title": "The Curator",
+      "year": 2023,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "owen-king.the-curator-2023.9781982196806",
+          "format": "hardcover",
+          "publisher": "Scribner",
+          "year": 2023,
+          "isbn13": "9781982196806",
+          "label": "First edition",
+          "cover": "covers/owen-king.the-curator-2023.9781982196806.jpg"
+        },
+        {
+          "id": "owen-king.the-curator-2023.ebook",
+          "format": "ebook",
+          "year": 2023
+        },
+        {
+          "id": "owen-king.the-curator-2023.audiobook",
+          "format": "audiobook",
+          "year": 2023
+        }
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "id": "owen-king.story.were-all-in-this-together",
+      "title": "We’re All in This Together",
+      "appearances": [{ "bookID": "owen-king.were-all-in-this-together-2005", "position": 1 }]
+    },
+    {
+      "id": "owen-king.story.frozen-animals",
+      "title": "Frozen Animals",
+      "appearances": [{ "bookID": "owen-king.were-all-in-this-together-2005", "position": 2 }]
+    },
+    {
+      "id": "owen-king.story.wonders",
+      "title": "Wonders",
+      "appearances": [{ "bookID": "owen-king.were-all-in-this-together-2005", "position": 3 }]
+    },
+    {
+      "id": "owen-king.story.snake",
+      "title": "Snake",
+      "appearances": [{ "bookID": "owen-king.were-all-in-this-together-2005", "position": 4 }]
+    },
+    {
+      "id": "owen-king.story.my-second-wife",
+      "title": "My Second Wife",
+      "appearances": [{ "bookID": "owen-king.were-all-in-this-together-2005", "position": 5 }]
+    },
+    {
+      "id": "owen-king.story.double-feature",
+      "title": "Double Feature",
+      "year": 2013,
+      "appearances": [{ "bookID": "owen-king.double-feature-2013", "position": 1 }]
+    },
+    {
+      "id": "owen-king.story.sleeping-beauties",
+      "title": "Sleeping Beauties",
+      "year": 2017,
+      "appearances": [{ "bookID": "owen-king.sleeping-beauties-2017", "position": 1 }]
+    },
+    {
+      "id": "owen-king.story.the-curator",
+      "title": "The Curator",
+      "year": 2023,
+      "appearances": [{ "bookID": "owen-king.the-curator-2023", "position": 1 }]
+    }
+  ]
+}

@@ -1,0 +1,574 @@
+{
+  "id": "ruth-ware",
+  "name": "Ruth Ware",
+  "books": [
+    {
+      "id": "ruth-ware.in-a-dark-dark-wood-2015",
+      "title": "In a Dark, Dark Wood",
+      "year": 2015,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "ruth-ware.in-a-dark-dark-wood-2015.9781410484987",
+          "format": "hardcover",
+          "publisher": "Thorndike Press",
+          "year": 2015,
+          "isbn13": "9781410484987",
+          "label": "Large print",
+          "cover": "covers/ruth-ware.in-a-dark-dark-wood-2015.9781410484987.jpg"
+        },
+        {
+          "id": "ruth-ware.in-a-dark-dark-wood-2015.9781501112317",
+          "format": "hardcover",
+          "publisher": "Scout Press",
+          "year": 2015,
+          "isbn13": "9781501112317",
+          "label": "First edition",
+          "cover": "covers/ruth-ware.in-a-dark-dark-wood-2015.9781501112317.jpg"
+        },
+        {
+          "id": "ruth-ware.in-a-dark-dark-wood-2015.ebook",
+          "format": "ebook",
+          "year": 2015
+        },
+        {
+          "id": "ruth-ware.in-a-dark-dark-wood-2015.9781501112331",
+          "format": "tradePaperback",
+          "publisher": "Gallery/Scout Press",
+          "year": 2016,
+          "isbn13": "9781501112331",
+          "cover": "covers/ruth-ware.in-a-dark-dark-wood-2015.9781501112331.jpg"
+        },
+        {
+          "id": "ruth-ware.in-a-dark-dark-wood-2015.9781594139918",
+          "format": "tradePaperback",
+          "publisher": "Large Print Press",
+          "year": 2016,
+          "isbn13": "9781594139918",
+          "label": "Large print",
+          "cover": "covers/ruth-ware.in-a-dark-dark-wood-2015.9781594139918.jpg"
+        },
+        {
+          "id": "ruth-ware.in-a-dark-dark-wood-2015.audiobook",
+          "format": "audiobook",
+          "year": 2016
+        },
+        {
+          "id": "ruth-ware.in-a-dark-dark-wood-2015.9781501190476",
+          "format": "massMarketPaperback",
+          "publisher": "Pocket Books",
+          "year": 2018,
+          "isbn13": "9781501190476"
+        }
+      ]
+    },
+    {
+      "id": "ruth-ware.the-woman-in-cabin-10-2016",
+      "title": "The Woman in Cabin 10",
+      "year": 2016,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Lo Blacklock",
+      "editions": [
+        {
+          "id": "ruth-ware.the-woman-in-cabin-10-2016.9781501132933",
+          "format": "hardcover",
+          "publisher": "Scout Press",
+          "year": 2016,
+          "isbn13": "9781501132933",
+          "label": "First edition",
+          "cover": "covers/ruth-ware.the-woman-in-cabin-10-2016.9781501132933.jpg"
+        },
+        {
+          "id": "ruth-ware.the-woman-in-cabin-10-2016.ebook",
+          "format": "ebook",
+          "year": 2016,
+          "cover": "covers/ruth-ware.the-woman-in-cabin-10-2016.ebook.jpg"
+        },
+        {
+          "id": "ruth-ware.the-woman-in-cabin-10-2016.audiobook",
+          "format": "audiobook",
+          "year": 2016
+        },
+        {
+          "id": "ruth-ware.the-woman-in-cabin-10-2016.9781432839932",
+          "format": "hardcover",
+          "publisher": "Thorndike Press",
+          "year": 2017,
+          "isbn13": "9781432839932",
+          "label": "Large print"
+        },
+        {
+          "id": "ruth-ware.the-woman-in-cabin-10-2016.9781501132957",
+          "format": "tradePaperback",
+          "publisher": "Gallery/Scout Press",
+          "year": 2017,
+          "isbn13": "9781501132957",
+          "cover": "covers/ruth-ware.the-woman-in-cabin-10-2016.9781501132957.jpg"
+        }
+      ]
+    },
+    {
+      "id": "ruth-ware.the-lying-game-2017",
+      "title": "The Lying Game",
+      "year": 2017,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "ruth-ware.the-lying-game-2017.9781432840815",
+          "format": "hardcover",
+          "publisher": "Thorndike Press",
+          "year": 2017,
+          "isbn13": "9781432840815",
+          "label": "Large print"
+        },
+        {
+          "id": "ruth-ware.the-lying-game-2017.9781501156007",
+          "format": "hardcover",
+          "publisher": "Scout Press",
+          "year": 2017,
+          "isbn13": "9781501156007",
+          "label": "First edition",
+          "cover": "covers/ruth-ware.the-lying-game-2017.9781501156007.jpg"
+        },
+        {
+          "id": "ruth-ware.the-lying-game-2017.ebook",
+          "format": "ebook",
+          "year": 2017
+        },
+        {
+          "id": "ruth-ware.the-lying-game-2017.audiobook",
+          "format": "audiobook",
+          "year": 2018,
+          "cover": "covers/ruth-ware.the-lying-game-2017.audiobook.jpg"
+        },
+        {
+          "id": "ruth-ware.the-lying-game-2017.9781501156205",
+          "format": "tradePaperback",
+          "publisher": "Gallery/Scout Press",
+          "year": 2018,
+          "isbn13": "9781501156205",
+          "cover": "covers/ruth-ware.the-lying-game-2017.9781501156205.jpg"
+        },
+        {
+          "id": "ruth-ware.the-lying-game-2017.9781432840860",
+          "format": "tradePaperback",
+          "publisher": "Large Print Press",
+          "year": 2018,
+          "isbn13": "9781432840860",
+          "label": "Large print",
+          "cover": "covers/ruth-ware.the-lying-game-2017.9781432840860.jpg"
+        },
+        {
+          "id": "ruth-ware.the-lying-game-2017.9781982123420",
+          "format": "massMarketPaperback",
+          "publisher": "Pocket Books",
+          "year": 2019,
+          "isbn13": "9781982123420"
+        }
+      ]
+    },
+    {
+      "id": "ruth-ware.the-death-of-mrs-westaway-2018",
+      "title": "The Death of Mrs. Westaway",
+      "year": 2018,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "ruth-ware.the-death-of-mrs-westaway-2018.audiobook",
+          "format": "audiobook",
+          "year": 2018,
+          "cover": "covers/ruth-ware.the-death-of-mrs-westaway-2018.audiobook.jpg"
+        },
+        {
+          "id": "ruth-ware.the-death-of-mrs-westaway-2018.9781501156212",
+          "format": "hardcover",
+          "publisher": "Scout Press",
+          "year": 2018,
+          "isbn13": "9781501156212",
+          "label": "First edition"
+        },
+        {
+          "id": "ruth-ware.the-death-of-mrs-westaway-2018.9781432851279",
+          "format": "hardcover",
+          "publisher": "Thorndike Press",
+          "year": 2018,
+          "isbn13": "9781432851279",
+          "label": "Large print"
+        },
+        {
+          "id": "ruth-ware.the-death-of-mrs-westaway-2018.ebook",
+          "format": "ebook",
+          "year": 2018
+        },
+        {
+          "id": "ruth-ware.the-death-of-mrs-westaway-2018.9781501156250",
+          "format": "tradePaperback",
+          "publisher": "Gallery/Scout Press",
+          "year": 2019,
+          "isbn13": "9781501156250",
+          "cover": "covers/ruth-ware.the-death-of-mrs-westaway-2018.9781501156250.jpg"
+        },
+        {
+          "id": "ruth-ware.the-death-of-mrs-westaway-2018.9781982123659",
+          "format": "massMarketPaperback",
+          "publisher": "Pocket Books",
+          "year": 2020,
+          "isbn13": "9781982123659"
+        }
+      ]
+    },
+    {
+      "id": "ruth-ware.the-turn-of-the-key-2019",
+      "title": "The Turn of the Key",
+      "year": 2019,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "ruth-ware.the-turn-of-the-key-2019.9781501188770",
+          "format": "hardcover",
+          "publisher": "Scout Press",
+          "year": 2019,
+          "isbn13": "9781501188770",
+          "label": "First edition",
+          "cover": "covers/ruth-ware.the-turn-of-the-key-2019.9781501188770.jpg"
+        },
+        {
+          "id": "ruth-ware.the-turn-of-the-key-2019.9781432867232",
+          "format": "hardcover",
+          "publisher": "Thorndike Press",
+          "year": 2019,
+          "isbn13": "9781432867232",
+          "label": "Large print",
+          "cover": "covers/ruth-ware.the-turn-of-the-key-2019.9781432867232.jpg"
+        },
+        {
+          "id": "ruth-ware.the-turn-of-the-key-2019.ebook",
+          "format": "ebook",
+          "year": 2019
+        },
+        {
+          "id": "ruth-ware.the-turn-of-the-key-2019.audiobook",
+          "format": "audiobook",
+          "year": 2020,
+          "cover": "covers/ruth-ware.the-turn-of-the-key-2019.audiobook.jpg"
+        },
+        {
+          "id": "ruth-ware.the-turn-of-the-key-2019.9781501188787",
+          "format": "tradePaperback",
+          "publisher": "Gallery/Scout Press",
+          "year": 2020,
+          "isbn13": "9781501188787"
+        },
+        {
+          "id": "ruth-ware.the-turn-of-the-key-2019.9781982187811",
+          "format": "massMarketPaperback",
+          "publisher": "Pocket Books",
+          "year": 2021,
+          "isbn13": "9781982187811",
+          "cover": "covers/ruth-ware.the-turn-of-the-key-2019.9781982187811.jpg"
+        }
+      ]
+    },
+    {
+      "id": "ruth-ware.one-by-one-2020",
+      "title": "One by One",
+      "year": 2020,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "ruth-ware.one-by-one-2020.audiobook",
+          "format": "audiobook",
+          "year": 2020,
+          "cover": "covers/ruth-ware.one-by-one-2020.audiobook.jpg"
+        },
+        {
+          "id": "ruth-ware.one-by-one-2020.9781501188817",
+          "format": "hardcover",
+          "publisher": "Scout Press",
+          "year": 2020,
+          "isbn13": "9781501188817",
+          "label": "First edition",
+          "cover": "covers/ruth-ware.one-by-one-2020.9781501188817.jpg"
+        },
+        {
+          "id": "ruth-ware.one-by-one-2020.ebook",
+          "format": "ebook",
+          "year": 2020,
+          "cover": "covers/ruth-ware.one-by-one-2020.ebook.jpg"
+        },
+        {
+          "id": "ruth-ware.one-by-one-2020.9781432882839",
+          "format": "hardcover",
+          "publisher": "Thorndike Press",
+          "year": 2021,
+          "isbn13": "9781432882839",
+          "label": "Large print",
+          "cover": "covers/ruth-ware.one-by-one-2020.9781432882839.jpg"
+        },
+        {
+          "id": "ruth-ware.one-by-one-2020.9781501188824",
+          "format": "tradePaperback",
+          "publisher": "Gallery/Scout Press",
+          "year": 2021,
+          "isbn13": "9781501188824",
+          "cover": "covers/ruth-ware.one-by-one-2020.9781501188824.jpg"
+        },
+        {
+          "id": "ruth-ware.one-by-one-2020.9781668019399",
+          "format": "massMarketPaperback",
+          "publisher": "Pocket Books",
+          "year": 2023,
+          "isbn13": "9781668019399"
+        }
+      ]
+    },
+    {
+      "id": "ruth-ware.the-it-girl-2022",
+      "title": "The It Girl",
+      "year": 2022,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "ruth-ware.the-it-girl-2022.audiobook",
+          "format": "audiobook",
+          "year": 2022,
+          "cover": "covers/ruth-ware.the-it-girl-2022.audiobook.jpg"
+        },
+        {
+          "id": "ruth-ware.the-it-girl-2022.9781432899622",
+          "format": "hardcover",
+          "publisher": "Thorndike Press",
+          "year": 2022,
+          "isbn13": "9781432899622",
+          "label": "Large print",
+          "cover": "covers/ruth-ware.the-it-girl-2022.9781432899622.jpg"
+        },
+        {
+          "id": "ruth-ware.the-it-girl-2022.9781982155261",
+          "format": "hardcover",
+          "publisher": "Scout Press",
+          "year": 2022,
+          "isbn13": "9781982155261",
+          "label": "First edition",
+          "cover": "covers/ruth-ware.the-it-girl-2022.9781982155261.jpg"
+        },
+        {
+          "id": "ruth-ware.the-it-girl-2022.ebook",
+          "format": "ebook",
+          "year": 2022,
+          "cover": "covers/ruth-ware.the-it-girl-2022.ebook.jpg"
+        },
+        {
+          "id": "ruth-ware.the-it-girl-2022.9781982155278",
+          "format": "tradePaperback",
+          "publisher": "Gallery/Scout Press",
+          "year": 2023,
+          "isbn13": "9781982155278"
+        }
+      ]
+    },
+    {
+      "id": "ruth-ware.zero-days-2023",
+      "title": "Zero Days",
+      "year": 2023,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "ruth-ware.zero-days-2023.9798885789882",
+          "format": "hardcover",
+          "publisher": "Thorndike Press",
+          "year": 2023,
+          "isbn13": "9798885789882",
+          "label": "Large print"
+        },
+        {
+          "id": "ruth-ware.zero-days-2023.audiobook",
+          "format": "audiobook",
+          "year": 2023,
+          "cover": "covers/ruth-ware.zero-days-2023.audiobook.jpg"
+        },
+        {
+          "id": "ruth-ware.zero-days-2023.9781982155292",
+          "format": "hardcover",
+          "publisher": "Scout Press",
+          "year": 2023,
+          "isbn13": "9781982155292",
+          "label": "First edition",
+          "cover": "covers/ruth-ware.zero-days-2023.9781982155292.jpg"
+        },
+        {
+          "id": "ruth-ware.zero-days-2023.ebook",
+          "format": "ebook",
+          "year": 2023
+        },
+        {
+          "id": "ruth-ware.zero-days-2023.9781982155308",
+          "format": "tradePaperback",
+          "publisher": "Gallery/Scout Press",
+          "year": 2024,
+          "isbn13": "9781982155308"
+        },
+        {
+          "id": "ruth-ware.zero-days-2023.9781668019450",
+          "format": "massMarketPaperback",
+          "publisher": "Pocket Books",
+          "year": 2025,
+          "isbn13": "9781668019450"
+        }
+      ]
+    },
+    {
+      "id": "ruth-ware.one-perfect-couple-2024",
+      "title": "One Perfect Couple",
+      "year": 2024,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "ruth-ware.one-perfect-couple-2024.audiobook",
+          "format": "audiobook",
+          "year": 2024,
+          "cover": "covers/ruth-ware.one-perfect-couple-2024.audiobook.jpg"
+        },
+        {
+          "id": "ruth-ware.one-perfect-couple-2024.9798885799676",
+          "format": "hardcover",
+          "publisher": "Thorndike Press",
+          "year": 2024,
+          "isbn13": "9798885799676",
+          "label": "Large print",
+          "cover": "covers/ruth-ware.one-perfect-couple-2024.9798885799676.jpg"
+        },
+        {
+          "id": "ruth-ware.one-perfect-couple-2024.9781668025598",
+          "format": "hardcover",
+          "publisher": "Scout Press",
+          "year": 2024,
+          "isbn13": "9781668025598",
+          "label": "First edition",
+          "cover": "covers/ruth-ware.one-perfect-couple-2024.9781668025598.jpg"
+        },
+        {
+          "id": "ruth-ware.one-perfect-couple-2024.ebook",
+          "format": "ebook",
+          "year": 2024,
+          "cover": "covers/ruth-ware.one-perfect-couple-2024.ebook.jpg"
+        },
+        {
+          "id": "ruth-ware.one-perfect-couple-2024.9781668025604",
+          "format": "tradePaperback",
+          "publisher": "Gallery/Scout Press",
+          "year": 2025,
+          "isbn13": "9781668025604"
+        }
+      ]
+    },
+    {
+      "id": "ruth-ware.the-woman-in-suite-11-2025",
+      "title": "The Woman in Suite 11",
+      "year": 2025,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Lo Blacklock",
+      "editions": [
+        {
+          "id": "ruth-ware.the-woman-in-suite-11-2025.manual",
+          "format": "hardcover",
+          "publisher": "Scout Press",
+          "year": 2025,
+          "label": "First edition",
+          "cover": "covers/ruth-ware.the-woman-in-suite-11-2025.manual.jpg"
+        },
+        {
+          "id": "ruth-ware.the-woman-in-suite-11-2025.audiobook",
+          "format": "audiobook",
+          "year": 2025
+        },
+        {
+          "id": "ruth-ware.the-woman-in-suite-11-2025.ebook",
+          "format": "ebook",
+          "year": 2025
+        }
+      ]
+    }
+  ],
+  "adaptations": [
+    {
+      "id": "ruth-ware.adaptation.the-woman-in-cabin-10-2025",
+      "title": "The Woman in Cabin 10",
+      "year": 2025,
+      "kind": "film",
+      "sources": [{ "bookID": "ruth-ware.the-woman-in-cabin-10-2016", "storyID": "ruth-ware.story.the-woman-in-cabin-10" }]
+    }
+  ],
+  "stories": [
+    {
+      "id": "ruth-ware.story.in-a-dark-dark-wood",
+      "title": "In a Dark, Dark Wood",
+      "year": 2015,
+      "appearances": [{ "bookID": "ruth-ware.in-a-dark-dark-wood-2015", "position": 1 }]
+    },
+    {
+      "id": "ruth-ware.story.the-woman-in-cabin-10",
+      "title": "The Woman in Cabin 10",
+      "year": 2016,
+      "appearances": [{ "bookID": "ruth-ware.the-woman-in-cabin-10-2016", "position": 1 }]
+    },
+    {
+      "id": "ruth-ware.story.the-lying-game",
+      "title": "The Lying Game",
+      "year": 2017,
+      "appearances": [{ "bookID": "ruth-ware.the-lying-game-2017", "position": 1 }]
+    },
+    {
+      "id": "ruth-ware.story.the-death-of-mrs-westaway",
+      "title": "The Death of Mrs. Westaway",
+      "year": 2018,
+      "appearances": [{ "bookID": "ruth-ware.the-death-of-mrs-westaway-2018", "position": 1 }]
+    },
+    {
+      "id": "ruth-ware.story.the-turn-of-the-key",
+      "title": "The Turn of the Key",
+      "year": 2019,
+      "appearances": [{ "bookID": "ruth-ware.the-turn-of-the-key-2019", "position": 1 }]
+    },
+    {
+      "id": "ruth-ware.story.one-by-one",
+      "title": "One by One",
+      "year": 2020,
+      "appearances": [{ "bookID": "ruth-ware.one-by-one-2020", "position": 1 }]
+    },
+    {
+      "id": "ruth-ware.story.the-it-girl",
+      "title": "The It Girl",
+      "year": 2022,
+      "appearances": [{ "bookID": "ruth-ware.the-it-girl-2022", "position": 1 }]
+    },
+    {
+      "id": "ruth-ware.story.zero-days",
+      "title": "Zero Days",
+      "year": 2023,
+      "appearances": [{ "bookID": "ruth-ware.zero-days-2023", "position": 1 }]
+    },
+    {
+      "id": "ruth-ware.story.one-perfect-couple",
+      "title": "One Perfect Couple",
+      "year": 2024,
+      "appearances": [{ "bookID": "ruth-ware.one-perfect-couple-2024", "position": 1 }]
+    },
+    {
+      "id": "ruth-ware.story.the-woman-in-suite-11",
+      "title": "The Woman in Suite 11",
+      "year": 2025,
+      "appearances": [{ "bookID": "ruth-ware.the-woman-in-suite-11-2025", "position": 1 }]
+    }
+  ]
+}

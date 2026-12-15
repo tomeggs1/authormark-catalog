@@ -1,0 +1,2288 @@
+{
+  "id": "brandon-sanderson",
+  "name": "Brandon Sanderson",
+  "books": [
+    {
+      "id": "brandon-sanderson.elantris-2005",
+      "title": "Elantris",
+      "year": 2005,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "brandon-sanderson.elantris-2005.9780765311771",
+          "format": "hardcover",
+          "publisher": "Tor",
+          "year": 2005,
+          "isbn13": "9780765311771",
+          "label": "First edition",
+          "cover": "covers/brandon-sanderson.elantris-2005.9780765311771.jpg"
+        },
+        {
+          "id": "brandon-sanderson.elantris-2005.9780765350374",
+          "format": "massMarketPaperback",
+          "publisher": "Tor Fantasy",
+          "year": 2006,
+          "isbn13": "9780765350374",
+          "cover": "covers/brandon-sanderson.elantris-2005.9780765350374.jpg"
+        },
+        {
+          "id": "brandon-sanderson.elantris-2005.9780765381026",
+          "format": "tradePaperback",
+          "publisher": "Tor",
+          "year": 2015,
+          "isbn13": "9780765381026",
+          "cover": "covers/brandon-sanderson.elantris-2005.9780765381026.jpg"
+        },
+        {
+          "id": "brandon-sanderson.elantris-2005.9780765383105",
+          "format": "hardcover",
+          "publisher": "Tor",
+          "year": 2015,
+          "isbn13": "9780765383105",
+          "label": "10th anniversary",
+          "cover": "covers/brandon-sanderson.elantris-2005.9780765383105.jpg"
+        },
+        {
+          "id": "brandon-sanderson.elantris-2005.ebook",
+          "format": "ebook",
+          "year": 2005
+        },
+        {
+          "id": "brandon-sanderson.elantris-2005.audiobook",
+          "format": "audiobook",
+          "year": 2005
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.the-final-empire-2006",
+      "title": "The Final Empire",
+      "year": 2006,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Mistborn",
+      "editions": [
+        {
+          "id": "brandon-sanderson.the-final-empire-2006.9780765311788",
+          "format": "hardcover",
+          "publisher": "Tor",
+          "year": 2006,
+          "isbn13": "9780765311788",
+          "label": "First edition",
+          "cover": "covers/brandon-sanderson.the-final-empire-2006.9780765311788.jpg"
+        },
+        {
+          "id": "brandon-sanderson.the-final-empire-2006.9780765350381",
+          "format": "massMarketPaperback",
+          "publisher": "Tor Fantasy",
+          "year": 2007,
+          "isbn13": "9780765350381",
+          "cover": "covers/brandon-sanderson.the-final-empire-2006.9780765350381.jpg"
+        },
+        {
+          "id": "brandon-sanderson.the-final-empire-2006.9780765377135",
+          "format": "tradePaperback",
+          "publisher": "Tor Teen",
+          "year": 2014,
+          "isbn13": "9780765377135",
+          "cover": "covers/brandon-sanderson.the-final-empire-2006.9780765377135.jpg"
+        },
+        {
+          "id": "brandon-sanderson.the-final-empire-2006.9781250318541",
+          "format": "massMarketPaperback",
+          "publisher": "Tor Fantasy",
+          "year": 2019,
+          "isbn13": "9781250318541",
+          "cover": "covers/brandon-sanderson.the-final-empire-2006.9781250318541.jpg"
+        },
+        {
+          "id": "brandon-sanderson.the-final-empire-2006.9781250868282",
+          "format": "tradePaperback",
+          "publisher": "Tor",
+          "year": 2023,
+          "isbn13": "9781250868282",
+          "cover": "covers/brandon-sanderson.the-final-empire-2006.9781250868282.jpg"
+        },
+        {
+          "id": "brandon-sanderson.the-final-empire-2006.ebook",
+          "format": "ebook",
+          "year": 2006
+        },
+        {
+          "id": "brandon-sanderson.the-final-empire-2006.audiobook",
+          "format": "audiobook",
+          "year": 2006
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.alcatraz-versus-the-evil-librarians-2007",
+      "title": "Alcatraz Versus the Evil Librarians",
+      "year": 2007,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Alcatraz",
+      "editions": [
+        {
+          "id": "brandon-sanderson.alcatraz-versus-the-evil-librarians-2007.9780439925501",
+          "format": "hardcover",
+          "publisher": "Scholastic Press",
+          "year": 2007,
+          "isbn13": "9780439925501",
+          "label": "First edition",
+          "cover": "covers/brandon-sanderson.alcatraz-versus-the-evil-librarians-2007.9780439925501.jpg"
+        },
+        {
+          "id": "brandon-sanderson.alcatraz-versus-the-evil-librarians-2007.9780439925525",
+          "format": "tradePaperback",
+          "publisher": "Scholastic",
+          "year": 2008,
+          "isbn13": "9780439925525",
+          "cover": "covers/brandon-sanderson.alcatraz-versus-the-evil-librarians-2007.9780439925525.jpg"
+        },
+        {
+          "id": "brandon-sanderson.alcatraz-versus-the-evil-librarians-2007.9780765378941",
+          "format": "hardcover",
+          "publisher": "Starscape",
+          "year": 2016,
+          "isbn13": "9780765378941",
+          "cover": "covers/brandon-sanderson.alcatraz-versus-the-evil-librarians-2007.9780765378941.jpg"
+        },
+        {
+          "id": "brandon-sanderson.alcatraz-versus-the-evil-librarians-2007.9780765378958",
+          "format": "tradePaperback",
+          "publisher": "Starscape",
+          "year": 2022,
+          "isbn13": "9780765378958"
+        },
+        {
+          "id": "brandon-sanderson.alcatraz-versus-the-evil-librarians-2007.ebook",
+          "format": "ebook",
+          "year": 2007
+        },
+        {
+          "id": "brandon-sanderson.alcatraz-versus-the-evil-librarians-2007.audiobook",
+          "format": "audiobook",
+          "year": 2007
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.the-well-of-ascension-2007",
+      "title": "The Well of Ascension",
+      "year": 2007,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Mistborn",
+      "editions": [
+        {
+          "id": "brandon-sanderson.the-well-of-ascension-2007.9780765316882",
+          "format": "hardcover",
+          "publisher": "Tor",
+          "year": 2007,
+          "isbn13": "9780765316882",
+          "label": "First edition",
+          "cover": "covers/brandon-sanderson.the-well-of-ascension-2007.9780765316882.jpg"
+        },
+        {
+          "id": "brandon-sanderson.the-well-of-ascension-2007.9780765356130",
+          "format": "massMarketPaperback",
+          "publisher": "Tor Fantasy",
+          "year": 2008,
+          "isbn13": "9780765356130",
+          "cover": "covers/brandon-sanderson.the-well-of-ascension-2007.9780765356130.jpg"
+        },
+        {
+          "id": "brandon-sanderson.the-well-of-ascension-2007.9780765377142",
+          "format": "tradePaperback",
+          "publisher": "Tor Teen",
+          "year": 2014,
+          "isbn13": "9780765377142",
+          "cover": "covers/brandon-sanderson.the-well-of-ascension-2007.9780765377142.jpg"
+        },
+        {
+          "id": "brandon-sanderson.the-well-of-ascension-2007.9781250318572",
+          "format": "massMarketPaperback",
+          "publisher": "Tor Fantasy",
+          "year": 2019,
+          "isbn13": "9781250318572",
+          "cover": "covers/brandon-sanderson.the-well-of-ascension-2007.9781250318572.jpg"
+        },
+        {
+          "id": "brandon-sanderson.the-well-of-ascension-2007.9781250868299",
+          "format": "tradePaperback",
+          "publisher": "Tor",
+          "year": 2023,
+          "isbn13": "9781250868299",
+          "cover": "covers/brandon-sanderson.the-well-of-ascension-2007.9781250868299.jpg"
+        },
+        {
+          "id": "brandon-sanderson.the-well-of-ascension-2007.ebook",
+          "format": "ebook",
+          "year": 2007
+        },
+        {
+          "id": "brandon-sanderson.the-well-of-ascension-2007.audiobook",
+          "format": "audiobook",
+          "year": 2007
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.alcatraz-versus-the-scriveners-bones-2008",
+      "title": "Alcatraz Versus the Scrivener’s Bones",
+      "year": 2008,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Alcatraz",
+      "editions": [
+        {
+          "id": "brandon-sanderson.alcatraz-versus-the-scriveners-bones-2008.9780439925532",
+          "format": "hardcover",
+          "publisher": "Scholastic Press",
+          "year": 2008,
+          "isbn13": "9780439925532",
+          "label": "First edition",
+          "cover": "covers/brandon-sanderson.alcatraz-versus-the-scriveners-bones-2008.9780439925532.jpg"
+        },
+        {
+          "id": "brandon-sanderson.alcatraz-versus-the-scriveners-bones-2008.9780439925549",
+          "format": "tradePaperback",
+          "publisher": "Scholastic",
+          "year": 2009,
+          "isbn13": "9780439925549",
+          "cover": "covers/brandon-sanderson.alcatraz-versus-the-scriveners-bones-2008.9780439925549.jpg"
+        },
+        {
+          "id": "brandon-sanderson.alcatraz-versus-the-scriveners-bones-2008.9780765378965",
+          "format": "hardcover",
+          "publisher": "Starscape",
+          "year": 2016,
+          "isbn13": "9780765378965",
+          "cover": "covers/brandon-sanderson.alcatraz-versus-the-scriveners-bones-2008.9780765378965.jpg"
+        },
+        {
+          "id": "brandon-sanderson.alcatraz-versus-the-scriveners-bones-2008.9780765378972",
+          "format": "tradePaperback",
+          "publisher": "Starscape",
+          "year": 2022,
+          "isbn13": "9780765378972"
+        },
+        {
+          "id": "brandon-sanderson.alcatraz-versus-the-scriveners-bones-2008.ebook",
+          "format": "ebook",
+          "year": 2008
+        },
+        {
+          "id": "brandon-sanderson.alcatraz-versus-the-scriveners-bones-2008.audiobook",
+          "format": "audiobook",
+          "year": 2008
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.the-hero-of-ages-2008",
+      "title": "The Hero of Ages",
+      "year": 2008,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Mistborn",
+      "editions": [
+        {
+          "id": "brandon-sanderson.the-hero-of-ages-2008.9780765316899",
+          "format": "hardcover",
+          "publisher": "Tor",
+          "year": 2008,
+          "isbn13": "9780765316899",
+          "label": "First edition",
+          "cover": "covers/brandon-sanderson.the-hero-of-ages-2008.9780765316899.jpg"
+        },
+        {
+          "id": "brandon-sanderson.the-hero-of-ages-2008.9780765356147",
+          "format": "massMarketPaperback",
+          "publisher": "Tor Fantasy",
+          "year": 2009,
+          "isbn13": "9780765356147",
+          "cover": "covers/brandon-sanderson.the-hero-of-ages-2008.9780765356147.jpg"
+        },
+        {
+          "id": "brandon-sanderson.the-hero-of-ages-2008.9780765377159",
+          "format": "tradePaperback",
+          "publisher": "Tor Teen",
+          "year": 2014,
+          "isbn13": "9780765377159",
+          "cover": "covers/brandon-sanderson.the-hero-of-ages-2008.9780765377159.jpg"
+        },
+        {
+          "id": "brandon-sanderson.the-hero-of-ages-2008.9781250318626",
+          "format": "massMarketPaperback",
+          "publisher": "Tor Fantasy",
+          "year": 2019,
+          "isbn13": "9781250318626",
+          "cover": "covers/brandon-sanderson.the-hero-of-ages-2008.9781250318626.jpg"
+        },
+        {
+          "id": "brandon-sanderson.the-hero-of-ages-2008.9781250868312",
+          "format": "tradePaperback",
+          "publisher": "Tor",
+          "year": 2023,
+          "isbn13": "9781250868312",
+          "cover": "covers/brandon-sanderson.the-hero-of-ages-2008.9781250868312.jpg"
+        },
+        {
+          "id": "brandon-sanderson.the-hero-of-ages-2008.ebook",
+          "format": "ebook",
+          "year": 2008
+        },
+        {
+          "id": "brandon-sanderson.the-hero-of-ages-2008.audiobook",
+          "format": "audiobook",
+          "year": 2008
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.warbreaker-2009",
+      "title": "Warbreaker",
+      "year": 2009,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "brandon-sanderson.warbreaker-2009.9780765320308",
+          "format": "hardcover",
+          "publisher": "Tor",
+          "year": 2009,
+          "isbn13": "9780765320308",
+          "label": "First edition",
+          "cover": "covers/brandon-sanderson.warbreaker-2009.9780765320308.jpg"
+        },
+        {
+          "id": "brandon-sanderson.warbreaker-2009.9780765360038",
+          "format": "massMarketPaperback",
+          "publisher": "Tor Fantasy",
+          "year": 2010,
+          "isbn13": "9780765360038",
+          "cover": "covers/brandon-sanderson.warbreaker-2009.9780765360038.jpg"
+        },
+        {
+          "id": "brandon-sanderson.warbreaker-2009.ebook",
+          "format": "ebook",
+          "year": 2009
+        },
+        {
+          "id": "brandon-sanderson.warbreaker-2009.audiobook",
+          "format": "audiobook",
+          "year": 2009
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.alcatraz-versus-the-knights-of-crystallia-2009",
+      "title": "Alcatraz Versus the Knights of Crystallia",
+      "year": 2009,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Alcatraz",
+      "editions": [
+        {
+          "id": "brandon-sanderson.alcatraz-versus-the-knights-of-crystallia-2009.9780439925556",
+          "format": "hardcover",
+          "publisher": "Scholastic Press",
+          "year": 2009,
+          "isbn13": "9780439925556",
+          "label": "First edition",
+          "cover": "covers/brandon-sanderson.alcatraz-versus-the-knights-of-crystallia-2009.9780439925556.jpg"
+        },
+        {
+          "id": "brandon-sanderson.alcatraz-versus-the-knights-of-crystallia-2009.9780765378989",
+          "format": "hardcover",
+          "publisher": "Starscape",
+          "year": 2016,
+          "isbn13": "9780765378989",
+          "cover": "covers/brandon-sanderson.alcatraz-versus-the-knights-of-crystallia-2009.9780765378989.jpg"
+        },
+        {
+          "id": "brandon-sanderson.alcatraz-versus-the-knights-of-crystallia-2009.9780765378996",
+          "format": "tradePaperback",
+          "publisher": "Starscape",
+          "year": 2022,
+          "isbn13": "9780765378996"
+        },
+        {
+          "id": "brandon-sanderson.alcatraz-versus-the-knights-of-crystallia-2009.ebook",
+          "format": "ebook",
+          "year": 2009
+        },
+        {
+          "id": "brandon-sanderson.alcatraz-versus-the-knights-of-crystallia-2009.audiobook",
+          "format": "audiobook",
+          "year": 2009
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.the-gathering-storm-2009",
+      "title": "The Gathering Storm",
+      "year": 2009,
+      "coAuthors": [
+        "Robert Jordan"
+      ],
+      "kind": "novel",
+      "series": "Wheel of Time",
+      "editions": [
+        {
+          "id": "brandon-sanderson.the-gathering-storm-2009.9780765302304",
+          "format": "hardcover",
+          "publisher": "Tor",
+          "year": 2009,
+          "isbn13": "9780765302304",
+          "label": "First edition",
+          "cover": "covers/brandon-sanderson.the-gathering-storm-2009.9780765302304.jpg"
+        },
+        {
+          "id": "brandon-sanderson.the-gathering-storm-2009.9780765341532",
+          "format": "massMarketPaperback",
+          "publisher": "Tor Fantasy",
+          "year": 2010,
+          "isbn13": "9780765341532",
+          "cover": "covers/brandon-sanderson.the-gathering-storm-2009.9780765341532.jpg"
+        },
+        {
+          "id": "brandon-sanderson.the-gathering-storm-2009.9780765337832",
+          "format": "tradePaperback",
+          "publisher": "Tor",
+          "year": 2015,
+          "isbn13": "9780765337832",
+          "cover": "covers/brandon-sanderson.the-gathering-storm-2009.9780765337832.jpg"
+        },
+        {
+          "id": "brandon-sanderson.the-gathering-storm-2009.9781250252609",
+          "format": "massMarketPaperback",
+          "publisher": "Tor Fantasy",
+          "year": 2020,
+          "isbn13": "9781250252609",
+          "cover": "covers/brandon-sanderson.the-gathering-storm-2009.9781250252609.jpg"
+        },
+        {
+          "id": "brandon-sanderson.the-gathering-storm-2009.ebook",
+          "format": "ebook",
+          "year": 2009
+        },
+        {
+          "id": "brandon-sanderson.the-gathering-storm-2009.audiobook",
+          "format": "audiobook",
+          "year": 2009
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.the-way-of-kings-2010",
+      "title": "The Way of Kings",
+      "year": 2010,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Stormlight Archive",
+      "editions": [
+        {
+          "id": "brandon-sanderson.the-way-of-kings-2010.9780765326355",
+          "format": "hardcover",
+          "publisher": "Tor",
+          "year": 2010,
+          "isbn13": "9780765326355",
+          "label": "First edition",
+          "cover": "covers/brandon-sanderson.the-way-of-kings-2010.9780765326355.jpg"
+        },
+        {
+          "id": "brandon-sanderson.the-way-of-kings-2010.9780765376671",
+          "format": "tradePaperback",
+          "publisher": "Tor",
+          "year": 2014,
+          "isbn13": "9780765376671",
+          "cover": "covers/brandon-sanderson.the-way-of-kings-2010.9780765376671.jpg"
+        },
+        {
+          "id": "brandon-sanderson.the-way-of-kings-2010.9780765365279",
+          "format": "massMarketPaperback",
+          "publisher": "Tor Fantasy",
+          "year": 2011,
+          "isbn13": "9780765365279",
+          "cover": "covers/brandon-sanderson.the-way-of-kings-2010.9780765365279.jpg"
+        },
+        {
+          "id": "brandon-sanderson.the-way-of-kings-2010.ebook",
+          "format": "ebook",
+          "year": 2010
+        },
+        {
+          "id": "brandon-sanderson.the-way-of-kings-2010.audiobook",
+          "format": "audiobook",
+          "year": 2010
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.alcatraz-versus-the-shattered-lens-2010",
+      "title": "Alcatraz Versus the Shattered Lens",
+      "year": 2010,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Alcatraz",
+      "editions": [
+        {
+          "id": "brandon-sanderson.alcatraz-versus-the-shattered-lens-2010.9780439925570",
+          "format": "hardcover",
+          "publisher": "Scholastic Press",
+          "year": 2010,
+          "isbn13": "9780439925570",
+          "label": "First edition",
+          "cover": "covers/brandon-sanderson.alcatraz-versus-the-shattered-lens-2010.9780439925570.jpg"
+        },
+        {
+          "id": "brandon-sanderson.alcatraz-versus-the-shattered-lens-2010.9780765379009",
+          "format": "hardcover",
+          "publisher": "Starscape",
+          "year": 2016,
+          "isbn13": "9780765379009",
+          "cover": "covers/brandon-sanderson.alcatraz-versus-the-shattered-lens-2010.9780765379009.jpg"
+        },
+        {
+          "id": "brandon-sanderson.alcatraz-versus-the-shattered-lens-2010.9780765379016",
+          "format": "tradePaperback",
+          "publisher": "Starscape",
+          "year": 2022,
+          "isbn13": "9780765379016"
+        },
+        {
+          "id": "brandon-sanderson.alcatraz-versus-the-shattered-lens-2010.ebook",
+          "format": "ebook",
+          "year": 2010
+        },
+        {
+          "id": "brandon-sanderson.alcatraz-versus-the-shattered-lens-2010.audiobook",
+          "format": "audiobook",
+          "year": 2010
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.towers-of-midnight-2010",
+      "title": "Towers of Midnight",
+      "year": 2010,
+      "coAuthors": [
+        "Robert Jordan"
+      ],
+      "kind": "novel",
+      "series": "Wheel of Time",
+      "editions": [
+        {
+          "id": "brandon-sanderson.towers-of-midnight-2010.9780765325945",
+          "format": "hardcover",
+          "publisher": "Tor",
+          "year": 2010,
+          "isbn13": "9780765325945",
+          "label": "First edition",
+          "cover": "covers/brandon-sanderson.towers-of-midnight-2010.9780765325945.jpg"
+        },
+        {
+          "id": "brandon-sanderson.towers-of-midnight-2010.9780765364876",
+          "format": "massMarketPaperback",
+          "publisher": "Tor Fantasy",
+          "year": 2011,
+          "isbn13": "9780765364876",
+          "cover": "covers/brandon-sanderson.towers-of-midnight-2010.9780765364876.jpg"
+        },
+        {
+          "id": "brandon-sanderson.towers-of-midnight-2010.9780765337849",
+          "format": "tradePaperback",
+          "publisher": "Tor",
+          "year": 2015,
+          "isbn13": "9780765337849",
+          "cover": "covers/brandon-sanderson.towers-of-midnight-2010.9780765337849.jpg"
+        },
+        {
+          "id": "brandon-sanderson.towers-of-midnight-2010.9781250252616",
+          "format": "massMarketPaperback",
+          "publisher": "Tor Fantasy",
+          "year": 2020,
+          "isbn13": "9781250252616",
+          "cover": "covers/brandon-sanderson.towers-of-midnight-2010.9781250252616.jpg"
+        },
+        {
+          "id": "brandon-sanderson.towers-of-midnight-2010.ebook",
+          "format": "ebook",
+          "year": 2010
+        },
+        {
+          "id": "brandon-sanderson.towers-of-midnight-2010.audiobook",
+          "format": "audiobook",
+          "year": 2010
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.the-alloy-of-law-2011",
+      "title": "The Alloy of Law",
+      "year": 2011,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Mistborn",
+      "editions": [
+        {
+          "id": "brandon-sanderson.the-alloy-of-law-2011.9780765330420",
+          "format": "hardcover",
+          "publisher": "Tor",
+          "year": 2011,
+          "isbn13": "9780765330420",
+          "label": "First edition",
+          "cover": "covers/brandon-sanderson.the-alloy-of-law-2011.9780765330420.jpg"
+        },
+        {
+          "id": "brandon-sanderson.the-alloy-of-law-2011.9780765368546",
+          "format": "massMarketPaperback",
+          "publisher": "Tor Fantasy",
+          "year": 2012,
+          "isbn13": "9780765368546",
+          "cover": "covers/brandon-sanderson.the-alloy-of-law-2011.9780765368546.jpg"
+        },
+        {
+          "id": "brandon-sanderson.the-alloy-of-law-2011.9781250860002",
+          "format": "tradePaperback",
+          "publisher": "Tor",
+          "year": 2022,
+          "isbn13": "9781250860002",
+          "cover": "covers/brandon-sanderson.the-alloy-of-law-2011.9781250860002.jpg"
+        },
+        {
+          "id": "brandon-sanderson.the-alloy-of-law-2011.ebook",
+          "format": "ebook",
+          "year": 2011
+        },
+        {
+          "id": "brandon-sanderson.the-alloy-of-law-2011.audiobook",
+          "format": "audiobook",
+          "year": 2011
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.legion-2012",
+      "title": "Legion",
+      "year": 2012,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "brandon-sanderson.legion-2012.ebook",
+          "format": "ebook",
+          "year": 2012
+        },
+        {
+          "id": "brandon-sanderson.legion-2012.audiobook",
+          "format": "audiobook",
+          "year": 2012
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.the-emperors-soul-2012",
+      "title": "The Emperor’s Soul",
+      "year": 2012,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "brandon-sanderson.the-emperors-soul-2012.9781616961510",
+          "format": "hardcover",
+          "publisher": "Tachyon Publications",
+          "year": 2012,
+          "isbn13": "9781616961510",
+          "label": "First edition",
+          "cover": "covers/brandon-sanderson.the-emperors-soul-2012.9781616961510.jpg"
+        },
+        {
+          "id": "brandon-sanderson.the-emperors-soul-2012.9781616960926",
+          "format": "tradePaperback",
+          "publisher": "Tachyon Publications",
+          "year": 2012,
+          "isbn13": "9781616960926",
+          "cover": "covers/brandon-sanderson.the-emperors-soul-2012.9781616960926.jpg"
+        },
+        {
+          "id": "brandon-sanderson.the-emperors-soul-2012.9781616964023",
+          "format": "tradePaperback",
+          "publisher": "Tachyon Publications",
+          "year": 2022,
+          "isbn13": "9781616964023",
+          "label": "10th anniversary"
+        },
+        {
+          "id": "brandon-sanderson.the-emperors-soul-2012.ebook",
+          "format": "ebook",
+          "year": 2012
+        },
+        {
+          "id": "brandon-sanderson.the-emperors-soul-2012.audiobook",
+          "format": "audiobook",
+          "year": 2012
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.steelheart-2013",
+      "title": "Steelheart",
+      "year": 2013,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Reckoners",
+      "editions": [
+        {
+          "id": "brandon-sanderson.steelheart-2013.9780385743563",
+          "format": "hardcover",
+          "publisher": "Delacorte Press",
+          "year": 2013,
+          "isbn13": "9780385743563",
+          "label": "First edition",
+          "cover": "covers/brandon-sanderson.steelheart-2013.9780385743563.jpg"
+        },
+        {
+          "id": "brandon-sanderson.steelheart-2013.9780385743570",
+          "format": "tradePaperback",
+          "publisher": "Ember",
+          "year": 2014,
+          "isbn13": "9780385743570",
+          "cover": "covers/brandon-sanderson.steelheart-2013.9780385743570.jpg"
+        },
+        {
+          "id": "brandon-sanderson.steelheart-2013.9780593307120",
+          "format": "tradePaperback",
+          "publisher": "Delacorte Press",
+          "year": 2020,
+          "isbn13": "9780593307120",
+          "cover": "covers/brandon-sanderson.steelheart-2013.9780593307120.jpg"
+        },
+        {
+          "id": "brandon-sanderson.steelheart-2013.ebook",
+          "format": "ebook",
+          "year": 2013
+        },
+        {
+          "id": "brandon-sanderson.steelheart-2013.audiobook",
+          "format": "audiobook",
+          "year": 2013
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.mitosis-2013",
+      "title": "Mitosis",
+      "year": 2013,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Reckoners",
+      "editions": [
+        {
+          "id": "brandon-sanderson.mitosis-2013.ebook",
+          "format": "ebook",
+          "year": 2013
+        },
+        {
+          "id": "brandon-sanderson.mitosis-2013.audiobook",
+          "format": "audiobook",
+          "year": 2013
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.the-rithmatist-2013",
+      "title": "The Rithmatist",
+      "year": 2013,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "brandon-sanderson.the-rithmatist-2013.9780765320322",
+          "format": "hardcover",
+          "publisher": "Tor Teen",
+          "year": 2013,
+          "isbn13": "9780765320322",
+          "label": "First edition",
+          "cover": "covers/brandon-sanderson.the-rithmatist-2013.9780765320322.jpg"
+        },
+        {
+          "id": "brandon-sanderson.the-rithmatist-2013.9781250242716",
+          "format": "hardcover",
+          "publisher": "Tor Teen",
+          "year": 2019,
+          "isbn13": "9781250242716",
+          "cover": "covers/brandon-sanderson.the-rithmatist-2013.9781250242716.jpg"
+        },
+        {
+          "id": "brandon-sanderson.the-rithmatist-2013.ebook",
+          "format": "ebook",
+          "year": 2013
+        },
+        {
+          "id": "brandon-sanderson.the-rithmatist-2013.audiobook",
+          "format": "audiobook",
+          "year": 2013
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.a-memory-of-light-2013",
+      "title": "A Memory of Light",
+      "year": 2013,
+      "coAuthors": [
+        "Robert Jordan"
+      ],
+      "kind": "novel",
+      "series": "Wheel of Time",
+      "editions": [
+        {
+          "id": "brandon-sanderson.a-memory-of-light-2013.9780765325952",
+          "format": "hardcover",
+          "publisher": "Tor",
+          "year": 2013,
+          "isbn13": "9780765325952",
+          "label": "First edition",
+          "cover": "covers/brandon-sanderson.a-memory-of-light-2013.9780765325952.jpg"
+        },
+        {
+          "id": "brandon-sanderson.a-memory-of-light-2013.9780765364883",
+          "format": "massMarketPaperback",
+          "publisher": "Tor Fantasy",
+          "year": 2014,
+          "isbn13": "9780765364883",
+          "cover": "covers/brandon-sanderson.a-memory-of-light-2013.9780765364883.jpg"
+        },
+        {
+          "id": "brandon-sanderson.a-memory-of-light-2013.9780765337856",
+          "format": "tradePaperback",
+          "publisher": "Tor",
+          "year": 2015,
+          "isbn13": "9780765337856",
+          "cover": "covers/brandon-sanderson.a-memory-of-light-2013.9780765337856.jpg"
+        },
+        {
+          "id": "brandon-sanderson.a-memory-of-light-2013.9781250252623",
+          "format": "massMarketPaperback",
+          "publisher": "Tor Fantasy",
+          "year": 2020,
+          "isbn13": "9781250252623",
+          "cover": "covers/brandon-sanderson.a-memory-of-light-2013.9781250252623.jpg"
+        },
+        {
+          "id": "brandon-sanderson.a-memory-of-light-2013.ebook",
+          "format": "ebook",
+          "year": 2013
+        },
+        {
+          "id": "brandon-sanderson.a-memory-of-light-2013.audiobook",
+          "format": "audiobook",
+          "year": 2013
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.words-of-radiance-2014",
+      "title": "Words of Radiance",
+      "year": 2014,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Stormlight Archive",
+      "editions": [
+        {
+          "id": "brandon-sanderson.words-of-radiance-2014.9780765326362",
+          "format": "hardcover",
+          "publisher": "Tor",
+          "year": 2014,
+          "isbn13": "9780765326362",
+          "label": "First edition",
+          "cover": "covers/brandon-sanderson.words-of-radiance-2014.9780765326362.jpg"
+        },
+        {
+          "id": "brandon-sanderson.words-of-radiance-2014.9781250166531",
+          "format": "tradePaperback",
+          "publisher": "Tor",
+          "year": 2017,
+          "isbn13": "9781250166531",
+          "cover": "covers/brandon-sanderson.words-of-radiance-2014.9781250166531.jpg"
+        },
+        {
+          "id": "brandon-sanderson.words-of-radiance-2014.9780765365286",
+          "format": "massMarketPaperback",
+          "publisher": "Tor Fantasy",
+          "year": 2015,
+          "isbn13": "9780765365286",
+          "cover": "covers/brandon-sanderson.words-of-radiance-2014.9780765365286.jpg"
+        },
+        {
+          "id": "brandon-sanderson.words-of-radiance-2014.ebook",
+          "format": "ebook",
+          "year": 2014
+        },
+        {
+          "id": "brandon-sanderson.words-of-radiance-2014.audiobook",
+          "format": "audiobook",
+          "year": 2014
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.firefight-2015",
+      "title": "Firefight",
+      "year": 2015,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Reckoners",
+      "editions": [
+        {
+          "id": "brandon-sanderson.firefight-2015.9780385743587",
+          "format": "hardcover",
+          "publisher": "Delacorte Press",
+          "year": 2015,
+          "isbn13": "9780385743587",
+          "label": "First edition",
+          "cover": "covers/brandon-sanderson.firefight-2015.9780385743587.jpg"
+        },
+        {
+          "id": "brandon-sanderson.firefight-2015.9780385743594",
+          "format": "tradePaperback",
+          "publisher": "Ember",
+          "year": 2016,
+          "isbn13": "9780385743594",
+          "cover": "covers/brandon-sanderson.firefight-2015.9780385743594.jpg"
+        },
+        {
+          "id": "brandon-sanderson.firefight-2015.9780593307137",
+          "format": "tradePaperback",
+          "publisher": "Delacorte Press",
+          "year": 2020,
+          "isbn13": "9780593307137",
+          "cover": "covers/brandon-sanderson.firefight-2015.9780593307137.jpg"
+        },
+        {
+          "id": "brandon-sanderson.firefight-2015.ebook",
+          "format": "ebook",
+          "year": 2015
+        },
+        {
+          "id": "brandon-sanderson.firefight-2015.audiobook",
+          "format": "audiobook",
+          "year": 2015
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.shadows-of-self-2015",
+      "title": "Shadows of Self",
+      "year": 2015,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Mistborn",
+      "editions": [
+        {
+          "id": "brandon-sanderson.shadows-of-self-2015.9780765378552",
+          "format": "hardcover",
+          "publisher": "Tor",
+          "year": 2015,
+          "isbn13": "9780765378552",
+          "label": "First edition",
+          "cover": "covers/brandon-sanderson.shadows-of-self-2015.9780765378552.jpg"
+        },
+        {
+          "id": "brandon-sanderson.shadows-of-self-2015.9780765378569",
+          "format": "massMarketPaperback",
+          "publisher": "Tor Fantasy",
+          "year": 2016,
+          "isbn13": "9780765378569",
+          "cover": "covers/brandon-sanderson.shadows-of-self-2015.9780765378569.jpg"
+        },
+        {
+          "id": "brandon-sanderson.shadows-of-self-2015.9781250860019",
+          "format": "tradePaperback",
+          "publisher": "Tor",
+          "year": 2022,
+          "isbn13": "9781250860019",
+          "cover": "covers/brandon-sanderson.shadows-of-self-2015.9781250860019.jpg"
+        },
+        {
+          "id": "brandon-sanderson.shadows-of-self-2015.ebook",
+          "format": "ebook",
+          "year": 2015
+        },
+        {
+          "id": "brandon-sanderson.shadows-of-self-2015.audiobook",
+          "format": "audiobook",
+          "year": 2015
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.edgedancer-2016",
+      "title": "Edgedancer",
+      "year": 2016,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Stormlight Archive",
+      "editions": [
+        {
+          "id": "brandon-sanderson.edgedancer-2016.9781250166548",
+          "format": "hardcover",
+          "publisher": "Tor",
+          "year": 2017,
+          "isbn13": "9781250166548",
+          "label": "First edition",
+          "cover": "covers/brandon-sanderson.edgedancer-2016.9781250166548.jpg"
+        },
+        {
+          "id": "brandon-sanderson.edgedancer-2016.ebook",
+          "format": "ebook",
+          "year": 2016
+        },
+        {
+          "id": "brandon-sanderson.edgedancer-2016.audiobook",
+          "format": "audiobook",
+          "year": 2016
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.calamity-2016",
+      "title": "Calamity",
+      "year": 2016,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Reckoners",
+      "editions": [
+        {
+          "id": "brandon-sanderson.calamity-2016.9780385743600",
+          "format": "hardcover",
+          "publisher": "Delacorte Press",
+          "year": 2016,
+          "isbn13": "9780385743600",
+          "label": "First edition",
+          "cover": "covers/brandon-sanderson.calamity-2016.9780385743600.jpg"
+        },
+        {
+          "id": "brandon-sanderson.calamity-2016.9780385743617",
+          "format": "tradePaperback",
+          "publisher": "Ember",
+          "year": 2016,
+          "isbn13": "9780385743617",
+          "cover": "covers/brandon-sanderson.calamity-2016.9780385743617.jpg"
+        },
+        {
+          "id": "brandon-sanderson.calamity-2016.9780593307144",
+          "format": "tradePaperback",
+          "publisher": "Delacorte Press",
+          "year": 2020,
+          "isbn13": "9780593307144",
+          "cover": "covers/brandon-sanderson.calamity-2016.9780593307144.jpg"
+        },
+        {
+          "id": "brandon-sanderson.calamity-2016.ebook",
+          "format": "ebook",
+          "year": 2016
+        },
+        {
+          "id": "brandon-sanderson.calamity-2016.audiobook",
+          "format": "audiobook",
+          "year": 2016
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.alcatraz-versus-the-dark-talent-2016",
+      "title": "Alcatraz Versus the Dark Talent",
+      "year": 2016,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Alcatraz",
+      "editions": [
+        {
+          "id": "brandon-sanderson.alcatraz-versus-the-dark-talent-2016.9780765381408",
+          "format": "hardcover",
+          "publisher": "Starscape",
+          "year": 2016,
+          "isbn13": "9780765381408",
+          "label": "First edition",
+          "cover": "covers/brandon-sanderson.alcatraz-versus-the-dark-talent-2016.9780765381408.jpg"
+        },
+        {
+          "id": "brandon-sanderson.alcatraz-versus-the-dark-talent-2016.9780765381415",
+          "format": "tradePaperback",
+          "publisher": "Starscape",
+          "year": 2022,
+          "isbn13": "9780765381415"
+        },
+        {
+          "id": "brandon-sanderson.alcatraz-versus-the-dark-talent-2016.ebook",
+          "format": "ebook",
+          "year": 2016
+        },
+        {
+          "id": "brandon-sanderson.alcatraz-versus-the-dark-talent-2016.audiobook",
+          "format": "audiobook",
+          "year": 2016
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.the-bands-of-mourning-2016",
+      "title": "The Bands of Mourning",
+      "year": 2016,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Mistborn",
+      "editions": [
+        {
+          "id": "brandon-sanderson.the-bands-of-mourning-2016.9780765378576",
+          "format": "hardcover",
+          "publisher": "Tor",
+          "year": 2016,
+          "isbn13": "9780765378576",
+          "label": "First edition",
+          "cover": "covers/brandon-sanderson.the-bands-of-mourning-2016.9780765378576.jpg"
+        },
+        {
+          "id": "brandon-sanderson.the-bands-of-mourning-2016.9780765378583",
+          "format": "massMarketPaperback",
+          "publisher": "Tor Fantasy",
+          "year": 2017,
+          "isbn13": "9780765378583",
+          "cover": "covers/brandon-sanderson.the-bands-of-mourning-2016.9780765378583.jpg"
+        },
+        {
+          "id": "brandon-sanderson.the-bands-of-mourning-2016.9781250862457",
+          "format": "tradePaperback",
+          "publisher": "Tor",
+          "year": 2022,
+          "isbn13": "9781250862457",
+          "cover": "covers/brandon-sanderson.the-bands-of-mourning-2016.9781250862457.jpg"
+        },
+        {
+          "id": "brandon-sanderson.the-bands-of-mourning-2016.ebook",
+          "format": "ebook",
+          "year": 2016
+        },
+        {
+          "id": "brandon-sanderson.the-bands-of-mourning-2016.audiobook",
+          "format": "audiobook",
+          "year": 2016
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.mistborn-secret-history-2016",
+      "title": "Mistborn: Secret History",
+      "year": 2016,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Mistborn",
+      "editions": [
+        {
+          "id": "brandon-sanderson.mistborn-secret-history-2016.9781250859143",
+          "format": "hardcover",
+          "publisher": "Tor",
+          "year": 2022,
+          "isbn13": "9781250859143",
+          "cover": "covers/brandon-sanderson.mistborn-secret-history-2016.9781250859143.jpg"
+        },
+        {
+          "id": "brandon-sanderson.mistborn-secret-history-2016.ebook",
+          "format": "ebook",
+          "year": 2016
+        },
+        {
+          "id": "brandon-sanderson.mistborn-secret-history-2016.audiobook",
+          "format": "audiobook",
+          "year": 2016
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.arcanum-unbounded-2016",
+      "title": "Arcanum Unbounded",
+      "year": 2016,
+      "coAuthors": [],
+      "kind": "collection",
+      "editions": [
+        {
+          "id": "brandon-sanderson.arcanum-unbounded-2016.9780765391162",
+          "format": "hardcover",
+          "publisher": "Tor",
+          "year": 2016,
+          "isbn13": "9780765391162",
+          "label": "First edition",
+          "cover": "covers/brandon-sanderson.arcanum-unbounded-2016.9780765391162.jpg"
+        },
+        {
+          "id": "brandon-sanderson.arcanum-unbounded-2016.9780765391186",
+          "format": "massMarketPaperback",
+          "publisher": "Tor Fantasy",
+          "year": 2018,
+          "isbn13": "9780765391186",
+          "cover": "covers/brandon-sanderson.arcanum-unbounded-2016.9780765391186.jpg"
+        },
+        {
+          "id": "brandon-sanderson.arcanum-unbounded-2016.ebook",
+          "format": "ebook",
+          "year": 2016
+        },
+        {
+          "id": "brandon-sanderson.arcanum-unbounded-2016.audiobook",
+          "format": "audiobook",
+          "year": 2016
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.oathbringer-2017",
+      "title": "Oathbringer",
+      "year": 2017,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Stormlight Archive",
+      "editions": [
+        {
+          "id": "brandon-sanderson.oathbringer-2017.9780765326379",
+          "format": "hardcover",
+          "publisher": "Tor",
+          "year": 2017,
+          "isbn13": "9780765326379",
+          "label": "First edition",
+          "cover": "covers/brandon-sanderson.oathbringer-2017.9780765326379.jpg"
+        },
+        {
+          "id": "brandon-sanderson.oathbringer-2017.9781250297143",
+          "format": "tradePaperback",
+          "publisher": "Tor",
+          "year": 2018,
+          "isbn13": "9781250297143",
+          "cover": "covers/brandon-sanderson.oathbringer-2017.9781250297143.jpg"
+        },
+        {
+          "id": "brandon-sanderson.oathbringer-2017.9780765365293",
+          "format": "massMarketPaperback",
+          "publisher": "Tor Fantasy",
+          "year": 2019,
+          "isbn13": "9780765365293",
+          "cover": "covers/brandon-sanderson.oathbringer-2017.9780765365293.jpg"
+        },
+        {
+          "id": "brandon-sanderson.oathbringer-2017.ebook",
+          "format": "ebook",
+          "year": 2017
+        },
+        {
+          "id": "brandon-sanderson.oathbringer-2017.audiobook",
+          "format": "audiobook",
+          "year": 2017
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.skyward-2018",
+      "title": "Skyward",
+      "year": 2018,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Skyward",
+      "editions": [
+        {
+          "id": "brandon-sanderson.skyward-2018.9780399555770",
+          "format": "hardcover",
+          "publisher": "Delacorte Press",
+          "year": 2018,
+          "isbn13": "9780399555770",
+          "label": "First edition",
+          "cover": "covers/brandon-sanderson.skyward-2018.9780399555770.jpg"
+        },
+        {
+          "id": "brandon-sanderson.skyward-2018.ebook",
+          "format": "ebook",
+          "year": 2018
+        },
+        {
+          "id": "brandon-sanderson.skyward-2018.audiobook",
+          "format": "audiobook",
+          "year": 2018
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.legion-the-many-lives-of-stephen-leeds-2018",
+      "title": "Legion: The Many Lives of Stephen Leeds",
+      "year": 2018,
+      "coAuthors": [],
+      "kind": "collection",
+      "editions": [
+        {
+          "id": "brandon-sanderson.legion-the-many-lives-of-stephen-leeds-2018.9781250297792",
+          "format": "hardcover",
+          "publisher": "Tor",
+          "year": 2018,
+          "isbn13": "9781250297792",
+          "label": "First edition",
+          "cover": "covers/brandon-sanderson.legion-the-many-lives-of-stephen-leeds-2018.9781250297792.jpg"
+        },
+        {
+          "id": "brandon-sanderson.legion-the-many-lives-of-stephen-leeds-2018.9781250297822",
+          "format": "massMarketPaperback",
+          "publisher": "Tor",
+          "year": 2020,
+          "isbn13": "9781250297822",
+          "cover": "covers/brandon-sanderson.legion-the-many-lives-of-stephen-leeds-2018.9781250297822.jpg"
+        },
+        {
+          "id": "brandon-sanderson.legion-the-many-lives-of-stephen-leeds-2018.9781250905987",
+          "format": "tradePaperback",
+          "publisher": "Forge",
+          "year": 2023,
+          "isbn13": "9781250905987"
+        },
+        {
+          "id": "brandon-sanderson.legion-the-many-lives-of-stephen-leeds-2018.ebook",
+          "format": "ebook",
+          "year": 2018
+        },
+        {
+          "id": "brandon-sanderson.legion-the-many-lives-of-stephen-leeds-2018.audiobook",
+          "format": "audiobook",
+          "year": 2018
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.starsight-2019",
+      "title": "Starsight",
+      "year": 2019,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Skyward",
+      "editions": [
+        {
+          "id": "brandon-sanderson.starsight-2019.9780399555817",
+          "format": "hardcover",
+          "publisher": "Delacorte Press",
+          "year": 2019,
+          "isbn13": "9780399555817",
+          "label": "First edition",
+          "cover": "covers/brandon-sanderson.starsight-2019.9780399555817.jpg"
+        },
+        {
+          "id": "brandon-sanderson.starsight-2019.9780399555848",
+          "format": "tradePaperback",
+          "publisher": "Ember",
+          "year": 2020,
+          "isbn13": "9780399555848",
+          "cover": "covers/brandon-sanderson.starsight-2019.9780399555848.jpg"
+        },
+        {
+          "id": "brandon-sanderson.starsight-2019.ebook",
+          "format": "ebook",
+          "year": 2019
+        },
+        {
+          "id": "brandon-sanderson.starsight-2019.audiobook",
+          "format": "audiobook",
+          "year": 2019
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.rhythm-of-war-2020",
+      "title": "Rhythm of War",
+      "year": 2020,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Stormlight Archive",
+      "editions": [
+        {
+          "id": "brandon-sanderson.rhythm-of-war-2020.9780765326386",
+          "format": "hardcover",
+          "publisher": "Tor",
+          "year": 2020,
+          "isbn13": "9780765326386",
+          "label": "First edition",
+          "cover": "covers/brandon-sanderson.rhythm-of-war-2020.9780765326386.jpg"
+        },
+        {
+          "id": "brandon-sanderson.rhythm-of-war-2020.9781250757302",
+          "format": "tradePaperback",
+          "publisher": "Tor",
+          "year": 2021,
+          "isbn13": "9781250757302",
+          "cover": "covers/brandon-sanderson.rhythm-of-war-2020.9780765326386.jpg"
+        },
+        {
+          "id": "brandon-sanderson.rhythm-of-war-2020.9780765365309",
+          "format": "massMarketPaperback",
+          "publisher": "Tor Fantasy",
+          "year": 2022,
+          "isbn13": "9780765365309",
+          "cover": "covers/brandon-sanderson.rhythm-of-war-2020.9780765365309.jpg"
+        },
+        {
+          "id": "brandon-sanderson.rhythm-of-war-2020.ebook",
+          "format": "ebook",
+          "year": 2020
+        },
+        {
+          "id": "brandon-sanderson.rhythm-of-war-2020.audiobook",
+          "format": "audiobook",
+          "year": 2020
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.dawnshard-2020",
+      "title": "Dawnshard",
+      "year": 2020,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Stormlight Archive",
+      "editions": [
+        {
+          "id": "brandon-sanderson.dawnshard-2020.9781250850553",
+          "format": "hardcover",
+          "publisher": "Tor",
+          "year": 2022,
+          "isbn13": "9781250850553",
+          "cover": "covers/brandon-sanderson.dawnshard-2020.9781250850553.jpg"
+        },
+        {
+          "id": "brandon-sanderson.dawnshard-2020.ebook",
+          "format": "ebook",
+          "year": 2020
+        },
+        {
+          "id": "brandon-sanderson.dawnshard-2020.audiobook",
+          "format": "audiobook",
+          "year": 2020
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.cytonic-2021",
+      "title": "Cytonic",
+      "year": 2021,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Skyward",
+      "editions": [
+        {
+          "id": "brandon-sanderson.cytonic-2021.9780399555855",
+          "format": "hardcover",
+          "publisher": "Delacorte Press",
+          "year": 2021,
+          "isbn13": "9780399555855",
+          "label": "First edition",
+          "cover": "covers/brandon-sanderson.cytonic-2021.9780399555855.jpg"
+        },
+        {
+          "id": "brandon-sanderson.cytonic-2021.9780593433874",
+          "format": "tradePaperback",
+          "publisher": "Delacorte Press",
+          "year": 2021,
+          "isbn13": "9780593433874",
+          "cover": "covers/brandon-sanderson.cytonic-2021.9780593433874.jpg"
+        },
+        {
+          "id": "brandon-sanderson.cytonic-2021.ebook",
+          "format": "ebook",
+          "year": 2021
+        },
+        {
+          "id": "brandon-sanderson.cytonic-2021.audiobook",
+          "format": "audiobook",
+          "year": 2021
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.skyward-flight-the-collection-2022",
+      "title": "Skyward Flight: The Collection",
+      "year": 2022,
+      "coAuthors": [
+        "Janci Patterson"
+      ],
+      "kind": "collection",
+      "series": "Skyward",
+      "editions": [
+        {
+          "id": "brandon-sanderson.skyward-flight-the-collection-2022.9780593567852",
+          "format": "hardcover",
+          "publisher": "Delacorte Press",
+          "year": 2022,
+          "isbn13": "9780593567852",
+          "label": "First edition",
+          "cover": "covers/brandon-sanderson.skyward-flight-the-collection-2022.9780593567852.jpg"
+        },
+        {
+          "id": "brandon-sanderson.skyward-flight-the-collection-2022.ebook",
+          "format": "ebook",
+          "year": 2022
+        },
+        {
+          "id": "brandon-sanderson.skyward-flight-the-collection-2022.audiobook",
+          "format": "audiobook",
+          "year": 2022
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.bastille-versus-the-evil-librarians-2022",
+      "title": "Bastille Versus the Evil Librarians",
+      "year": 2022,
+      "coAuthors": [
+        "Janci Patterson"
+      ],
+      "kind": "novel",
+      "series": "Alcatraz",
+      "editions": [
+        {
+          "id": "brandon-sanderson.bastille-versus-the-evil-librarians-2022.9781250811066",
+          "format": "hardcover",
+          "publisher": "Tor Teen",
+          "year": 2022,
+          "isbn13": "9781250811066",
+          "label": "First edition",
+          "cover": "covers/brandon-sanderson.bastille-versus-the-evil-librarians-2022.9781250811066.jpg"
+        },
+        {
+          "id": "brandon-sanderson.bastille-versus-the-evil-librarians-2022.ebook",
+          "format": "ebook",
+          "year": 2022
+        },
+        {
+          "id": "brandon-sanderson.bastille-versus-the-evil-librarians-2022.audiobook",
+          "format": "audiobook",
+          "year": 2022
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.the-lost-metal-2022",
+      "title": "The Lost Metal",
+      "year": 2022,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Mistborn",
+      "editions": [
+        {
+          "id": "brandon-sanderson.the-lost-metal-2022.9780765391193",
+          "format": "hardcover",
+          "publisher": "Tor",
+          "year": 2022,
+          "isbn13": "9780765391193",
+          "label": "First edition",
+          "cover": "covers/brandon-sanderson.the-lost-metal-2022.9780765391193.jpg"
+        },
+        {
+          "id": "brandon-sanderson.the-lost-metal-2022.9781250757319",
+          "format": "tradePaperback",
+          "publisher": "Tor",
+          "year": 2023,
+          "isbn13": "9781250757319",
+          "cover": "covers/brandon-sanderson.the-lost-metal-2022.9781250757319.jpg"
+        },
+        {
+          "id": "brandon-sanderson.the-lost-metal-2022.9780765391216",
+          "format": "massMarketPaperback",
+          "publisher": "Tor Fantasy",
+          "year": 2024,
+          "isbn13": "9780765391216",
+          "cover": "covers/brandon-sanderson.the-lost-metal-2022.9780765391216.jpg"
+        },
+        {
+          "id": "brandon-sanderson.the-lost-metal-2022.ebook",
+          "format": "ebook",
+          "year": 2022
+        },
+        {
+          "id": "brandon-sanderson.the-lost-metal-2022.audiobook",
+          "format": "audiobook",
+          "year": 2022
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.tress-of-the-emerald-sea-2023",
+      "title": "Tress of the Emerald Sea",
+      "year": 2023,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "brandon-sanderson.tress-of-the-emerald-sea-2023.9781250899651",
+          "format": "hardcover",
+          "publisher": "Tor",
+          "year": 2023,
+          "isbn13": "9781250899651",
+          "label": "First edition",
+          "cover": "covers/brandon-sanderson.tress-of-the-emerald-sea-2023.9781250899651.jpg"
+        },
+        {
+          "id": "brandon-sanderson.tress-of-the-emerald-sea-2023.9781250899668",
+          "format": "tradePaperback",
+          "publisher": "Tor",
+          "year": 2024,
+          "isbn13": "9781250899668"
+        },
+        {
+          "id": "brandon-sanderson.tress-of-the-emerald-sea-2023.ebook",
+          "format": "ebook",
+          "year": 2023
+        },
+        {
+          "id": "brandon-sanderson.tress-of-the-emerald-sea-2023.audiobook",
+          "format": "audiobook",
+          "year": 2023
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.yumi-and-the-nightmare-painter-2023",
+      "title": "Yumi and the Nightmare Painter",
+      "year": 2023,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "brandon-sanderson.yumi-and-the-nightmare-painter-2023.9781250899699",
+          "format": "hardcover",
+          "publisher": "Tor",
+          "year": 2023,
+          "isbn13": "9781250899699",
+          "label": "First edition",
+          "cover": "covers/brandon-sanderson.yumi-and-the-nightmare-painter-2023.9781250899699.jpg"
+        },
+        {
+          "id": "brandon-sanderson.yumi-and-the-nightmare-painter-2023.9781250899705",
+          "format": "tradePaperback",
+          "publisher": "Tor",
+          "year": 2024,
+          "isbn13": "9781250899705"
+        },
+        {
+          "id": "brandon-sanderson.yumi-and-the-nightmare-painter-2023.ebook",
+          "format": "ebook",
+          "year": 2023
+        },
+        {
+          "id": "brandon-sanderson.yumi-and-the-nightmare-painter-2023.audiobook",
+          "format": "audiobook",
+          "year": 2023
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.the-frugal-wizards-handbook-for-surviving-medieval-england-2023",
+      "title": "The Frugal Wizard’s Handbook for Surviving Medieval England",
+      "year": 2023,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "brandon-sanderson.the-frugal-wizards-handbook-for-surviving-medieval-england-2023.9781250899675",
+          "format": "hardcover",
+          "publisher": "Tor",
+          "year": 2023,
+          "isbn13": "9781250899675",
+          "label": "First edition",
+          "cover": "covers/brandon-sanderson.the-frugal-wizards-handbook-for-surviving-medieval-england-2023.9781250899675.jpg"
+        },
+        {
+          "id": "brandon-sanderson.the-frugal-wizards-handbook-for-surviving-medieval-england-2023.9781250899682",
+          "format": "tradePaperback",
+          "publisher": "Tor",
+          "year": 2024,
+          "isbn13": "9781250899682"
+        },
+        {
+          "id": "brandon-sanderson.the-frugal-wizards-handbook-for-surviving-medieval-england-2023.ebook",
+          "format": "ebook",
+          "year": 2023
+        },
+        {
+          "id": "brandon-sanderson.the-frugal-wizards-handbook-for-surviving-medieval-england-2023.audiobook",
+          "format": "audiobook",
+          "year": 2023
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.the-sunlit-man-2023",
+      "title": "The Sunlit Man",
+      "year": 2023,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "brandon-sanderson.the-sunlit-man-2023.9781250899712",
+          "format": "hardcover",
+          "publisher": "Tor",
+          "year": 2024,
+          "isbn13": "9781250899712",
+          "cover": "covers/brandon-sanderson.the-sunlit-man-2023.9781250899712.jpg"
+        },
+        {
+          "id": "brandon-sanderson.the-sunlit-man-2023.ebook",
+          "format": "ebook",
+          "year": 2023
+        },
+        {
+          "id": "brandon-sanderson.the-sunlit-man-2023.audiobook",
+          "format": "audiobook",
+          "year": 2023
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.defiant-2023",
+      "title": "Defiant",
+      "year": 2023,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Skyward",
+      "editions": [
+        {
+          "id": "brandon-sanderson.defiant-2023.9780593309711",
+          "format": "hardcover",
+          "publisher": "Delacorte Press",
+          "year": 2023,
+          "isbn13": "9780593309711",
+          "label": "First edition",
+          "cover": "covers/brandon-sanderson.defiant-2023.9780593309711.jpg"
+        },
+        {
+          "id": "brandon-sanderson.defiant-2023.ebook",
+          "format": "ebook",
+          "year": 2023
+        },
+        {
+          "id": "brandon-sanderson.defiant-2023.audiobook",
+          "format": "audiobook",
+          "year": 2023
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.wind-and-truth-2024",
+      "title": "Wind and Truth",
+      "year": 2024,
+      "coAuthors": [],
+      "kind": "novel",
+      "series": "Stormlight Archive",
+      "editions": [
+        {
+          "id": "brandon-sanderson.wind-and-truth-2024.9781250319173",
+          "format": "hardcover",
+          "publisher": "Tor",
+          "year": 2024,
+          "isbn13": "9781250319173",
+          "label": "First edition",
+          "cover": "covers/brandon-sanderson.wind-and-truth-2024.9781250319173.jpg"
+        },
+        {
+          "id": "brandon-sanderson.wind-and-truth-2024.ebook",
+          "format": "ebook",
+          "year": 2024
+        },
+        {
+          "id": "brandon-sanderson.wind-and-truth-2024.audiobook",
+          "format": "audiobook",
+          "year": 2024
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.isles-of-the-emberdark-2025",
+      "title": "Isles of the Emberdark",
+      "year": 2025,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "brandon-sanderson.isles-of-the-emberdark-2025.9781250415394",
+          "format": "hardcover",
+          "publisher": "Tor",
+          "year": 2026,
+          "isbn13": "9781250415394"
+        },
+        {
+          "id": "brandon-sanderson.isles-of-the-emberdark-2025.ebook",
+          "format": "ebook",
+          "year": 2025
+        },
+        {
+          "id": "brandon-sanderson.isles-of-the-emberdark-2025.audiobook",
+          "format": "audiobook",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.tailored-realities-2025",
+      "title": "Tailored Realities",
+      "year": 2025,
+      "coAuthors": [],
+      "kind": "collection",
+      "editions": [
+        {
+          "id": "brandon-sanderson.tailored-realities-2025.9781250410481",
+          "format": "hardcover",
+          "publisher": "Tor",
+          "year": 2025,
+          "isbn13": "9781250410481",
+          "label": "First edition",
+          "cover": "covers/brandon-sanderson.tailored-realities-2025.9781250410481.jpg"
+        },
+        {
+          "id": "brandon-sanderson.tailored-realities-2025.ebook",
+          "format": "ebook",
+          "year": 2025
+        },
+        {
+          "id": "brandon-sanderson.tailored-realities-2025.audiobook",
+          "format": "audiobook",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.blightfall-2026",
+      "title": "Blightfall",
+      "year": 2026,
+      "coAuthors": [
+        "Janci Patterson"
+      ],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "brandon-sanderson.blightfall-2026.9780593707050",
+          "format": "hardcover",
+          "publisher": "Delacorte Press",
+          "year": 2026,
+          "isbn13": "9780593707050",
+          "label": "First edition"
+        },
+        {
+          "id": "brandon-sanderson.blightfall-2026.ebook",
+          "format": "ebook",
+          "year": 2026
+        },
+        {
+          "id": "brandon-sanderson.blightfall-2026.audiobook",
+          "format": "audiobook",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "id": "brandon-sanderson.the-fires-of-december-2026",
+      "title": "The Fires of December",
+      "year": 2026,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "brandon-sanderson.the-fires-of-december-2026.9781250462657",
+          "format": "hardcover",
+          "publisher": "Tor",
+          "year": 2026,
+          "isbn13": "9781250462657",
+          "cover": "covers/brandon-sanderson.the-fires-of-december-2026.9781250462657.jpg"
+        },
+        {
+          "id": "brandon-sanderson.the-fires-of-december-2026.ebook",
+          "format": "ebook",
+          "year": 2026
+        },
+        {
+          "id": "brandon-sanderson.the-fires-of-december-2026.audiobook",
+          "format": "audiobook",
+          "year": 2026
+        }
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "id": "brandon-sanderson.story.elantris",
+      "title": "Elantris",
+      "year": 2005,
+      "appearances": [{ "bookID": "brandon-sanderson.elantris-2005", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.the-final-empire",
+      "title": "The Final Empire",
+      "year": 2006,
+      "appearances": [{ "bookID": "brandon-sanderson.the-final-empire-2006", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.alcatraz-versus-the-evil-librarians",
+      "title": "Alcatraz Versus the Evil Librarians",
+      "year": 2007,
+      "appearances": [{ "bookID": "brandon-sanderson.alcatraz-versus-the-evil-librarians-2007", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.the-well-of-ascension",
+      "title": "The Well of Ascension",
+      "year": 2007,
+      "appearances": [{ "bookID": "brandon-sanderson.the-well-of-ascension-2007", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.alcatraz-versus-the-scriveners-bones",
+      "title": "Alcatraz Versus the Scrivener’s Bones",
+      "year": 2008,
+      "appearances": [{ "bookID": "brandon-sanderson.alcatraz-versus-the-scriveners-bones-2008", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.the-hero-of-ages",
+      "title": "The Hero of Ages",
+      "year": 2008,
+      "appearances": [{ "bookID": "brandon-sanderson.the-hero-of-ages-2008", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.warbreaker",
+      "title": "Warbreaker",
+      "year": 2009,
+      "appearances": [{ "bookID": "brandon-sanderson.warbreaker-2009", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.alcatraz-versus-the-knights-of-crystallia",
+      "title": "Alcatraz Versus the Knights of Crystallia",
+      "year": 2009,
+      "appearances": [{ "bookID": "brandon-sanderson.alcatraz-versus-the-knights-of-crystallia-2009", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.the-gathering-storm",
+      "title": "The Gathering Storm",
+      "year": 2009,
+      "appearances": [{ "bookID": "brandon-sanderson.the-gathering-storm-2009", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.the-way-of-kings",
+      "title": "The Way of Kings",
+      "year": 2010,
+      "appearances": [{ "bookID": "brandon-sanderson.the-way-of-kings-2010", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.alcatraz-versus-the-shattered-lens",
+      "title": "Alcatraz Versus the Shattered Lens",
+      "year": 2010,
+      "appearances": [{ "bookID": "brandon-sanderson.alcatraz-versus-the-shattered-lens-2010", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.towers-of-midnight",
+      "title": "Towers of Midnight",
+      "year": 2010,
+      "appearances": [{ "bookID": "brandon-sanderson.towers-of-midnight-2010", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.the-alloy-of-law",
+      "title": "The Alloy of Law",
+      "year": 2011,
+      "appearances": [{ "bookID": "brandon-sanderson.the-alloy-of-law-2011", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.steelheart",
+      "title": "Steelheart",
+      "year": 2013,
+      "appearances": [{ "bookID": "brandon-sanderson.steelheart-2013", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.the-rithmatist",
+      "title": "The Rithmatist",
+      "year": 2013,
+      "appearances": [{ "bookID": "brandon-sanderson.the-rithmatist-2013", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.a-memory-of-light",
+      "title": "A Memory of Light",
+      "year": 2013,
+      "appearances": [{ "bookID": "brandon-sanderson.a-memory-of-light-2013", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.words-of-radiance",
+      "title": "Words of Radiance",
+      "year": 2014,
+      "appearances": [{ "bookID": "brandon-sanderson.words-of-radiance-2014", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.firefight",
+      "title": "Firefight",
+      "year": 2015,
+      "appearances": [{ "bookID": "brandon-sanderson.firefight-2015", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.shadows-of-self",
+      "title": "Shadows of Self",
+      "year": 2015,
+      "appearances": [{ "bookID": "brandon-sanderson.shadows-of-self-2015", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.calamity",
+      "title": "Calamity",
+      "year": 2016,
+      "appearances": [{ "bookID": "brandon-sanderson.calamity-2016", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.alcatraz-versus-the-dark-talent",
+      "title": "Alcatraz Versus the Dark Talent",
+      "year": 2016,
+      "appearances": [{ "bookID": "brandon-sanderson.alcatraz-versus-the-dark-talent-2016", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.the-bands-of-mourning",
+      "title": "The Bands of Mourning",
+      "year": 2016,
+      "appearances": [{ "bookID": "brandon-sanderson.the-bands-of-mourning-2016", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.oathbringer",
+      "title": "Oathbringer",
+      "year": 2017,
+      "appearances": [{ "bookID": "brandon-sanderson.oathbringer-2017", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.skyward",
+      "title": "Skyward",
+      "year": 2018,
+      "appearances": [{ "bookID": "brandon-sanderson.skyward-2018", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.starsight",
+      "title": "Starsight",
+      "year": 2019,
+      "appearances": [{ "bookID": "brandon-sanderson.starsight-2019", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.rhythm-of-war",
+      "title": "Rhythm of War",
+      "year": 2020,
+      "appearances": [{ "bookID": "brandon-sanderson.rhythm-of-war-2020", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.dawnshard",
+      "title": "Dawnshard",
+      "year": 2020,
+      "appearances": [{ "bookID": "brandon-sanderson.dawnshard-2020", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.cytonic",
+      "title": "Cytonic",
+      "year": 2021,
+      "appearances": [{ "bookID": "brandon-sanderson.cytonic-2021", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.bastille-versus-the-evil-librarians",
+      "title": "Bastille Versus the Evil Librarians",
+      "year": 2022,
+      "appearances": [{ "bookID": "brandon-sanderson.bastille-versus-the-evil-librarians-2022", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.the-lost-metal",
+      "title": "The Lost Metal",
+      "year": 2022,
+      "appearances": [{ "bookID": "brandon-sanderson.the-lost-metal-2022", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.tress-of-the-emerald-sea",
+      "title": "Tress of the Emerald Sea",
+      "year": 2023,
+      "appearances": [{ "bookID": "brandon-sanderson.tress-of-the-emerald-sea-2023", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.yumi-and-the-nightmare-painter",
+      "title": "Yumi and the Nightmare Painter",
+      "year": 2023,
+      "appearances": [{ "bookID": "brandon-sanderson.yumi-and-the-nightmare-painter-2023", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.the-frugal-wizards-handbook-for-surviving-medieval-england",
+      "title": "The Frugal Wizard’s Handbook for Surviving Medieval England",
+      "year": 2023,
+      "appearances": [{ "bookID": "brandon-sanderson.the-frugal-wizards-handbook-for-surviving-medieval-england-2023", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.the-sunlit-man",
+      "title": "The Sunlit Man",
+      "year": 2023,
+      "appearances": [{ "bookID": "brandon-sanderson.the-sunlit-man-2023", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.defiant",
+      "title": "Defiant",
+      "year": 2023,
+      "appearances": [{ "bookID": "brandon-sanderson.defiant-2023", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.wind-and-truth",
+      "title": "Wind and Truth",
+      "year": 2024,
+      "appearances": [{ "bookID": "brandon-sanderson.wind-and-truth-2024", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.isles-of-the-emberdark",
+      "title": "Isles of the Emberdark",
+      "year": 2025,
+      "appearances": [{ "bookID": "brandon-sanderson.isles-of-the-emberdark-2025", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.blightfall",
+      "title": "Blightfall",
+      "year": 2026,
+      "appearances": [{ "bookID": "brandon-sanderson.blightfall-2026", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.the-fires-of-december",
+      "title": "The Fires of December",
+      "year": 2026,
+      "appearances": [{ "bookID": "brandon-sanderson.the-fires-of-december-2026", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.the-emperors-soul",
+      "title": "The Emperor’s Soul",
+      "year": 2012,
+      "appearances": [{ "bookID": "brandon-sanderson.arcanum-unbounded-2016", "position": 1, "isPrimary": true }, { "bookID": "brandon-sanderson.the-emperors-soul-2012", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.the-hope-of-elantris",
+      "title": "The Hope of Elantris",
+      "appearances": [{ "bookID": "brandon-sanderson.arcanum-unbounded-2016", "position": 2, "isPrimary": true }]
+    },
+    {
+      "id": "brandon-sanderson.story.the-eleventh-metal",
+      "title": "The Eleventh Metal",
+      "appearances": [{ "bookID": "brandon-sanderson.arcanum-unbounded-2016", "position": 3, "isPrimary": true }]
+    },
+    {
+      "id": "brandon-sanderson.story.allomancer-jak-and-the-pits-of-eltania",
+      "title": "Allomancer Jak and the Pits of Eltania",
+      "appearances": [{ "bookID": "brandon-sanderson.arcanum-unbounded-2016", "position": 4, "isPrimary": true }]
+    },
+    {
+      "id": "brandon-sanderson.story.mistborn-secret-history",
+      "title": "Mistborn: Secret History",
+      "year": 2016,
+      "appearances": [{ "bookID": "brandon-sanderson.arcanum-unbounded-2016", "position": 5, "isPrimary": true }, { "bookID": "brandon-sanderson.mistborn-secret-history-2016", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.white-sand",
+      "title": "White Sand",
+      "appearances": [{ "bookID": "brandon-sanderson.arcanum-unbounded-2016", "position": 6, "isPrimary": true }]
+    },
+    {
+      "id": "brandon-sanderson.story.shadows-for-silence-in-the-forests-of-hell",
+      "title": "Shadows for Silence in the Forests of Hell",
+      "appearances": [{ "bookID": "brandon-sanderson.arcanum-unbounded-2016", "position": 7, "isPrimary": true }]
+    },
+    {
+      "id": "brandon-sanderson.story.sixth-of-the-dusk",
+      "title": "Sixth of the Dusk",
+      "appearances": [{ "bookID": "brandon-sanderson.arcanum-unbounded-2016", "position": 8, "isPrimary": true }]
+    },
+    {
+      "id": "brandon-sanderson.story.edgedancer",
+      "title": "Edgedancer",
+      "year": 2016,
+      "appearances": [{ "bookID": "brandon-sanderson.arcanum-unbounded-2016", "position": 9, "isPrimary": true }, { "bookID": "brandon-sanderson.edgedancer-2016", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.legion",
+      "title": "Legion",
+      "year": 2012,
+      "appearances": [{ "bookID": "brandon-sanderson.legion-the-many-lives-of-stephen-leeds-2018", "position": 1, "isPrimary": true }, { "bookID": "brandon-sanderson.legion-2012", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.legion-skin-deep",
+      "title": "Legion: Skin Deep",
+      "year": 2014,
+      "appearances": [{ "bookID": "brandon-sanderson.legion-the-many-lives-of-stephen-leeds-2018", "position": 2, "isPrimary": true }]
+    },
+    {
+      "id": "brandon-sanderson.story.legion-lies-of-the-beholder",
+      "title": "Legion: Lies of the Beholder",
+      "year": 2018,
+      "appearances": [{ "bookID": "brandon-sanderson.legion-the-many-lives-of-stephen-leeds-2018", "position": 3, "isPrimary": true }]
+    },
+    {
+      "id": "brandon-sanderson.story.sunreach",
+      "title": "Sunreach",
+      "year": 2021,
+      "coAuthors": ["Janci Patterson"],
+      "appearances": [{ "bookID": "brandon-sanderson.skyward-flight-the-collection-2022", "position": 1, "isPrimary": true }]
+    },
+    {
+      "id": "brandon-sanderson.story.redawn",
+      "title": "ReDawn",
+      "year": 2021,
+      "coAuthors": ["Janci Patterson"],
+      "appearances": [{ "bookID": "brandon-sanderson.skyward-flight-the-collection-2022", "position": 2, "isPrimary": true }]
+    },
+    {
+      "id": "brandon-sanderson.story.evershore",
+      "title": "Evershore",
+      "year": 2021,
+      "coAuthors": ["Janci Patterson"],
+      "appearances": [{ "bookID": "brandon-sanderson.skyward-flight-the-collection-2022", "position": 3, "isPrimary": true }]
+    },
+    {
+      "id": "brandon-sanderson.story.snapshot",
+      "title": "Snapshot",
+      "appearances": [{ "bookID": "brandon-sanderson.tailored-realities-2025", "position": 1, "isPrimary": true }]
+    },
+    {
+      "id": "brandon-sanderson.story.brain-dump",
+      "title": "Brain Dump",
+      "appearances": [{ "bookID": "brandon-sanderson.tailored-realities-2025", "position": 2, "isPrimary": true }]
+    },
+    {
+      "id": "brandon-sanderson.story.i-hate-dragons",
+      "title": "I Hate Dragons",
+      "appearances": [{ "bookID": "brandon-sanderson.tailored-realities-2025", "position": 3, "isPrimary": true }]
+    },
+    {
+      "id": "brandon-sanderson.story.dreamer",
+      "title": "Dreamer",
+      "appearances": [{ "bookID": "brandon-sanderson.tailored-realities-2025", "position": 4, "isPrimary": true }]
+    },
+    {
+      "id": "brandon-sanderson.story.perfect-state",
+      "title": "Perfect State",
+      "appearances": [{ "bookID": "brandon-sanderson.tailored-realities-2025", "position": 5, "isPrimary": true }]
+    },
+    {
+      "id": "brandon-sanderson.story.probability-approaching",
+      "title": "Probability Approaching",
+      "appearances": [{ "bookID": "brandon-sanderson.tailored-realities-2025", "position": 6, "isPrimary": true }]
+    },
+    {
+      "id": "brandon-sanderson.story.defending-elysium",
+      "title": "Defending Elysium",
+      "appearances": [{ "bookID": "brandon-sanderson.tailored-realities-2025", "position": 7, "isPrimary": true }]
+    },
+    {
+      "id": "brandon-sanderson.story.firstborn",
+      "title": "Firstborn",
+      "appearances": [{ "bookID": "brandon-sanderson.tailored-realities-2025", "position": 8, "isPrimary": true }]
+    },
+    {
+      "id": "brandon-sanderson.story.mitosis",
+      "title": "Mitosis",
+      "year": 2013,
+      "appearances": [{ "bookID": "brandon-sanderson.tailored-realities-2025", "position": 9, "isPrimary": true }, { "bookID": "brandon-sanderson.mitosis-2013", "position": 1 }]
+    },
+    {
+      "id": "brandon-sanderson.story.moment-zero",
+      "title": "Moment Zero",
+      "appearances": [{ "bookID": "brandon-sanderson.tailored-realities-2025", "position": 10, "isPrimary": true }]
+    }
+  ]
+}

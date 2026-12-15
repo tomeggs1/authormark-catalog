@@ -1,0 +1,42 @@
+{
+  "authors" : [
+    {
+      "id" : "brandon-sanderson",
+      "path" : "authors/brandon-sanderson.json",
+      "sha256" : "d61793ba80d0fef547ee2b17db027b0188d3378b0e780a47f38e91da8846c2d3"
+    },
+    {
+      "id" : "joe-hill",
+      "path" : "authors/joe-hill.json",
+      "sha256" : "8283812333be33bb0f10f9cbf49c1ffdac448c91c0100817cbfdda1f694a70a7"
+    },
+    {
+      "id" : "john-grisham",
+      "path" : "authors/john-grisham.json",
+      "sha256" : "785c241ed0bfc988a33ce2d0780ec6b92e72b8d34e3907e5d701a754256619e2"
+    },
+    {
+      "id" : "owen-king",
+      "path" : "authors/owen-king.json",
+      "sha256" : "429cb981335704c33b1d1f872e4239c55c795e3479895652c174c7da533b1263"
+    },
+    {
+      "id" : "peter-straub",
+      "path" : "authors/peter-straub.json",
+      "sha256" : "3fa95a3fdb598213aa113465f05dbeb449b9d448bad7ddac0f648839ecaf8032"
+    },
+    {
+      "id" : "ruth-ware",
+      "path" : "authors/ruth-ware.json",
+      "sha256" : "023d877598d7b65bbb6eeb0cf86a5251d93aac7dc36401f7eecbca2cf9037a50"
+    },
+    {
+      "id" : "stephen-king",
+      "path" : "authors/stephen-king.json",
+      "sha256" : "4d673c7f5af4cecbd1f66e0372713eb3759a79d3cd00a220779ee550f73d7004"
+    }
+  ],
+  "catalogVersion" : 1,
+  "formatVersion" : 1,
+  "publishedAt" : "2026-12-15T22:11:53Z"
+}
