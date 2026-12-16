@@ -498,20 +498,6 @@
           "year": 2025
         }
       ]
-    },
-    {
-      "id": "ruth-ware.new-book-2026",
-      "title": "Fake Ruth Ware book",
-      "year": 2026,
-      "coAuthors": [],
-      "kind": "collection",
-      "editions": [
-        {
-          "id": "ruth-ware.new-book-2026.hardcover",
-          "format": "hardcover",
-          "year": 2026
-        }
-      ]
     }
   ],
   "adaptations": [
@@ -583,16 +569,6 @@
       "title": "The Woman in Suite 11",
       "year": 2025,
       "appearances": [{ "bookID": "ruth-ware.the-woman-in-suite-11-2025", "position": 1 }]
-    },
-    {
-      "id": "ruth-ware.story.new-story",
-      "title": "story 1",
-      "appearances": [{ "bookID": "ruth-ware.new-book-2026", "position": 1 }]
-    },
-    {
-      "id": "ruth-ware.story.new-story-2",
-      "title": "story 2",
-      "appearances": [{ "bookID": "ruth-ware.new-book-2026", "position": 2 }]
     }
   ]
 }

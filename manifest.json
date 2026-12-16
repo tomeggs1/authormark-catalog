@@ -28,7 +28,7 @@
     {
       "id" : "ruth-ware",
       "path" : "authors/ruth-ware.json",
-      "sha256" : "49ca3b5e4f298cb1bcd2f4e15b726c654293bdbba7809e253e133cb945da807f"
+      "sha256" : "023d877598d7b65bbb6eeb0cf86a5251d93aac7dc36401f7eecbca2cf9037a50"
     },
     {
       "id" : "stephen-king",
@@ -36,7 +36,7 @@
       "sha256" : "4d673c7f5af4cecbd1f66e0372713eb3759a79d3cd00a220779ee550f73d7004"
     }
   ],
-  "catalogVersion" : 2,
+  "catalogVersion" : 3,
   "formatVersion" : 1,
-  "publishedAt" : "2026-12-16T14:32:03Z"
+  "publishedAt" : "2026-12-16T14:42:33Z"
 }
