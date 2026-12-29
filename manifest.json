@@ -33,10 +33,10 @@
     {
       "id" : "stephen-king",
       "path" : "authors/stephen-king.json",
-      "sha256" : "4d673c7f5af4cecbd1f66e0372713eb3759a79d3cd00a220779ee550f73d7004"
+      "sha256" : "b9c9ab9ba71dd04c8d02bcc92193679a3137bd8bfd1a37a2f247c924039ef457"
     }
   ],
-  "catalogVersion" : 3,
+  "catalogVersion" : 4,
   "formatVersion" : 1,
-  "publishedAt" : "2026-12-16T14:42:33Z"
+  "publishedAt" : "2026-12-29T21:24:14Z"
 }

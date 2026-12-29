@@ -4096,6 +4096,35 @@
       ]
     },
     {
+      "id": "stephen-king.the-mist-2007",
+      "title": "The Mist",
+      "year": 2007,
+      "coAuthors": [],
+      "kind": "novel",
+      "editions": [
+        {
+          "id": "stephen-king.the-mist-2007.9780451223296",
+          "format": "massMarketPaperback",
+          "publisher": "Signet",
+          "year": 2007,
+          "isbn13": "9780451223296",
+          "label": "Movie tie-in",
+          "cover": "covers/stephen-king.the-mist-2007.9780451223296.jpg"
+        },
+        {
+          "id": "stephen-king.the-mist-2007.ebook",
+          "format": "ebook",
+          "year": 2008
+        },
+        {
+          "id": "stephen-king.the-mist-2007.audiobook",
+          "format": "audiobook",
+          "year": 2007,
+          "cover": "covers/stephen-king.the-mist-2007.audiobook.jpg"
+        }
+      ]
+    },
+    {
       "id": "stephen-king.duma-key-2008",
       "title": "Duma Key",
       "year": 2008,
@@ -4599,6 +4628,30 @@
       ]
     },
     {
+      "id": "stephen-king.hard-listening-2013",
+      "title": "Hard Listening",
+      "year": 2013,
+      "coAuthors": [],
+      "kind": "collection",
+      "editions": [
+        {
+          "id": "stephen-king.hard-listening-2013.ebook",
+          "format": "ebook",
+          "publisher": "Coliloquy",
+          "year": 2013,
+          "label": "First edition"
+        },
+        {
+          "id": "stephen-king.hard-listening-2013.9781732326927",
+          "format": "tradePaperback",
+          "publisher": "Sam Barry Publishing",
+          "year": 2018,
+          "isbn13": "9781732326927",
+          "cover": "covers/stephen-king.hard-listening-2013.9781732326927.jpg"
+        }
+      ]
+    },
+    {
       "id": "stephen-king.doctor-sleep-2013",
       "title": "Doctor Sleep",
       "year": 2013,
@@ -4709,7 +4762,7 @@
           "year": 2014,
           "isbn13": "9781476754451",
           "label": "First edition",
-          "cover": "covers/stephen-king.mr-mercedes-2014.9781476754451.jpg"
+          "cover": "covers/stephen-king.mr-mercedes-2014.9781476754451.v2.jpg"
         },
         {
           "id": "stephen-king.mr-mercedes-2014.ebook",
@@ -5315,6 +5368,45 @@
       ]
     },
     {
+      "id": "stephen-king.full-throttle-2019",
+      "title": "Full Throttle",
+      "year": 2019,
+      "coAuthors": [
+        "Joe Hill"
+      ],
+      "kind": "collection",
+      "editions": [
+        {
+          "id": "stephen-king.full-throttle-2019.9780062200679",
+          "format": "hardcover",
+          "publisher": "William Morrow",
+          "year": 2019,
+          "isbn13": "9780062200679",
+          "label": "First edition",
+          "cover": "covers/joe-hill.full-throttle-2019.9780062200679.jpg"
+        },
+        {
+          "id": "stephen-king.full-throttle-2019.ebook",
+          "format": "ebook",
+          "year": 2019
+        },
+        {
+          "id": "stephen-king.full-throttle-2019.audiobook",
+          "format": "audiobook",
+          "year": 2019
+        },
+        {
+          "id": "stephen-king.full-throttle-2019.9780062200693",
+          "format": "tradePaperback",
+          "publisher": "William Morrow Paperbacks",
+          "year": 2020,
+          "isbn13": "9780062200693",
+          "label": "Film tie-in",
+          "cover": "covers/joe-hill.full-throttle-2019.9780062200693.jpg"
+        }
+      ]
+    },
+    {
       "id": "stephen-king.if-it-bleeds-2020",
       "title": "If It Bleeds",
       "year": 2020,
@@ -5335,7 +5427,7 @@
           "year": 2020,
           "isbn13": "9781982137977",
           "label": "First edition",
-          "cover": "covers/stephen-king.if-it-bleeds-2020.9781982137977.jpg"
+          "cover": "covers/stephen-king.if-it-bleeds-2020.9781982137977.v2.jpg"
         },
         {
           "id": "stephen-king.if-it-bleeds-2020.ebook",
@@ -6295,471 +6387,1907 @@
       "sources": [{ "bookID": "stephen-king.carrie-1974", "storyID": "stephen-king.story.carrie" }]
     }
   ],
+  "places": [
+    {
+      "id": "place.chamberlain-maine",
+      "name": "Chamberlain",
+      "region": "Maine, USA",
+      "latitude": 44.02,
+      "longitude": -70.14,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "One King-locations blog reads the text as putting it next to Durham, along Royalsborough Road toward Lewiston, citing Brickyard Hill near Lisbon Falls. Fan wikis disagree (Oxford County, beside Motton). Revisit if other books place it."
+    },
+    {
+      "id": "place.jerusalems-lot-maine",
+      "name": "Jerusalem’s Lot",
+      "region": "Cumberland County, Maine, USA",
+      "latitude": 43.89,
+      "longitude": -70.19,
+      "isFictional": true,
+      "accuracy": "area",
+      "basis": "The novel puts it east of Cumberland and about twenty miles north of Portland, on the Royal River (the Pownal/North Yarmouth area). King has said it was drawn from Durham. Some sources say ten miles from Portland; the text’s twenty miles was followed. It is bounded on the east by the Royal River, so Cumberland and Yarmouth are the nearest real towns."
+    },
+    {
+      "id": "place.placerville-maine",
+      "name": "Placerville",
+      "region": "Maine, USA",
+      "latitude": 43.9,
+      "longitude": -70.08,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "Weak evidence. Only a third-party summary says a highway links it to Harlow, Freeport and Lewiston, so it is pinned between Lewiston and Freeport, nearer Freeport (Durham/Brunswick area). It was moved east from Lisbon Falls to stop overlapping Gates Falls. The text itself is unchecked. Revisit if the book’s own text names nearby towns."
+    },
+    {
+      "id": "place.overlook-hotel-colorado",
+      "name": "The Overlook Hotel",
+      "region": "Colorado, USA",
+      "latitude": 40.0,
+      "longitude": -106.2,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "In the text the nearest town, Sidewinder, is forty miles east of the hotel, the road runs on west toward Utah, and the family drives up from Boulder, so it sits in the Rockies well west of Boulder. King modeled it on the Stanley Hotel in Estes Park, but that is only about 30 miles from Boulder and does not fit the text’s distances."
+    },
+    {
+      "id": "place.boulder-colorado",
+      "name": "Boulder",
+      "region": "Colorado, USA",
+      "latitude": 40.015,
+      "longitude": -105.2705,
+      "accuracy": "exact"
+    },
+    {
+      "id": "place.gates-falls-maine",
+      "name": "Gates Falls",
+      "region": "Maine, USA",
+      "latitude": 44.0,
+      "longitude": -70.06,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "The text gives no location beyond a Maine mill town. King wrote it from his teenage job as a dyer at the Worumbo woolen mill in Lisbon Falls, so it is pinned there."
+    },
+    {
+      "id": "place.cape-canaveral-florida",
+      "name": "Cape Canaveral",
+      "region": "Florida, USA",
+      "latitude": 28.4,
+      "longitude": -80.6,
+      "accuracy": "area",
+      "basis": "The mission launches from Cape Kennedy (Cape Canaveral’s name 1963–73) and the narrator watches a storm over the water toward the Cape from his porch on the Florida coast. His town is never named."
+    },
+    {
+      "id": "place.anson-beach-new-hampshire",
+      "name": "Anson Beach",
+      "region": "New Hampshire, USA",
+      "latitude": 42.91,
+      "longitude": -70.81,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "Wikipedia and the Stephen King Wiki put the beach in New Hampshire, though other sources say Maine and the text itself is unchecked. New Hampshire’s coast is short, so it is pinned on the Hampton Beach shore."
+    },
+    {
+      "id": "place.bangor-maine",
+      "name": "Bangor",
+      "region": "Maine, USA",
+      "latitude": 44.8012,
+      "longitude": -68.7778,
+      "accuracy": "area",
+      "basis": "Real city, used for stories set in an unnamed town near it. Derry is also widely said to be modeled on Bangor."
+    },
+    {
+      "id": "place.new-sharon-maine",
+      "name": "New Sharon Teachers’ College",
+      "region": "Maine, USA",
+      "latitude": 44.63,
+      "longitude": -70.01,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "The text says a New England teachers’ college in a town called New Sharon, and a study guide says Maine. New Sharon is a real Maine town beside Farmington, which had a state teachers’ college, so it is pinned there. The state is not certain."
+    },
+    {
+      "id": "place.midtown-manhattan-new-york",
+      "name": "Midtown Manhattan",
+      "region": "New York, USA",
+      "latitude": 40.7516,
+      "longitude": -73.9689,
+      "accuracy": "exact",
+      "basis": "The Quitters, Inc. office is given as 237 East 46th Street. The club in The Breathing Method and The Man Who Would Not Shake Hands is at 249B East 35th Street, nearby, and shares this pin. In The Waste Lands, Jake Chambers walks down Second Avenue after leaving the Piper School, buys a children’s book and finds a silver key and a rose in a vacant lot. The sources give the avenue but no cross street, so those scenes use this pin. In Lunch at the Gotham Café, the café is on 53rd Street, where Steven Davis meets his wife and her lawyer for lunch, so the story uses this pin. In 1408, the fictional Dolphin Hotel is on 61st Street, where Mike Enslin spends a night in Room 1408; the pin is a little south of 61st Street, which is on the Upper East Side."
+    },
+    {
+      "id": "place.orono-maine",
+      "name": "Orono",
+      "region": "Maine, USA",
+      "latitude": 44.9,
+      "longitude": -68.67,
+      "accuracy": "exact",
+      "basis": "The University of Maine campus, where King studied and taught. In the Hearts in Atlantis novella, Pete Riley is a 1966 freshman at the university, in an all-male dormitory where a hearts game takes over. In Riding the Bullet, Alan Parker is a junior at the university, and it is where his hitchhiking trip begins, from Tom’s review of the story."
+    },
+    {
+      "id": "place.gatlin-nebraska",
+      "name": "Gatlin",
+      "region": "Nebraska, USA",
+      "latitude": 40.9,
+      "longitude": -98.4,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "Only the state is known: a farm town (population 4531) among cornfields on a back road, with the Rockies still ahead of the couple. Pinned in the central Nebraska corn belt."
+    },
+    {
+      "id": "place.hemingford-home-nebraska",
+      "name": "Hemingford Home",
+      "region": "Nebraska, USA",
+      "latitude": 41.18,
+      "longitude": -97.57,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "Mother Abagail’s town in The Stand, which King places in Polk County, Nebraska. It is pinned in the middle of that county, not at the real village of Hemingford in the panhandle. In It, Ben Hanscom lives here as an adult. One source says the childhood farm in The Last Rung on the Ladder was here too, but a study guide says it was outside Omaha. The text was not checked."
+    },
+    {
+      "id": "place.third-avenue-manhattan-new-york",
+      "name": "Third Avenue, Upper East Side",
+      "region": "New York, USA",
+      "latitude": 40.764,
+      "longitude": -73.964,
+      "accuracy": "area",
+      "basis": "The man walks up Third Avenue on a May evening in 1963 and passes Sixty-third Street. One study guide says Seventy-third instead."
+    },
+    {
+      "id": "place.falmouth-maine",
+      "name": "Falmouth",
+      "region": "Maine, USA",
+      "latitude": 43.76,
+      "longitude": -70.24,
+      "accuracy": "area",
+      "basis": "Tookey’s Bar is in the northern part of Falmouth, a few miles from Jerusalem’s Lot. In The Night Flier, Dees investigates the first murder at an airfield on Falmouth’s outskirts."
+    },
+    {
+      "id": "place.central-maine-general-hospital-lewiston",
+      "name": "Central Maine General Hospital",
+      "region": "Lewiston, Maine, USA",
+      "latitude": 44.0916,
+      "longitude": -70.2035,
+      "accuracy": "exact",
+      "basis": "The story puts the mother in Room 312 of the hospital in Lewiston."
+    },
+    {
+      "id": "place.long-walk-start-maine-border",
+      "name": "Start of the Long Walk",
+      "region": "Maine–Canada border, USA",
+      "latitude": 47.14,
+      "longitude": -67.94,
+      "accuracy": "approximate",
+      "basis": "The text says only that it starts on US Route 1 near the Maine–Canada border. A fan wiki thinks Hamlin is the most likely start, so it is pinned there, beside Van Buren."
+    },
+    {
+      "id": "place.old-town-maine",
+      "name": "Old Town",
+      "region": "Maine, USA",
+      "latitude": 44.934,
+      "longitude": -68.645,
+      "accuracy": "exact",
+      "basis": "Garraty recognizes the route once the walkers reach Old Town."
+    },
+    {
+      "id": "place.augusta-maine",
+      "name": "Augusta",
+      "region": "Maine, USA",
+      "latitude": 44.3106,
+      "longitude": -69.7795,
+      "accuracy": "exact",
+      "basis": "The walkers pass a sign reading 50 miles to Augusta, then go through the city."
+    },
+    {
+      "id": "place.lewiston-maine",
+      "name": "Lewiston",
+      "region": "Maine, USA",
+      "latitude": 44.1004,
+      "longitude": -70.2148,
+      "accuracy": "exact",
+      "basis": "After Lewiston the walkers take Route 196, then 126, toward Freeport. In Riding the Bullet, it is Alan Parker’s hometown and where his mother is in the hospital, the end of his hitchhiking trip, from Tom’s review of the story."
+    },
+    {
+      "id": "place.freeport-maine",
+      "name": "Freeport",
+      "region": "Maine, USA",
+      "latitude": 43.857,
+      "longitude": -70.103,
+      "accuracy": "exact",
+      "basis": "The walkers cross the 295 overpass and turn onto Route 1 into downtown Freeport. Garraty’s hometown, Pownal, is nearby."
+    },
+    {
+      "id": "place.portland-maine",
+      "name": "Portland",
+      "region": "Maine, USA",
+      "latitude": 43.6591,
+      "longitude": -70.2568,
+      "accuracy": "exact",
+      "basis": "Listed on the route by a fan wiki, not checked in the text. In Gerald’s Game, Portland is added from Tom’s review of the book."
+    },
+    {
+      "id": "place.kittery-maine",
+      "name": "Kittery",
+      "region": "Maine, USA",
+      "latitude": 43.0881,
+      "longitude": -70.7364,
+      "accuracy": "exact",
+      "basis": "Listed on the route by a fan wiki, not checked in the text. It is the last Maine town before New Hampshire."
+    },
+    {
+      "id": "place.danvers-massachusetts",
+      "name": "Danvers",
+      "region": "Massachusetts, USA",
+      "latitude": 42.5751,
+      "longitude": -70.9301,
+      "accuracy": "exact",
+      "basis": "Readers who traced the route place the end of the Walk in Danvers, Massachusetts. In Low Men in Yellow Coats, it is the concluding location: Bobby and Liz relocate here, and the closing account follows Bobby’s troubled years after leaving Harwich. From Tom’s review of the book."
+    },
+    {
+      "id": "place.durham-maine",
+      "name": "Durham",
+      "region": "Maine, USA",
+      "latitude": 43.9778,
+      "longitude": -70.1086,
+      "accuracy": "exact",
+      "basis": "Johnny’s hockey accident happens on Runaround Pond in Durham, King’s own hometown. Pownal, where Johnny lives, is next door."
+    },
+    {
+      "id": "place.cleaves-mills-maine",
+      "name": "Cleaves Mills",
+      "region": "Maine, USA",
+      "latitude": 44.85,
+      "longitude": -68.85,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "Weak evidence. The text describes only a small mill town with a high school. The TV adaptation puts it near Bangor, so it is pinned there. The novel’s own clues were not checked."
+    },
+    {
+      "id": "place.castle-rock-maine",
+      "name": "Castle Rock",
+      "region": "Maine, USA",
+      "latitude": 44.12,
+      "longitude": -70.55,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "The clues conflict. A roadsign puts it 37 miles from Portland, and fan sources put it in Oxford County, west of Lewiston (Oxford/Paris area, pinned here). Other works say it is next to Durham and Pownal, which would be about 25 miles from Portland and well to the east. Uncle Otto’s Truck gives directions to Castle Rock from Bridgton (turn off Route 11, then about three miles), which fits this pin, about ten miles from Bridgton. Needful Things puts it 18 miles southwest of South Paris, which would be further south than this pin. In It Grows on You, the notorious house stands in Castle Rock, which only replaced Harlow, Maine when the story was collected in 1993. Revisit once more Castle Rock books are covered."
+    },
+    {
+      "id": "place.ridgeway-new-hampshire",
+      "name": "Ridgeway",
+      "region": "New Hampshire, USA",
+      "latitude": 43.2,
+      "longitude": -71.5,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "Only the state is known: Stillson’s town in New Hampshire. Pinned in the south-central part of the state, which is a guess."
+    },
+    {
+      "id": "place.hastings-glen-new-york",
+      "name": "Hastings Glen",
+      "region": "New York, USA",
+      "latitude": 42.85,
+      "longitude": -73.6,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "Irv Manders’s farm is near the fictional Hastings Glen, which the story puts near Albany. Pinned in the country east of Albany; the exact spot is a guess."
+    },
+    {
+      "id": "place.tashmore-vermont",
+      "name": "Tashmore",
+      "region": "Vermont, USA",
+      "latitude": 44.42,
+      "longitude": -72.02,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "A fan wiki lists Tashmore Pond and St. Johnsbury among the locations, so it is pinned at St. Johnsbury in northeastern Vermont. The text was not checked."
+    },
+    {
+      "id": "place.longmont-virginia",
+      "name": "Longmont",
+      "region": "Virginia, USA",
+      "latitude": 38.85,
+      "longitude": -77.3,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "The Shop’s headquarters is in the fictional Longmont, a Washington, D.C. suburb in Virginia. Pinned in Northern Virginia; the exact spot is a guess."
+    },
+    {
+      "id": "place.new-york-city",
+      "name": "New York City",
+      "region": "New York, USA",
+      "latitude": 40.7128,
+      "longitude": -74.006,
+      "accuracy": "area",
+      "basis": "The novel opens with the McGees on the run in New York City, and Charlie goes back there at the end. In The Jaunt, the Oates family waits at the Port Authority Terminal in New York to be Jaunted to Mars. In The Drawing of the Three, Balazar’s bar and Jack Mort’s scenes are in the city, with no street named. In Misery, Paul Sheldon’s story ends back in his New York apartment. The Dark Half also has scenes in New York. In Dedication, Martha Rosewall is chief housekeeper at the Le Palais hotel and lives on Stanton Street, where Mama Delorme also lives; her husband dies in a liquor-store holdup on East 116th Street. The hotel and Stanton Street appear to be fictional, so the story uses the city pin. The Moving Finger takes place in Howard Mitla’s apartment, which sources place in New York City. In Sneakers, John Tell works at Tabori Studios, a recording studio in a building whose third-floor bathroom holds the sneakers; sources place the story in New York City. In Blind Willie, Willie Shearman begs in 1983 as a blind Vietnam veteran, which is set in the city from Tom’s review of the book. In Why We’re in Vietnam, Sully-John attends fellow veteran Dick Pagano’s funeral and talks with his former commanding officer, Dieffenbaker, from Tom’s review of the book."
+    },
+    {
+      "id": "place.arnette-texas",
+      "name": "Arnette",
+      "region": "Texas, USA",
+      "latitude": 31.3,
+      "longitude": -95.2,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "Hapscomb’s Texaco is on Route 93 just north of the fictional Arnette, about 110 miles from Houston, per summaries. Pinned that far north-northeast of Houston; the exact spot is a guess."
+    },
+    {
+      "id": "place.atlanta-georgia",
+      "name": "Atlanta",
+      "region": "Georgia, USA",
+      "latitude": 33.749,
+      "longitude": -84.388,
+      "accuracy": "area",
+      "basis": "Stu is taken to the CDC in Atlanta before Stovington."
+    },
+    {
+      "id": "place.stovington-vermont",
+      "name": "Stovington",
+      "region": "Vermont, USA",
+      "latitude": 44.1,
+      "longitude": -72.4,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "The plague center where Stu is held. Only the state is known; pinned in east-central Vermont near the New Hampshire border, which suits Stu meeting Glen in Woodsville afterward. The same fictional town is named in The Dead Zone and The Shining."
+    },
+    {
+      "id": "place.woodsville-new-hampshire",
+      "name": "Woodsville",
+      "region": "New Hampshire, USA",
+      "latitude": 44.1514,
+      "longitude": -72.0373,
+      "accuracy": "exact",
+      "basis": "Glen Bateman’s hometown, where Stu meets him."
+    },
+    {
+      "id": "place.south-barnstead-new-hampshire",
+      "name": "South Barnstead",
+      "region": "New Hampshire, USA",
+      "latitude": 43.34,
+      "longitude": -71.27,
+      "accuracy": "area",
+      "basis": "Nadine teaches at a private school here when the flu hits, per character lists."
+    },
+    {
+      "id": "place.ogunquit-maine",
+      "name": "Ogunquit",
+      "region": "Maine, USA",
+      "latitude": 43.2495,
+      "longitude": -70.5975,
+      "accuracy": "exact",
+      "basis": "Frannie’s and Harold’s hometown, and where Stu and Frannie end up. King says he changed the real town as far as the story needed."
+    },
+    {
+      "id": "place.las-vegas-nevada",
+      "name": "Las Vegas",
+      "region": "Nevada, USA",
+      "latitude": 36.1699,
+      "longitude": -115.1398,
+      "accuracy": "exact",
+      "basis": "Flagg’s base, centered on the MGM Grand and the Golden Nugget."
+    },
+    {
+      "id": "place.gary-indiana",
+      "name": "Gary",
+      "region": "Indiana, USA",
+      "latitude": 41.5934,
+      "longitude": -87.3464,
+      "accuracy": "exact",
+      "basis": "Trashcan Man burns the oil tanks here after Powtanville."
+    },
+    {
+      "id": "place.powtanville-indiana",
+      "name": "Powtanville",
+      "region": "Indiana, USA",
+      "latitude": 41.35,
+      "longitude": -87.1,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "Trashcan Man’s fictional hometown. Nothing places it near a real town, only a highway east to the Cheery Oil tanks. Pinned in northwest Indiana near Gary, since he burns Gary next; this is a guess."
+    },
+    {
+      "id": "place.sterling-colorado",
+      "name": "Sterling",
+      "region": "Colorado, USA",
+      "latitude": 40.6255,
+      "longitude": -103.2077,
+      "accuracy": "area",
+      "basis": "Trashcan Man is found southwest of Sterling on his way to Las Vegas."
+    },
+    {
+      "id": "place.shoyo-arkansas",
+      "name": "Shoyo",
+      "region": "Arkansas, USA",
+      "latitude": 36.0,
+      "longitude": -93.5,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "Nick is beaten and robbed outside the fictional Shoyo. Only the state is known, so it is pinned in northwest Arkansas on the way toward Oklahoma; this is a guess. Another wiki says he is from Caslin, Nebraska."
+    },
+    {
+      "id": "place.may-oklahoma",
+      "name": "May",
+      "region": "Oklahoma, USA",
+      "latitude": 36.65,
+      "longitude": -99.6,
+      "accuracy": "area",
+      "basis": "Tom’s hometown, where Nick finds him. A very small real town in northwest Oklahoma; the position here is approximate."
+    },
+    {
+      "id": "place.co-op-city-michigan",
+      "name": "Co-Op City",
+      "region": "Michigan, USA",
+      "latitude": 42.3,
+      "longitude": -84.1,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "Ben Richards’s home, a fictional community beside the fictional city of Harding. Sources conflict: one summary places it in the Midwest, and Wikipedia links it to the Bronx. Pinned west of Detroit, Michigan by choice, between Ann Arbor and Jackson, until the text can settle it."
+    },
+    {
+      "id": "place.boston-massachusetts",
+      "name": "Boston",
+      "region": "Massachusetts, USA",
+      "latitude": 42.3601,
+      "longitude": -71.0589,
+      "accuracy": "exact",
+      "basis": "Richards hides here and escapes the Hunters after the YMCA basement explosion. In The Tommyknockers, Jim Gardener gives a poetry reading at Boston University before he goes to Haven. In The Ten O’Clock People, the story takes place across Boston and Cambridge, including the First Mercantile Bank on Commercial Street and Gallagher’s Pub, and it uses this pin. In The Road Virus Heads North, Richard Kinnell attends a literary conference here before driving home, from Tom’s review of the story."
+    },
+    {
+      "id": "place.manchester-new-hampshire",
+      "name": "Manchester",
+      "region": "New Hampshire, USA",
+      "latitude": 42.9956,
+      "longitude": -71.4548,
+      "accuracy": "exact",
+      "basis": "Richards is smuggled past a checkpoint into Manchester on his way north."
+    },
+    {
+      "id": "place.derry-maine",
+      "name": "Derry",
+      "region": "Maine, USA",
+      "latitude": 44.83,
+      "longitude": -68.83,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "King said Bangor became Derry, so it is pinned just beside it. In Bag of Bones, Mike Noonan lives here before his move to the lake, added from Tom’s review of the book. Sources disagree on where Derry sits in the fiction: King’s site map puts it near Etna, west of Bangor, and a fan wiki puts it in the southwest corner of Penobscot County. It is the main setting of It, and in The Running Man it has a large airport. In The Tommyknockers, Ev Hillman takes his grandson to the hospital here and Tommy Jacklin buys batteries here. In Secret Window, Secret Garden, it is the Raineys’ former hometown, where their house burns. In Insomnia, the whole story happens here: Ralph Roberts lives on Harris Avenue, and the climax is at the Derry Civic Center. In Dreamcatcher, Mr. Gray visits during his journey south, and Henry and Owen stop here to collect Duddits, so it is a present-day setting as well as a childhood one; added from Tom’s review of the book. In Autopsy Room Four, Howard Cottrell lives here, at 1566 Laurel Crest Lane, and the whole story happens here. In The Road Virus Heads North, it is Richard Kinnell’s home and the story’s final setting, from Tom’s review of the story."
+    },
+    {
+      "id": "place.washington-dc",
+      "name": "Washington, D.C.",
+      "region": "District of Columbia, USA",
+      "latitude": 38.9072,
+      "longitude": -77.0369,
+      "accuracy": "area",
+      "basis": "A setting in The Dark Half, added from Tom’s review of the book. In The Night Flier, Dees lands at Washington National, rents a car for Duffrey, and later leaves for Wilmington."
+    },
+    {
+      "id": "place.kashwakamak-lake-maine",
+      "name": "Kashwakamak Lake",
+      "region": "Maine, USA",
+      "latitude": 44.45,
+      "longitude": -70.8,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "The Burlingames’ lake house, where Jessie is handcuffed to the bed. Sources disagree: most say western Maine and one says central Maine, so it is pinned in the western lakes area as a loose guess. Kashwakamak is also a town in other King works."
+    },
+    {
+      "id": "place.little-tall-island-maine",
+      "name": "Little Tall Island",
+      "region": "Maine, USA",
+      "latitude": 44.3,
+      "longitude": -68.3,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "A fictional island off the Maine coast, where Dolores Claiborne confesses, the Donovan house stands and the dried-up well is. It has no real location. One travel article reads it as King’s version of Mount Desert Island, so it is pinned there, but King has not confirmed that. In Storm of the Century, the whole story happens here in 1989, when a blizzard cuts the island off from the mainland and Andre Linoge arrives."
+    },
+    {
+      "id": "place.dutch-hill-brooklyn-new-york",
+      "name": "Dutch Hill, Brooklyn",
+      "region": "New York, USA",
+      "latitude": 40.65,
+      "longitude": -73.95,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "A dream leads Jake to Dutch Hill in Brooklyn, where the derelict Mansion on Rhinehold Street is a door between worlds. The sources give Brooklyn and the street name but no exact spot, so the pin is a loose guess."
+    },
+    {
+      "id": "place.junction-city-iowa",
+      "name": "Junction City",
+      "region": "Iowa, USA",
+      "latitude": 42.0,
+      "longitude": -93.5,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "Sam Peebles’s town, where he runs Junction City Realty and Insurance and visits the library. It is fictional and is not the real Junction City in Kansas. The sources name no county, so the pin is a loose guess in central Iowa. The epilogue of Needful Things also takes place here, where Leland Gaunt opens a new shop."
+    },
+    {
+      "id": "place.tashmore-lake-maine",
+      "name": "Tashmore Lake",
+      "region": "Maine, USA",
+      "latitude": 44.25,
+      "longitude": -70.4,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "Mort Rainey’s lake house and the novella’s main setting. A fan wiki places the fictional town of Tashmore about ten miles north of Mechanic Falls in western Maine, so it is pinned there. The 2004 film moved the story to upstate New York and Quebec locations, which are not the novella’s."
+    },
+    {
+      "id": "place.bangor-international-airport-maine",
+      "name": "Bangor International Airport",
+      "region": "Maine, USA",
+      "latitude": 44.8074,
+      "longitude": -68.8281,
+      "accuracy": "exact",
+      "basis": "Flight 29 lands here, chosen for its long runway, and finds the airport empty. The passengers are stranded here until they take off again."
+    },
+    {
+      "id": "place.haven-maine",
+      "name": "Haven",
+      "region": "Maine, USA",
+      "latitude": 44.67,
+      "longitude": -69.15,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "The book’s town on Route 9, in southern Penobscot County. Fan sources disagree: one puts it between Bangor and Derry on the Penobscot River, another along Route 9 near Troy and Albion, with Dixmont as the nearest real town. It is pinned near Dixmont."
+    },
+    {
+      "id": "place.sidewinder-colorado",
+      "name": "Sidewinder",
+      "region": "Colorado, USA",
+      "latitude": 40.0,
+      "longitude": -105.6,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "Annie Wilkes’s farmhouse is outside Sidewinder, where Paul Sheldon is held after his car crash. The Shining puts the town forty miles east of the Overlook and in the Rockies west of Boulder, so it is pinned there. The exact spot is a guess."
+    },
+    {
+      "id": "place.jfk-airport-new-york",
+      "name": "John F. Kennedy Airport",
+      "region": "New York, USA",
+      "latitude": 40.6413,
+      "longitude": -73.7781,
+      "accuracy": "exact",
+      "basis": "Eddie Dean’s flight from the Bahamas lands at JFK, where he faces Customs with two pounds of cocaine."
+    },
+    {
+      "id": "place.christopher-street-station-new-york",
+      "name": "Christopher Street Station, Greenwich Village",
+      "region": "New York, USA",
+      "latitude": 40.7335,
+      "longitude": -74.0029,
+      "accuracy": "exact",
+      "basis": "Jack Mort pushed Odetta Holmes under a train here in 1959. Roland later brings Mort back to the same station, where he dies."
+    },
+    {
+      "id": "place.los-angeles-california",
+      "name": "Los Angeles",
+      "region": "California, USA",
+      "latitude": 34.0522,
+      "longitude": -118.2437,
+      "accuracy": "area",
+      "basis": "Richie Tozier is a Los Angeles radio disc jockey when Mike Hanlon’s call reaches him. In The Langoliers, Flight 29 leaves from Los Angeles and returns there at the end. In Umney’s Last Case, the private eye Clyde Umney works in 1930s Los Angeles, around Sunset Boulevard and the Fulwider Building, in a Raymond Chandler-style fictional world."
+    },
+    {
+      "id": "place.london-england",
+      "name": "London",
+      "region": "England, UK",
+      "latitude": 51.5074,
+      "longitude": -0.1278,
+      "accuracy": "approximate",
+      "basis": "Bill Denbrough lives in England with his wife Audra when Mike Hanlon calls. Wikipedia’s character page gives London, but the town was not checked in the text, and the official site hints at Fleet, Hampshire. Crouch End takes place in London, mostly in the Crouch End district, and uses this pin without anything more specific. The Doctor’s Case is a Sherlock Holmes story set in London, between 221B Baker Street and Lord Hull’s house on Savile Row, and uses it too."
+    },
+    {
+      "id": "place.shawshank-state-prison-maine",
+      "name": "Shawshank State Prison",
+      "region": "Maine, USA",
+      "latitude": 43.69,
+      "longitude": -70.49,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "The novella names no town, only that Buxton is less than thirty miles away. Pinned just northeast of Buxton by choice. The real Thomaston prison is said to be the model, but it is too far from Buxton to fit."
+    },
+    {
+      "id": "place.buxton-maine",
+      "name": "Buxton",
+      "region": "Maine, USA",
+      "latitude": 43.64,
+      "longitude": -70.55,
+      "accuracy": "area",
+      "basis": "Red hitchhikes here after parole to find the hayfield with the rock wall where Andy hid the letter and key."
+    },
+    {
+      "id": "place.mcnary-texas",
+      "name": "McNary",
+      "region": "Texas, USA",
+      "latitude": 31.2425,
+      "longitude": -105.7933,
+      "accuracy": "exact",
+      "basis": "Andy’s blank postcard comes from here, and Red plans to take a bus to it before crossing the border."
+    },
+    {
+      "id": "place.zihuatanejo-mexico",
+      "name": "Zihuatanejo",
+      "region": "Mexico",
+      "latitude": 17.6444,
+      "longitude": -101.5517,
+      "accuracy": "exact",
+      "basis": "Where Andy goes to open a hotel on the Pacific coast, and where Red hopes to join him."
+    },
+    {
+      "id": "place.santo-donato-california",
+      "name": "Santo Donato",
+      "region": "California, USA",
+      "latitude": 33.9,
+      "longitude": -117.9,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "A fictional Southern California suburb where Todd and Dussander live. Sources give no nearby real city, so the pin is a loose guess in the Los Angeles basin."
+    },
+    {
+      "id": "place.harlow-maine",
+      "name": "Harlow",
+      "region": "Maine, USA",
+      "latitude": 44.12,
+      "longitude": -69.95,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "The Body puts Harlow about 30 miles east of Castle Rock, across the Castle River, near where the Back Harlow Road dead-ends at the Royal River. Pinned 30 miles east of the current Castle Rock pin, so it moves if that pin does."
+    },
+    {
+      "id": "place.libertyville-pennsylvania",
+      "name": "Libertyville",
+      "region": "Pennsylvania, USA",
+      "latitude": 40.4,
+      "longitude": -79.85,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "A fictional suburb of Pittsburgh, where Arnie and Dennis live. Sources give no more than that, so the pin is a loose guess east of the city."
+    },
+    {
+      "id": "place.ludlow-maine",
+      "name": "Ludlow",
+      "region": "Maine, USA",
+      "latitude": 44.73,
+      "longitude": -68.76,
+      "isFictional": true,
+      "accuracy": "area",
+      "basis": "The book puts Ludlow a short drive from Bangor and the University of Maine. The real Ludlow is over 100 miles north, so this is King’s version. It is pinned at Orrington, where King rented the house that inspired the Creeds’ home."
+    },
+    {
+      "id": "place.tarkers-mills-maine",
+      "name": "Tarker’s Mills",
+      "region": "Maine, USA",
+      "latitude": 43.92,
+      "longitude": -70.65,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "The town is northwest of Portland, from the text. No source gives a distance, so the pin is a loose guess about 25 miles out."
+    },
+    {
+      "id": "place.arcadia-beach-new-hampshire",
+      "name": "Arcadia Beach",
+      "region": "New Hampshire, USA",
+      "latitude": 42.95,
+      "longitude": -70.8,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "A fictional seaside town on the New Hampshire coast with the Alhambra Hotel, where Jack starts and ends. Sources give no more than the coast, so the pin is a loose guess on the short Seacoast stretch. In The Tommyknockers, Jim Gardener stops here on his way from Boston to Haven, added from Tom’s review of the book."
+    },
+    {
+      "id": "place.oatley-new-york",
+      "name": "Oatley",
+      "region": "New York, USA",
+      "latitude": 42.4,
+      "longitude": -78.7,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "A fictional town in western New York with the Oatley Tap, where Jack works as a barback. Pinned loosely south of Buffalo."
+    },
+    {
+      "id": "place.sunlight-home-indiana",
+      "name": "Sunlight Gardener’s Home for Wayward Boys",
+      "region": "Indiana, USA",
+      "latitude": 39.9495,
+      "longitude": -87.4617,
+      "isFictional": true,
+      "accuracy": "area",
+      "basis": "A fictional reformatory where Jack and Wolf are held for a month, placed at Cayuga, Indiana, in Vermillion County, by Tom’s route for the book. The exact site is unknown."
+    },
+    {
+      "id": "place.thayer-school-springfield-illinois",
+      "name": "Thayer School",
+      "region": "Illinois, USA",
+      "latitude": 39.7817,
+      "longitude": -89.6501,
+      "isFictional": true,
+      "accuracy": "area",
+      "basis": "A fictional boarding school for wealthy boys in Springfield, Illinois, where Jack finds Richard Sloat. Pinned at the center of Springfield."
+    },
+    {
+      "id": "place.point-venuti-california",
+      "name": "Point Venuti",
+      "region": "California, USA",
+      "latitude": 39.5,
+      "longitude": -123.78,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "A ruined town on the California coast in Mendocino County, with the Agincourt Hotel where the Talisman is kept. Pinned loosely on the Mendocino coast near Fort Bragg."
+    },
+    {
+      "id": "place.angola-new-york",
+      "name": "Angola",
+      "region": "New York, USA",
+      "latitude": 42.6386,
+      "longitude": -79.0278,
+      "accuracy": "exact",
+      "basis": "Jack becomes convinced here that he caused an earthquake that killed construction workers."
+    },
+    {
+      "id": "place.buckeye-mall-zanesville-ohio",
+      "name": "Buckeye Mall",
+      "region": "Ohio, USA",
+      "latitude": 39.9403,
+      "longitude": -82.0132,
+      "isFictional": true,
+      "accuracy": "area",
+      "basis": "A fictional mall where Jack phones his mother and meets Snowball. Placed in Zanesville, Ohio, by Tom’s choice, since the book gives no town."
+    },
+    {
+      "id": "place.muncie-indiana",
+      "name": "Muncie",
+      "region": "Indiana, USA",
+      "latitude": 40.1934,
+      "longitude": -85.3864,
+      "accuracy": "exact",
+      "basis": "A stop on Jack’s route west, from Tom’s route for the book."
+    },
+    {
+      "id": "place.cammack-indiana",
+      "name": "Cammack",
+      "region": "Indiana, USA",
+      "latitude": 40.2098,
+      "longitude": -85.4925,
+      "accuracy": "area",
+      "basis": "A community west of Muncie, a stop on Jack’s route west, from Tom’s route for the book."
+    },
+    {
+      "id": "place.fairview-connecticut",
+      "name": "Fairview",
+      "region": "Connecticut, USA",
+      "latitude": 41.15,
+      "longitude": -73.35,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "Billy Halleck’s home town, a wealthy suburb in southern Connecticut. The pin is a loose guess in Fairfield County, which fits a commute to New York City. The text was not checked for nearby towns."
+    },
+    {
+      "id": "place.old-orchard-beach-maine",
+      "name": "Old Orchard Beach",
+      "region": "Maine, USA",
+      "latitude": 43.517,
+      "longitude": -70.3779,
+      "accuracy": "exact",
+      "basis": "A stop on Billy’s trail north after a lead on the Gypsies, from Tom’s route for the book."
+    },
+    {
+      "id": "place.bar-harbor-maine",
+      "name": "Bar Harbor",
+      "region": "Maine, USA",
+      "latitude": 44.3876,
+      "longitude": -68.2039,
+      "accuracy": "area",
+      "basis": "Billy finds Lemke’s band camped in the Bar Harbor area, and the climax happens there, from Tom’s route for the book. Sources disagree on the camp’s exact location (Bar Harbor, Bangor), so the town is used."
+    },
+    {
+      "id": "place.bridgton-maine",
+      "name": "Bridgton",
+      "region": "Maine, USA",
+      "latitude": 44.0539,
+      "longitude": -70.7145,
+      "accuracy": "exact",
+      "basis": "David Drayton’s lakeside home is just outside the town, on Long Lake, and the story takes place at the Federal Foods supermarket in town."
+    },
+    {
+      "id": "place.casco-maine",
+      "name": "Casco",
+      "region": "Maine, USA",
+      "latitude": 43.9967,
+      "longitude": -70.5128,
+      "accuracy": "area",
+      "basis": "Hal Shelburn’s family lives here, and Aunt Ida’s house and the lake where Hal drops the monkey are in the same area. Sources disagree on the lake’s name (Crystal Lake, or Dark Score Lake from memory), so the town is used for all of it."
+    },
+    {
+      "id": "place.morgan-illinois",
+      "name": "Morgan",
+      "region": "Illinois, USA",
+      "latitude": 41.17,
+      "longitude": -88.59,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "The story puts the speak-easy just south of Morgan, a town the narrator says is seventy miles from Chicago. No nearby real town is named, so it is pinned seventy miles southwest of Chicago by Tom’s choice (the Streator and Ottawa area)."
+    },
+    {
+      "id": "place.chicago-illinois",
+      "name": "Chicago",
+      "region": "Illinois, USA",
+      "latitude": 41.8781,
+      "longitude": -87.6298,
+      "accuracy": "area",
+      "basis": "The band and the Scollay family come from Chicago, and Morgan is placed seventy miles from it. In The Death of Jack Hamilton, the gang hides behind a saloon here while Dillinger seeks medical help, from Tom’s review of the story."
+    },
+    {
+      "id": "place.cascade-lake-pennsylvania",
+      "name": "Cascade Lake",
+      "region": "Pennsylvania, USA",
+      "latitude": 41.02,
+      "longitude": -80.0,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "A lake closed to the public, forty miles from Horlicks University in Pittsburgh. The text gives no direction, so it is pinned forty miles north of Pittsburgh by Tom’s choice."
+    },
+    {
+      "id": "place.omaha-nebraska",
+      "name": "Omaha",
+      "region": "Nebraska, USA",
+      "latitude": 41.2565,
+      "longitude": -95.9345,
+      "accuracy": "area",
+      "basis": "Reg Thorpe, the writer, lives in Omaha. The editor in New York never meets him. In The Ten O’Clock People, Brandon Pearson and two other survivors flee to Omaha at the end to form a new resistance group, so it is the end of his journey. No scene takes place there."
+    },
+    {
+      "id": "place.goat-island-maine",
+      "name": "Goat Island",
+      "region": "Maine, USA",
+      "latitude": 44.15,
+      "longitude": -68.85,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "A fictional island about a mile off the Maine coast, across the Reach, where Stella Flanders lives all her life. The text places it nowhere more exactly, so it is pinned among the Penobscot Bay islands by Tom’s choice."
+    },
+    {
+      "id": "place.north-conway-new-hampshire",
+      "name": "North Conway",
+      "region": "New Hampshire, USA",
+      "latitude": 44.0537,
+      "longitude": -71.1287,
+      "accuracy": "area",
+      "basis": "Howard writes his account in a cabin overlooking the White Mountains, within sight of North Conway’s lights, and the brothers talk at the family’s summer place nearby. From Tom’s review."
+    },
+    {
+      "id": "place.waco-texas",
+      "name": "Waco",
+      "region": "Texas, USA",
+      "latitude": 31.5493,
+      "longitude": -97.1467,
+      "accuracy": "area",
+      "basis": "Bobby’s research base while he studies where violence is lowest. From Tom’s review."
+    },
+    {
+      "id": "place.la-plata-texas",
+      "name": "La Plata",
+      "region": "Texas, USA",
+      "latitude": 31.55,
+      "longitude": -96.47,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "The source of the water and the brothers’ research. The story places it forty miles east of Waco, so it is pinned due east of Waco. From Tom’s review."
+    },
+    {
+      "id": "place.wilmington-north-carolina",
+      "name": "Wilmington",
+      "region": "North Carolina, USA",
+      "latitude": 34.2257,
+      "longitude": -77.9447,
+      "accuracy": "area",
+      "basis": "Where Dees finally catches the Night Flier, at the airport. From Tom’s review."
+    },
+    {
+      "id": "place.duffrey-maryland",
+      "name": "Duffrey",
+      "region": "Maryland, USA",
+      "latitude": 39.6,
+      "longitude": -76.5,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "The town where the couple who ran the local airfield were murdered. The story puts it sixty miles from Washington National Airport but gives no direction, so it is pinned sixty miles north-northeast, inside Maryland. From Tom’s review."
+    },
+    {
+      "id": "place.alderton-new-york",
+      "name": "Alderton",
+      "region": "New York, USA",
+      "latitude": 42.9,
+      "longitude": -75.5,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "Where the second murder happens, at its airfield. The text places it in upstate New York with nothing more exact, so it is pinned in central upstate New York. From Tom’s review."
+    },
+    {
+      "id": "place.portland-oregon",
+      "name": "Portland",
+      "region": "Oregon, USA",
+      "latitude": 45.5152,
+      "longitude": -122.6784,
+      "accuracy": "area",
+      "basis": "Where Clark and Mary Willingham set off from in You Know They Got a Hell of a Band; they live in the suburb of Software City."
+    },
+    {
+      "id": "place.rock-and-roll-heaven-oregon",
+      "name": "Rock and Roll Heaven",
+      "region": "Oregon, USA",
+      "latitude": 43.4,
+      "longitude": -122.35,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "A town in a small valley in the deep Oregon woods, where the Willinghams end up after leaving Highway 58 for a county road toward Toketee Falls and getting lost. The story gives no exact location, so it is pinned in the forest between Highway 58 and Toketee Falls."
+    },
+    {
+      "id": "place.jenny-island-maine",
+      "name": "Gennesault Island",
+      "region": "Maine, USA",
+      "latitude": 44.25,
+      "longitude": -68.0,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "The island where Maddie Pace lives and the dead rise from the island cemetery. The story calls it Gennesault Island, known to its residents simply as Jenny, and puts it off the Maine coast with Ellsworth and Machias on the mainland, so it is pinned off the Downeast coast. It is a separate island from Little Tall Island, where Maddie’s mother lives."
+    },
+    {
+      "id": "place.willow-maine",
+      "name": "Willow",
+      "region": "Maine, USA",
+      "latitude": 43.95,
+      "longitude": -69.85,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "The village where John and Elise Graham rent the Hempstead Place for the summer and the toads fall. The story calls Woolwich the neighboring town, so it is pinned beside Woolwich, Maine, on the Kennebec. No other source gives its location."
+    },
+    {
+      "id": "place.troy-new-york",
+      "name": "Troy",
+      "region": "New York, USA",
+      "latitude": 42.7284,
+      "longitude": -73.6918,
+      "accuracy": "area",
+      "basis": "In My Pretty Pony, the Banning homestead is in the town of Troy, New York, and the grandfather and grandson talk in its West Orchard in 1961. Utica and Schenectady are only mentioned in passing."
+    },
+    {
+      "id": "place.titusville-indiana",
+      "name": "Titusville",
+      "region": "Indiana, USA",
+      "latitude": 38.9742,
+      "longitude": -85.3008,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "The town where the Bradbury family lives on Maple Street in The House on Maple Street, with a college where the stepfather teaches. The text names the town but no state; Indiana is from Tom’s review. Tom chose the pin at the site of the historical Titusville post office in Ripley County, Indiana, which was not matched to the story by any source."
+    },
+    {
+      "id": "place.desperation-nevada",
+      "name": "Desperation",
+      "region": "Nevada, USA",
+      "latitude": 39.28,
+      "longitude": -114.99,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "The fictional mining town off U.S. Route 50 where most of Desperation happens, including the police station, the abandoned theater and the China Pit mine. The novel gives no county. It is pinned at Ruth, Nevada, in White Pine County near Ely, which King passed through in 1991 and which White Pine County lists as the inspiration for the book. Ruth’s Robinson Mine is the model for the China Pit. A fan wiki instead places the town near the Desatoya Mountains in the west of the state, which the novel does not support."
+    },
+    {
+      "id": "place.wentworth-ohio",
+      "name": "Wentworth",
+      "region": "Ohio, USA",
+      "latitude": 40.04,
+      "longitude": -83.07,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "The fictional suburban town where The Regulators happens, on one block of Poplar Street. The novel names Ohio but gives no county or nearby city. From Tom’s review, it is placed in a suburb of Columbus, and the exact pin is a rough choice northwest of the city, not matched to any source."
+    },
+    {
+      "id": "place.cold-mountain-penitentiary-louisiana",
+      "name": "Cold Mountain Penitentiary",
+      "region": "Louisiana, USA",
+      "latitude": 31.31,
+      "longitude": -92.45,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "The fictional state prison where The Green Mile’s 1932 events happen, including E Block, the “Green Mile”, and the execution chamber. The state is Louisiana from Tom’s review. The novel names no town or parish and says “county”, which Louisiana does not use. Tom chose the pin in central Louisiana; it is not tied to any source, and the link some sites draw to Angola is unsourced."
+    },
+    {
+      "id": "place.topeka-kansas",
+      "name": "Topeka",
+      "region": "Kansas, USA",
+      "latitude": 39.0473,
+      "longitude": -95.6752,
+      "accuracy": "area",
+      "basis": "In Wizard and Glass, Blaine the Mono crashes into the Topeka terminal and the ka-tet is stranded in a Topeka emptied by the superflu, the same world as The Stand. From there they follow I-70 toward a glass palace, the Emerald City of the Oz parallels. Pinned at the city center."
+    },
+    {
+      "id": "place.dark-score-lake-maine",
+      "name": "Dark Score Lake",
+      "region": "Maine, USA",
+      "latitude": 44.26,
+      "longitude": -70.91,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "The fictional lake in the unincorporated township TR-90 where Mike Noonan’s summer house, Sara Laughs, stands; most of Bag of Bones happens here. Sources put it in western Maine near Castle Rock, and one blog says a house on Kezar Lake near Lovell inspired it, so it is pinned on Kezar Lake. A fan page that puts it in Somerset County, north of Augusta, looks unreliable. This pin and Castle Rock’s disagree on distance and are unreviewed."
+    },
+    {
+      "id": "place.key-largo-florida",
+      "name": "Key Largo",
+      "region": "Florida, USA",
+      "latitude": 25.0865,
+      "longitude": -80.4473,
+      "accuracy": "area",
+      "basis": "In Bag of Bones, Mike Noonan takes a six-week vacation in Key Largo before returning to his summer home. Added from Tom’s review of the book. Pinned at the town center."
+    },
+    {
+      "id": "place.white-mountain-national-forest-new-hampshire",
+      "name": "White Mountain National Forest",
+      "region": "New Hampshire, USA",
+      "latitude": 44.25,
+      "longitude": -71.15,
+      "accuracy": "approximate",
+      "basis": "Trisha McFarland leaves the Appalachian Trail in The Girl Who Loved Tom Gordon and is lost for about nine days in the woods and swamps of the White Mountain National Forest. Sources put the hike in northern New Hampshire toward the Maine border, but the trail section is unnamed, so the pin is a rough spot in the northern White Mountains."
+    },
+    {
+      "id": "place.sanford-maine",
+      "name": "Sanford",
+      "region": "Maine, USA",
+      "latitude": 43.4393,
+      "longitude": -70.7742,
+      "accuracy": "area",
+      "basis": "The McFarland family’s home in The Girl Who Loved Tom Gordon, after Trisha’s mother moves them there from Boston. Added from Tom’s review of the book. Pinned at the town center."
+    },
+    {
+      "id": "place.harwich-connecticut",
+      "name": "Harwich",
+      "region": "Connecticut, USA",
+      "latitude": 41.3,
+      "longitude": -73.0,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "The fictional Connecticut town where Bobby Garfield lives in 1960 with his widowed mother, in the house at 149 Broad Street where Ted Brautigan rents the third-floor apartment. Only the state is known, so it is pinned in southern Connecticut, which is a guess. In Heavenly Shades of Night Are Falling, Bobby returns in 1999 for Sully-John’s memorial service, after almost forty years away, and walks to 149 Broad Street; he meets Carol in Commonwealth Park."
+    },
+    {
+      "id": "place.bridgeport-connecticut",
+      "name": "Bridgeport",
+      "region": "Connecticut, USA",
+      "latitude": 41.1865,
+      "longitude": -73.1952,
+      "accuracy": "area",
+      "basis": "In Low Men in Yellow Coats, Ted and Bobby visit the pool hall where Ted places his bet, and Bobby later returns here for the confrontation with the low men. In Why We’re in Vietnam, the concluding traffic-jam sequence is on I-95 north of Bridgeport while Sully is driving home. From Tom’s review of the book. Pinned at the city center."
+    },
+    {
+      "id": "place.west-haven-connecticut",
+      "name": "West Haven",
+      "region": "Connecticut, USA",
+      "latitude": 41.2706,
+      "longitude": -72.947,
+      "accuracy": "area",
+      "basis": "In Low Men in Yellow Coats, the outing to Savin Rock amusement park, including Bobby and Carol’s Ferris-wheel ride. From Tom’s review of the book. Pinned at the town center."
+    },
+    {
+      "id": "place.jefferson-tract-maine",
+      "name": "Jefferson Tract",
+      "region": "Maine, USA",
+      "latitude": 45.0,
+      "longitude": -70.8,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "The remote, heavily forested area of western Maine in Dreamcatcher, where the four friends hunt every November at Beaver’s cabin, the Hole in the Wall. It is the primary setting: the hunting trip, the alien outbreak and the military quarantine. From Tom’s review of the book, as a single area-level entry. Only “western Maine” is known, so the pin is a guess in the western Maine woods."
+    },
+    {
+      "id": "place.quabbin-reservoir-massachusetts",
+      "name": "Quabbin Reservoir",
+      "region": "Massachusetts, USA",
+      "latitude": 42.38,
+      "longitude": -72.3,
+      "accuracy": "area",
+      "basis": "The climactic setting of Dreamcatcher, where Mr. Gray attempts to contaminate the water supply and the pursuers converge. From Tom’s review of the book. Kept as the reservoir area rather than assigning the action to an unverified neighboring town. Pinned at the middle of the reservoir."
+    },
+    {
+      "id": "place.french-landing-wisconsin",
+      "name": "French Landing",
+      "region": "Wisconsin, USA",
+      "latitude": 44.0,
+      "longitude": -91.44,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "The fictional Mississippi River town in western Wisconsin where most of Black House happens: the Fisherman murders, the police investigation led by Chief Dale Gilbertson, and the Black House itself. Pinned at Trempealeau, Wisconsin, the real town it is described as a fictionalized version of."
+    },
+    {
+      "id": "place.tamarack-wisconsin",
+      "name": "Tamarack",
+      "region": "Wisconsin, USA",
+      "latitude": 44.05,
+      "longitude": -91.35,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "The nearly nonexistent hamlet in western Wisconsin where Jack Sawyer lives at the start of Black House, after retiring from the Los Angeles police. From Tom’s review of the book. Only “western Wisconsin” and its closeness to French Landing are known, so the pin is a guess just outside French Landing."
+    },
+    {
+      "id": "place.arden-wisconsin",
+      "name": "Arden",
+      "region": "Wisconsin, USA",
+      "latitude": 44.2525,
+      "longitude": -91.4985,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "The fictional town in Black House that stands in for the real Arcadia, Wisconsin, added from Tom’s review of the book. Pinned at Arcadia."
+    },
+    {
+      "id": "place.statler-pennsylvania",
+      "name": "Statler",
+      "region": "Pennsylvania, USA",
+      "latitude": 40.9,
+      "longitude": -80.25,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "The fictional town in western Pennsylvania in From a Buick 8, home of the Troop D state police barracks and Shed B, where the Buick Roadmaster has been kept in secret since 1979. Only “western Pennsylvania” is known from the book, so the pin is Tom’s choice, in the rural area west of Butler."
+    },
+    {
+      "id": "place.motton-maine",
+      "name": "Motton",
+      "region": "Maine, USA",
+      "latitude": 44.17,
+      "longitude": -70.45,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "The fictional western Maine town where The Man in the Black Suit happens in July 1914: nine-year-old Gary goes fishing in Castle Stream and meets the man in the black suit. Castle Stream runs through Motton before it forks, so it is counted here. The 1994 frame, with the elderly Gary narrating, is left out. The pin is Tom’s choice, northeast of Castle Rock in western Maine."
+    },
+    {
+      "id": "place.lincoln-nebraska",
+      "name": "Lincoln",
+      "region": "Nebraska, USA",
+      "latitude": 40.8136,
+      "longitude": -96.7026,
+      "accuracy": "area",
+      "basis": "In All That You Love Will Be Carried Away, Alfie Zimmer, a traveling salesman, checks into a Motel 6 on I-80 just west of Lincoln on a snowy January evening. Pinned at the city center, as Tom’s choice for the single location."
+    },
+    {
+      "id": "place.manitowish-waters-wisconsin",
+      "name": "Manitowish Waters",
+      "region": "Wisconsin, USA",
+      "latitude": 46.1236,
+      "longitude": -89.889,
+      "accuracy": "area",
+      "basis": "In The Death of Jack Hamilton, the opening escape from the FBI ambush at Little Bohemia Lodge, in the northern Wisconsin woods. From Tom’s review of the story. Pinned at the town of Manitowish Waters, kept as an area rather than the lodge itself."
+    },
+    {
+      "id": "place.hastings-minnesota",
+      "name": "Hastings",
+      "region": "Minnesota, USA",
+      "latitude": 44.7444,
+      "longitude": -92.8527,
+      "accuracy": "area",
+      "basis": "In The Death of Jack Hamilton, the gang’s Spiral Bridge crossing and the pursuit in which Jack Hamilton is wounded. From Tom’s review of the story. Pinned at the town center, kept as an area."
+    },
+    {
+      "id": "place.aurora-illinois",
+      "name": "Aurora",
+      "region": "Illinois, USA",
+      "latitude": 41.7606,
+      "longitude": -88.3201,
+      "accuracy": "area",
+      "basis": "In The Death of Jack Hamilton, the gang’s final refuge, where Jack Hamilton dies and is buried just outside town. From Tom’s review of the story. Pinned at the city center."
+    },
+    {
+      "id": "place.rosewood-massachusetts",
+      "name": "Rosewood",
+      "region": "Massachusetts, USA",
+      "latitude": 42.85,
+      "longitude": -70.92,
+      "isFictional": true,
+      "accuracy": "approximate",
+      "basis": "The fictional town in The Road Virus Heads North where Richard Kinnell buys the painting at a yard sale. The text places it north of Newburyport, just south of the New Hampshire border, from Tom’s review of the story. Pinned in that stretch of northeastern Massachusetts, which is a guess."
+    },
+    {
+      "id": "place.wells-maine",
+      "name": "Wells",
+      "region": "Maine, USA",
+      "latitude": 43.3223,
+      "longitude": -70.5806,
+      "accuracy": "area",
+      "basis": "In The Road Virus Heads North, Richard Kinnell visits his Aunt Trudy here and notices changes in the painting, from Tom’s review of the story. Pinned at the town center."
+    },
+    {
+      "id": "place.fort-myers-florida",
+      "name": "Fort Myers",
+      "region": "Florida, USA",
+      "latitude": 26.6406,
+      "longitude": -81.8723,
+      "accuracy": "area",
+      "basis": "In That Feeling, You Can Only Say What It Is in French, the first of the two Florida settings Tom added for the Sheltons’ anniversary trip, from Tom’s review of the story. Pinned at the city center."
+    },
+    {
+      "id": "place.sanibel-island-florida",
+      "name": "Sanibel Island",
+      "region": "Florida, USA",
+      "latitude": 26.4429,
+      "longitude": -82.1115,
+      "accuracy": "area",
+      "basis": "In That Feeling, You Can Only Say What It Is in French, the second of the two Florida settings Tom added for the Sheltons’ anniversary trip, from Tom’s review of the story. Pinned at the middle of the island."
+    },
+    {
+      "id": "place.newport-maine",
+      "name": "Newport",
+      "region": "Maine, USA",
+      "latitude": 44.8337,
+      "longitude": -69.2756,
+      "accuracy": "area",
+      "basis": "In Riding the Bullet, a stop on Alan Parker’s hitchhiking trip from the University of Maine in Orono to Lewiston, from Tom’s review of the story. Pinned at the town center."
+    },
+    {
+      "id": "place.carson-city-nevada",
+      "name": "Carson City",
+      "region": "Nevada, USA",
+      "latitude": 39.1638,
+      "longitude": -119.7674,
+      "accuracy": "area",
+      "basis": "In Luckey Quarter, Darlene Pullen is a turn-down maid at the Rancher’s Hotel here, and the story opens with a welcome to Carson City. The stephenking.com blurb says Reno, but the story text says Carson City. Tom chose this as the single location. Pinned at the city center."
+    }
+  ],
   "stories": [
     {
       "id": "stephen-king.story.jerusalems-lot",
       "title": "Jerusalem’s Lot",
-      "appearances": [{ "bookID": "stephen-king.night-shift-1978", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.night-shift-1978", "position": 1 }],
+      "settings": ["place.jerusalems-lot-maine"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.graveyard-shift",
       "title": "Graveyard Shift",
-      "appearances": [{ "bookID": "stephen-king.night-shift-1978", "position": 2 }]
+      "appearances": [{ "bookID": "stephen-king.night-shift-1978", "position": 2 }],
+      "settings": ["place.gates-falls-maine"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.night-surf",
       "title": "Night Surf",
-      "appearances": [{ "bookID": "stephen-king.night-shift-1978", "position": 3 }]
+      "appearances": [{ "bookID": "stephen-king.night-shift-1978", "position": 3 }],
+      "settings": ["place.anson-beach-new-hampshire"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.i-am-the-doorway",
       "title": "I Am the Doorway",
-      "appearances": [{ "bookID": "stephen-king.night-shift-1978", "position": 4 }]
+      "appearances": [{ "bookID": "stephen-king.night-shift-1978", "position": 4 }],
+      "settings": ["place.cape-canaveral-florida"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.the-mangler",
       "title": "The Mangler",
-      "appearances": [{ "bookID": "stephen-king.night-shift-1978", "position": 5 }]
+      "appearances": [{ "bookID": "stephen-king.night-shift-1978", "position": 5 }],
+      "settingReviewStatus": "completed",
+      "settingNote": "The story names no town. Riker’s Valley, Maine comes from the film and character pages, not the text."
     },
     {
       "id": "stephen-king.story.the-boogeyman",
       "title": "The Boogeyman",
-      "appearances": [{ "bookID": "stephen-king.night-shift-1978", "position": 6 }]
+      "appearances": [{ "bookID": "stephen-king.night-shift-1978", "position": 6 }],
+      "settingReviewStatus": "completed",
+      "settingNote": "Told in a therapist’s office and a family home. No town is named."
     },
     {
       "id": "stephen-king.story.gray-matter",
       "title": "Gray Matter",
-      "appearances": [{ "bookID": "stephen-king.night-shift-1978", "position": 7 }]
+      "appearances": [{ "bookID": "stephen-king.night-shift-1978", "position": 7 }],
+      "settings": ["place.bangor-maine"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.battleground",
       "title": "Battleground",
-      "appearances": [{ "bookID": "stephen-king.night-shift-1978", "position": 8 }]
+      "appearances": [{ "bookID": "stephen-king.night-shift-1978", "position": 8 }],
+      "settingReviewStatus": "completed",
+      "settingNote": "A high-rise penthouse in an unnamed city. Sources split between New York and San Francisco, and San Francisco may come from the TV adaptation. The Miami killing is backstory."
     },
     {
       "id": "stephen-king.story.trucks",
       "title": "Trucks",
-      "appearances": [{ "bookID": "stephen-king.night-shift-1978", "position": 9 }]
+      "appearances": [{ "bookID": "stephen-king.night-shift-1978", "position": 9 }],
+      "settingReviewStatus": "completed",
+      "settingNote": "A truck stop off a freeway, with no place named. One travel blog says Dysart’s in Bangor inspired it, but nothing else backs that. The film’s North Carolina location is not the story’s."
     },
     {
       "id": "stephen-king.story.sometimes-they-come-back",
       "title": "Sometimes They Come Back",
-      "appearances": [{ "bookID": "stephen-king.night-shift-1978", "position": 10 }]
+      "appearances": [{ "bookID": "stephen-king.night-shift-1978", "position": 10 }],
+      "settingReviewStatus": "completed",
+      "settingNote": "Summaries place it at a high school in Stratford, Connecticut, but the story doesn’t name a place to pin, and the 1957 backstory town is not named either."
     },
     {
       "id": "stephen-king.story.strawberry-spring",
       "title": "Strawberry Spring",
-      "appearances": [{ "bookID": "stephen-king.night-shift-1978", "position": 11 }]
+      "appearances": [{ "bookID": "stephen-king.night-shift-1978", "position": 11 }],
+      "settings": ["place.new-sharon-maine"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.the-ledge",
       "title": "The Ledge",
-      "appearances": [{ "bookID": "stephen-king.night-shift-1978", "position": 12 }]
+      "appearances": [{ "bookID": "stephen-king.night-shift-1978", "position": 12 }],
+      "settingReviewStatus": "completed",
+      "settingNote": "A penthouse forty-three stories up in an unnamed city. Atlantic City comes from the film Cat’s Eye, not the story."
     },
     {
       "id": "stephen-king.story.the-lawnmower-man",
       "title": "The Lawnmower Man",
-      "appearances": [{ "bookID": "stephen-king.night-shift-1978", "position": 13 }]
+      "appearances": [{ "bookID": "stephen-king.night-shift-1978", "position": 13 }],
+      "settingReviewStatus": "completed",
+      "settingNote": "A suburban house and lawn. No town is named."
     },
     {
       "id": "stephen-king.story.quitters-inc",
       "title": "Quitters, Inc.",
-      "appearances": [{ "bookID": "stephen-king.night-shift-1978", "position": 14 }]
+      "appearances": [{ "bookID": "stephen-king.night-shift-1978", "position": 14 }],
+      "settings": ["place.midtown-manhattan-new-york"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.i-know-what-you-need",
       "title": "I Know What You Need",
-      "appearances": [{ "bookID": "stephen-king.night-shift-1978", "position": 15 }]
+      "appearances": [{ "bookID": "stephen-king.night-shift-1978", "position": 15 }],
+      "settings": ["place.orono-maine"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.children-of-the-corn",
       "title": "Children of the Corn",
-      "appearances": [{ "bookID": "stephen-king.night-shift-1978", "position": 16 }]
+      "appearances": [{ "bookID": "stephen-king.night-shift-1978", "position": 16 }],
+      "settings": ["place.gatlin-nebraska"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.the-last-rung-on-the-ladder",
       "title": "The Last Rung on the Ladder",
-      "appearances": [{ "bookID": "stephen-king.night-shift-1978", "position": 17 }]
+      "appearances": [{ "bookID": "stephen-king.night-shift-1978", "position": 17 }],
+      "settings": ["place.hemingford-home-nebraska"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.the-man-who-loved-flowers",
       "title": "The Man Who Loved Flowers",
-      "appearances": [{ "bookID": "stephen-king.night-shift-1978", "position": 18 }]
+      "appearances": [{ "bookID": "stephen-king.night-shift-1978", "position": 18 }],
+      "settings": ["place.third-avenue-manhattan-new-york"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.one-for-the-road",
       "title": "One for the Road",
-      "appearances": [{ "bookID": "stephen-king.night-shift-1978", "position": 19 }]
+      "appearances": [{ "bookID": "stephen-king.night-shift-1978", "position": 19 }],
+      "settings": ["place.falmouth-maine", "place.jerusalems-lot-maine"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.the-woman-in-the-room",
       "title": "The Woman in the Room",
-      "appearances": [{ "bookID": "stephen-king.night-shift-1978", "position": 20 }]
+      "appearances": [{ "bookID": "stephen-king.night-shift-1978", "position": 20 }],
+      "settings": ["place.central-maine-general-hospital-lewiston"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.rita-hayworth-and-shawshank-redemption",
       "title": "Rita Hayworth and Shawshank Redemption",
-      "appearances": [{ "bookID": "stephen-king.different-seasons-1982", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.different-seasons-1982", "position": 1 }],
+      "settings": ["place.shawshank-state-prison-maine", "place.buxton-maine", "place.mcnary-texas", "place.zihuatanejo-mexico"],
+      "journeys": [
+        { "title": "Andy Dufresne", "stops": ["place.shawshank-state-prison-maine", "place.zihuatanejo-mexico"] },
+        { "title": "Red", "stops": ["place.shawshank-state-prison-maine", "place.buxton-maine", "place.mcnary-texas"] }
+      ],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.apt-pupil",
       "title": "Apt Pupil",
-      "appearances": [{ "bookID": "stephen-king.different-seasons-1982", "position": 2 }]
+      "appearances": [{ "bookID": "stephen-king.different-seasons-1982", "position": 2 }],
+      "settings": ["place.santo-donato-california"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.the-body",
       "title": "The Body",
-      "appearances": [{ "bookID": "stephen-king.different-seasons-1982", "position": 3 }]
+      "appearances": [{ "bookID": "stephen-king.different-seasons-1982", "position": 3 }],
+      "settings": ["place.castle-rock-maine", "place.harlow-maine"],
+      "journeys": [{ "title": "Gordie, Chris, Teddy and Vern", "stops": ["place.castle-rock-maine", "place.harlow-maine"] }],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.the-breathing-method",
       "title": "The Breathing Method",
-      "appearances": [{ "bookID": "stephen-king.different-seasons-1982", "position": 4 }]
+      "appearances": [{ "bookID": "stephen-king.different-seasons-1982", "position": 4 }],
+      "settings": ["place.midtown-manhattan-new-york"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.the-mist",
       "title": "The Mist",
-      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 1, "isPrimary": true }, { "bookID": "stephen-king.the-mist-2007", "position": 1 }],
+      "settings": ["place.bridgton-maine"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.here-there-be-tygers",
       "title": "Here There Be Tygers",
-      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 2 }]
+      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 2 }],
+      "settingReviewStatus": "completed",
+      "settingNote": "Set in Acorn Street Grammar School, but no source names the town or state."
     },
     {
       "id": "stephen-king.story.the-monkey",
       "title": "The Monkey",
-      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 3 }]
+      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 3 }],
+      "settings": ["place.casco-maine"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.cain-rose-up",
       "title": "Cain Rose Up",
-      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 4 }]
+      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 4 }],
+      "settingReviewStatus": "completed",
+      "settingNote": "Set on an unnamed university campus, in a dormitory facing Carlton Memorial across the mall. No source names the university or town. First printed in the University of Maine’s Ubris, which is not evidence of the setting."
     },
     {
       "id": "stephen-king.story.mrs-todds-shortcut",
       "title": "Mrs. Todd’s Shortcut",
-      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 5 }]
+      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 5 }],
+      "settings": ["place.castle-rock-maine", "place.bangor-maine"],
+      "journeys": [{ "title": "Mrs. Todd", "stops": ["place.castle-rock-maine", "place.bangor-maine"] }],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.the-jaunt",
       "title": "The Jaunt",
-      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 6 }]
+      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 6 }],
+      "settings": ["place.new-york-city"],
+      "settingReviewStatus": "completed",
+      "settingNote": "The destination, Whitehead City on Mars, is not on Earth and is not entered."
     },
     {
       "id": "stephen-king.story.the-wedding-gig",
       "title": "The Wedding Gig",
-      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 7 }]
+      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 7 }],
+      "settings": ["place.morgan-illinois", "place.chicago-illinois"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.paranoid-a-chant",
       "title": "Paranoid: A Chant",
-      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 8 }]
+      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 8 }],
+      "settingReviewStatus": "completed",
+      "settingNote": "A poem with no setting."
     },
     {
       "id": "stephen-king.story.the-raft",
       "title": "The Raft",
-      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 9 }]
+      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 9 }],
+      "settings": ["place.cascade-lake-pennsylvania"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.word-processor-of-the-gods",
       "title": "Word Processor of the Gods",
-      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 10 }]
+      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 10 }],
+      "settingReviewStatus": "completed",
+      "settingNote": "Set in Richard Hagstrom’s house, but no source names the town or state."
     },
     {
       "id": "stephen-king.story.the-man-who-would-not-shake-hands",
       "title": "The Man Who Would Not Shake Hands",
-      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 11 }]
+      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 11 }],
+      "settings": ["place.midtown-manhattan-new-york"],
+      "settingReviewStatus": "completed",
+      "settingNote": "Told by George Gregson at the club. The card game and the inn where Brower dies are not named."
     },
     {
       "id": "stephen-king.story.beachworld",
       "title": "Beachworld",
-      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 12 }]
+      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 12 }],
+      "settingReviewStatus": "completed",
+      "settingNote": "Set on an unnamed sand planet in the far future, not on Earth."
     },
     {
       "id": "stephen-king.story.the-reapers-image",
       "title": "The Reaper’s Image",
-      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 13 }]
+      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 13 }],
+      "settingReviewStatus": "completed",
+      "settingNote": "Set in the Samuel Claggert Museum, but no source names the city or state."
     },
     {
       "id": "stephen-king.story.nona",
       "title": "Nona",
-      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 14 }]
+      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 14 }],
+      "settings": ["place.castle-rock-maine"],
+      "settingReviewStatus": "completed",
+      "settingNote": "The narrator writes his account in a prison that is not named. The 1978 magazine version set it in a fictional Blainesville, Maine."
     },
     {
       "id": "stephen-king.story.for-owen",
       "title": "For Owen",
-      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 15 }]
+      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 15 }],
+      "settingReviewStatus": "completed",
+      "settingNote": "A poem with no named place."
     },
     {
       "id": "stephen-king.story.survivor-type",
       "title": "Survivor Type",
-      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 16 }]
+      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 16 }],
+      "settingReviewStatus": "completed",
+      "settingNote": "Set on a tiny island somewhere in the Pacific. The story never says where the ship sank or where the island is."
     },
     {
       "id": "stephen-king.story.uncle-ottos-truck",
       "title": "Uncle Otto’s Truck",
-      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 17 }]
+      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 17 }],
+      "settings": ["place.castle-rock-maine"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.morning-deliveries-milkman-1",
       "title": "Morning Deliveries (Milkman #1)",
-      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 18 }]
+      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 18 }],
+      "settingReviewStatus": "completed",
+      "settingNote": "Set on the fictional Culver Street, but no source names the town. The ISFDB tags it Pennsylvania and the companion story, Big Wheels, is set in an unnamed Pennsylvania town, so it probably is too, but there is no pin."
     },
     {
       "id": "stephen-king.story.big-wheels-a-tale-of-the-laundry-game-milkman-2",
       "title": "Big Wheels: A Tale of the Laundry Game (Milkman #2)",
-      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 19 }]
+      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 19 }],
+      "settingReviewStatus": "completed",
+      "settingNote": "Set in an unnamed small Pennsylvania town. No source names the town, so it has no pin. Shares its milkman with Morning Deliveries."
     },
     {
       "id": "stephen-king.story.gramma",
       "title": "Gramma",
-      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 20 }]
+      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 20 }],
+      "settings": ["place.castle-rock-maine"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.the-ballad-of-the-flexible-bullet",
       "title": "The Ballad of the Flexible Bullet",
-      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 21 }]
+      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 21 }],
+      "settings": ["place.new-york-city", "place.omaha-nebraska"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.the-reach",
       "title": "The Reach",
-      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 22 }]
+      "appearances": [{ "bookID": "stephen-king.skeleton-crew-1985", "position": 22 }],
+      "settings": ["place.goat-island-maine"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.the-langoliers",
       "title": "The Langoliers",
-      "appearances": [{ "bookID": "stephen-king.four-past-midnight-1990", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.four-past-midnight-1990", "position": 1 }],
+      "settings": ["place.bangor-international-airport-maine", "place.los-angeles-california"],
+      "journeys": [{ "title": "Flight 29", "stops": ["place.los-angeles-california", "place.bangor-international-airport-maine", "place.los-angeles-california"] }],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.secret-window-secret-garden",
       "title": "Secret Window, Secret Garden",
-      "appearances": [{ "bookID": "stephen-king.four-past-midnight-1990", "position": 2 }]
+      "appearances": [{ "bookID": "stephen-king.four-past-midnight-1990", "position": 2 }],
+      "settings": ["place.tashmore-lake-maine", "place.derry-maine"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.the-library-policeman",
       "title": "The Library Policeman",
-      "appearances": [{ "bookID": "stephen-king.four-past-midnight-1990", "position": 3 }]
+      "appearances": [{ "bookID": "stephen-king.four-past-midnight-1990", "position": 3 }],
+      "settings": ["place.junction-city-iowa"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.the-sun-dog",
       "title": "The Sun Dog",
-      "appearances": [{ "bookID": "stephen-king.four-past-midnight-1990", "position": 4 }]
+      "appearances": [{ "bookID": "stephen-king.four-past-midnight-1990", "position": 4 }],
+      "settings": ["place.castle-rock-maine"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.dolans-cadillac",
       "title": "Dolan’s Cadillac",
-      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 1 }],
+      "settings": ["place.las-vegas-nevada"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.the-end-of-the-whole-mess",
       "title": "The End of the Whole Mess",
-      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 2 }]
+      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 2 }],
+      "settings": ["place.north-conway-new-hampshire", "place.new-york-city", "place.waco-texas", "place.la-plata-texas"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.suffer-the-little-children",
       "title": "Suffer the Little Children",
-      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 3 }]
+      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 3 }],
+      "settingReviewStatus": "completed",
+      "settingNote": "Set at the Summer Street School, but no source names the town or state."
     },
     {
       "id": "stephen-king.story.the-night-flier",
       "title": "The Night Flier",
-      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 4 }]
+      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 4 }],
+      "settings": ["place.wilmington-north-carolina", "place.washington-dc", "place.duffrey-maryland", "place.alderton-new-york", "place.falmouth-maine"],
+      "journeys": [{ "title": "Richard Dees", "stops": ["place.falmouth-maine", "place.alderton-new-york", "place.washington-dc", "place.duffrey-maryland", "place.washington-dc", "place.wilmington-north-carolina"] }],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.popsy",
       "title": "Popsy",
-      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 5 }]
+      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 5 }],
+      "settingReviewStatus": "completed",
+      "settingNote": "Set at the Cousintown Mall, but no source names the state, and the story’s place is not pinned."
     },
     {
       "id": "stephen-king.story.it-grows-on-you",
       "title": "It Grows on You",
-      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 6 }]
+      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 6 }],
+      "settings": ["place.castle-rock-maine"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.chattery-teeth",
       "title": "Chattery Teeth",
-      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 7 }]
+      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 7 }],
+      "settingReviewStatus": "completed",
+      "settingNote": "Set in the Nevada desert, at a roadside convenience store and on the highway, but no source names a town or road."
     },
     {
       "id": "stephen-king.story.dedication",
       "title": "Dedication",
-      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 8 }]
+      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 8 }],
+      "settings": ["place.new-york-city"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.the-moving-finger",
       "title": "The Moving Finger",
-      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 9 }]
+      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 9 }],
+      "settings": ["place.new-york-city"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.sneakers",
       "title": "Sneakers",
-      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 10 }]
+      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 10 }],
+      "settings": ["place.new-york-city"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.you-know-they-got-a-hell-of-a-band",
       "title": "You Know They Got a Hell of a Band",
-      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 11 }]
+      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 11 }],
+      "settings": ["place.rock-and-roll-heaven-oregon"],
+      "journeys": [{ "title": "Clark and Mary Willingham", "stops": ["place.portland-oregon", "place.rock-and-roll-heaven-oregon"] }],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.home-delivery",
       "title": "Home Delivery",
-      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 12 }]
+      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 12 }],
+      "settings": ["place.jenny-island-maine"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.rainy-season",
       "title": "Rainy Season",
-      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 13 }]
+      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 13 }],
+      "settings": ["place.willow-maine"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.my-pretty-pony",
       "title": "My Pretty Pony",
-      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 14 }]
+      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 14 }],
+      "settings": ["place.troy-new-york"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.sorry-right-number",
       "title": "Sorry, Right Number",
-      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 15 }]
+      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 15 }],
+      "settingReviewStatus": "completed",
+      "settingNote": "Set in the Weiderman family home, but no source names the town or state."
     },
     {
       "id": "stephen-king.story.the-ten-oclock-people",
       "title": "The Ten O’Clock People",
-      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 16 }]
+      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 16 }],
+      "settings": ["place.boston-massachusetts"],
+      "journeys": [{ "title": "Brandon Pearson", "stops": ["place.boston-massachusetts", "place.omaha-nebraska"] }],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.crouch-end",
       "title": "Crouch End",
-      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 17 }]
+      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 17 }],
+      "settings": ["place.london-england"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.the-house-on-maple-street",
       "title": "The House on Maple Street",
-      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 18 }]
+      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 18 }],
+      "settings": ["place.titusville-indiana"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.the-fifth-quarter",
       "title": "The Fifth Quarter",
-      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 19 }]
+      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 19 }],
+      "settingReviewStatus": "completed",
+      "settingNote": "Set at Keenan’s house and the Sarge’s backwoods shack, but no source names where. Carmel, Bar Harbor, Lewiston and Coleman, Massachusetts, are only mentioned."
     },
     {
       "id": "stephen-king.story.the-doctors-case",
       "title": "The Doctor’s Case",
-      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 20 }]
+      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 20 }],
+      "settings": ["place.london-england"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.umneys-last-case",
       "title": "Umney’s Last Case",
-      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 21 }]
+      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 21 }],
+      "settings": ["place.los-angeles-california"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.head-down",
       "title": "Head Down",
-      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 22 }]
+      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 22 }],
+      "settingReviewStatus": "completed",
+      "settingNote": "A nonfiction essay about the 1989 Bangor West Little League season in Maine, left without a pinned setting."
     },
     {
       "id": "stephen-king.story.brooklyn-august",
       "title": "Brooklyn August",
-      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 23 }]
+      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 23 }],
+      "settingReviewStatus": "completed",
+      "settingNote": "A poem about the 1956 Brooklyn Dodgers at Ebbets Field, left without a pinned setting."
     },
     {
       "id": "stephen-king.story.the-beggar-and-the-diamond",
       "title": "The Beggar and the Diamond",
-      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 24 }]
+      "appearances": [{ "bookID": "stephen-king.nightmares-and-dreamscapes-1993", "position": 24 }],
+      "settingReviewStatus": "completed",
+      "settingNote": "A retelling of a Hindu parable, with no named place, so it is not pinned."
     },
     {
       "id": "stephen-king.story.low-men-in-yellow-coats",
       "title": "Low Men in Yellow Coats",
-      "appearances": [{ "bookID": "stephen-king.hearts-in-atlantis-1999", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.hearts-in-atlantis-1999", "position": 1 }],
+      "settings": ["place.harwich-connecticut", "place.bridgeport-connecticut", "place.west-haven-connecticut", "place.danvers-massachusetts"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.hearts-in-atlantis",
       "title": "Hearts in Atlantis",
-      "appearances": [{ "bookID": "stephen-king.hearts-in-atlantis-1999", "position": 2 }]
+      "appearances": [{ "bookID": "stephen-king.hearts-in-atlantis-1999", "position": 2 }],
+      "settings": ["place.orono-maine"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.blind-willie",
       "title": "Blind Willie",
-      "appearances": [{ "bookID": "stephen-king.hearts-in-atlantis-1999", "position": 3 }]
+      "appearances": [{ "bookID": "stephen-king.hearts-in-atlantis-1999", "position": 3 }],
+      "settings": ["place.new-york-city"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.why-were-in-vietnam",
       "title": "Why We’re in Vietnam",
-      "appearances": [{ "bookID": "stephen-king.hearts-in-atlantis-1999", "position": 4 }]
+      "appearances": [{ "bookID": "stephen-king.hearts-in-atlantis-1999", "position": 4 }],
+      "settings": ["place.new-york-city", "place.bridgeport-connecticut"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.heavenly-shades-of-night-are-falling",
       "title": "Heavenly Shades of Night Are Falling",
-      "appearances": [{ "bookID": "stephen-king.hearts-in-atlantis-1999", "position": 5 }]
+      "appearances": [{ "bookID": "stephen-king.hearts-in-atlantis-1999", "position": 5 }],
+      "settings": ["place.harwich-connecticut"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.autopsy-room-four",
       "title": "Autopsy Room Four",
-      "appearances": [{ "bookID": "stephen-king.everythings-eventual-2002", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.everythings-eventual-2002", "position": 1 }],
+      "settings": ["place.derry-maine"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.the-man-in-the-black-suit",
       "title": "The Man in the Black Suit",
-      "appearances": [{ "bookID": "stephen-king.everythings-eventual-2002", "position": 2 }]
+      "appearances": [{ "bookID": "stephen-king.everythings-eventual-2002", "position": 2 }],
+      "settings": ["place.motton-maine"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.all-that-you-love-will-be-carried-away",
       "title": "All That You Love Will Be Carried Away",
-      "appearances": [{ "bookID": "stephen-king.everythings-eventual-2002", "position": 3 }]
+      "appearances": [{ "bookID": "stephen-king.everythings-eventual-2002", "position": 3 }],
+      "settings": ["place.lincoln-nebraska"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.the-death-of-jack-hamilton",
       "title": "The Death of Jack Hamilton",
-      "appearances": [{ "bookID": "stephen-king.everythings-eventual-2002", "position": 4 }]
+      "appearances": [{ "bookID": "stephen-king.everythings-eventual-2002", "position": 4 }],
+      "settings": ["place.manitowish-waters-wisconsin", "place.hastings-minnesota", "place.chicago-illinois", "place.aurora-illinois"],
+      "journeys": [{ "title": "The Dillinger gang", "stops": ["place.manitowish-waters-wisconsin", "place.hastings-minnesota", "place.chicago-illinois", "place.aurora-illinois"] }],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.in-the-deathroom",
       "title": "In the Deathroom",
-      "appearances": [{ "bookID": "stephen-king.everythings-eventual-2002", "position": 5 }]
+      "appearances": [{ "bookID": "stephen-king.everythings-eventual-2002", "position": 5 }],
+      "settingReviewStatus": "completed",
+      "settingNote": "Set in an interrogation room in an unnamed Latin American country, left without a pinned setting."
     },
     {
       "id": "stephen-king.story.the-little-sisters-of-eluria",
       "title": "The Little Sisters of Eluria",
-      "appearances": [{ "bookID": "stephen-king.everythings-eventual-2002", "position": 6 }]
+      "appearances": [{ "bookID": "stephen-king.everythings-eventual-2002", "position": 6 }],
+      "settingReviewStatus": "completeForNow"
     },
     {
       "id": "stephen-king.story.everythings-eventual",
       "title": "Everything’s Eventual",
-      "appearances": [{ "bookID": "stephen-king.everythings-eventual-2002", "position": 7 }]
+      "appearances": [{ "bookID": "stephen-king.everythings-eventual-2002", "position": 7 }],
+      "settingReviewStatus": "completed",
+      "settingNote": "No city or state is named for the story’s events, so it is left without a pinned setting."
     },
     {
       "id": "stephen-king.story.l-t-s-theory-of-pets",
       "title": "L.T.’s Theory of Pets",
-      "appearances": [{ "bookID": "stephen-king.everythings-eventual-2002", "position": 8 }]
+      "appearances": [{ "bookID": "stephen-king.everythings-eventual-2002", "position": 8 }],
+      "settingReviewStatus": "completed",
+      "settingNote": "No town, city or state is named for the story’s events, so it is left without a pinned setting."
     },
     {
       "id": "stephen-king.story.the-road-virus-heads-north",
       "title": "The Road Virus Heads North",
-      "appearances": [{ "bookID": "stephen-king.everythings-eventual-2002", "position": 9 }]
+      "appearances": [{ "bookID": "stephen-king.everythings-eventual-2002", "position": 9 }],
+      "settings": ["place.boston-massachusetts", "place.rosewood-massachusetts", "place.wells-maine", "place.derry-maine"],
+      "journeys": [{ "title": "Richard Kinnell", "stops": ["place.boston-massachusetts", "place.rosewood-massachusetts", "place.wells-maine", "place.derry-maine"] }],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.lunch-at-the-gotham-cafe",
       "title": "Lunch at the Gotham Café",
-      "appearances": [{ "bookID": "stephen-king.everythings-eventual-2002", "position": 10 }]
+      "appearances": [{ "bookID": "stephen-king.everythings-eventual-2002", "position": 10 }],
+      "settings": ["place.midtown-manhattan-new-york"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.that-feeling-you-can-only-say-what-it-is-in-french",
       "title": "That Feeling, You Can Only Say What It Is in French",
-      "appearances": [{ "bookID": "stephen-king.everythings-eventual-2002", "position": 11 }]
+      "appearances": [{ "bookID": "stephen-king.everythings-eventual-2002", "position": 11 }],
+      "settings": ["place.fort-myers-florida", "place.sanibel-island-florida"],
+      "journeys": [{ "title": "Carol and Bill Shelton", "stops": ["place.fort-myers-florida", "place.sanibel-island-florida"] }],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.1408",
       "title": "1408",
-      "appearances": [{ "bookID": "stephen-king.everythings-eventual-2002", "position": 12 }]
+      "appearances": [{ "bookID": "stephen-king.everythings-eventual-2002", "position": 12 }],
+      "settings": ["place.midtown-manhattan-new-york"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.riding-the-bullet",
       "title": "Riding the Bullet",
-      "appearances": [{ "bookID": "stephen-king.everythings-eventual-2002", "position": 13 }]
+      "appearances": [{ "bookID": "stephen-king.everythings-eventual-2002", "position": 13 }],
+      "settings": ["place.orono-maine", "place.newport-maine", "place.lewiston-maine"],
+      "journeys": [{ "title": "Alan Parker", "stops": ["place.orono-maine", "place.newport-maine", "place.lewiston-maine"] }],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.luckey-quarter",
       "title": "Luckey Quarter",
-      "appearances": [{ "bookID": "stephen-king.everythings-eventual-2002", "position": 14 }]
+      "appearances": [{ "bookID": "stephen-king.everythings-eventual-2002", "position": 14 }],
+      "settings": ["place.carson-city-nevada"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.willa",
@@ -6947,6 +8475,18 @@
       "appearances": [{ "bookID": "stephen-king.the-bazaar-of-bad-dreams-2015", "position": 20 }]
     },
     {
+      "id": "stephen-king.story.throttle",
+      "title": "Throttle",
+      "coAuthors": ["Joe Hill"],
+      "appearances": [{ "bookID": "stephen-king.full-throttle-2019", "position": 1 }]
+    },
+    {
+      "id": "stephen-king.story.in-the-tall-grass",
+      "title": "In the Tall Grass",
+      "coAuthors": ["Joe Hill"],
+      "appearances": [{ "bookID": "stephen-king.full-throttle-2019", "position": 12 }]
+    },
+    {
       "id": "stephen-king.story.mr-harrigans-phone",
       "title": "Mr. Harrigan’s Phone",
       "appearances": [{ "bookID": "stephen-king.if-it-bleeds-2020", "position": 1 }]
@@ -7030,259 +8570,373 @@
       "id": "stephen-king.story.carrie",
       "title": "Carrie",
       "year": 1974,
-      "appearances": [{ "bookID": "stephen-king.carrie-1974", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.carrie-1974", "position": 1 }],
+      "settings": ["place.chamberlain-maine"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.salems-lot",
       "title": "’Salem’s Lot",
       "year": 1975,
-      "appearances": [{ "bookID": "stephen-king.salems-lot-1975", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.salems-lot-1975", "position": 1 }],
+      "settings": ["place.jerusalems-lot-maine"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.rage",
       "title": "Rage",
       "year": 1977,
-      "appearances": [{ "bookID": "stephen-king.rage-1977", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.rage-1977", "position": 1 }],
+      "settings": ["place.placerville-maine"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.the-shining",
       "title": "The Shining",
       "year": 1977,
-      "appearances": [{ "bookID": "stephen-king.the-shining-1977", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.the-shining-1977", "position": 1 }],
+      "settings": ["place.overlook-hotel-colorado", "place.boulder-colorado"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.the-stand",
       "title": "The Stand",
       "year": 1978,
-      "appearances": [{ "bookID": "stephen-king.the-stand-1978", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.the-stand-1978", "position": 1 }],
+      "settings": ["place.boulder-colorado", "place.las-vegas-nevada", "place.hemingford-home-nebraska", "place.arnette-texas", "place.stovington-vermont", "place.ogunquit-maine", "place.new-york-city"],
+      "journeys": [
+        { "title": "Stu Redman", "stops": ["place.arnette-texas", "place.atlanta-georgia", "place.stovington-vermont", "place.woodsville-new-hampshire", "place.hemingford-home-nebraska", "place.boulder-colorado", "place.ogunquit-maine"] },
+        { "title": "Larry Underwood", "stops": ["place.new-york-city", "place.ogunquit-maine", "place.stovington-vermont", "place.hemingford-home-nebraska", "place.boulder-colorado", "place.las-vegas-nevada"] },
+        { "title": "Frannie Goldsmith", "stops": ["place.ogunquit-maine", "place.stovington-vermont", "place.hemingford-home-nebraska", "place.boulder-colorado", "place.ogunquit-maine"] },
+        { "title": "Harold Lauder", "stops": ["place.ogunquit-maine", "place.stovington-vermont", "place.hemingford-home-nebraska", "place.boulder-colorado"] },
+        { "title": "Nadine Cross", "stops": ["place.south-barnstead-new-hampshire", "place.ogunquit-maine", "place.stovington-vermont", "place.hemingford-home-nebraska", "place.boulder-colorado", "place.las-vegas-nevada"] },
+        { "title": "Mother Abagail", "stops": ["place.hemingford-home-nebraska", "place.boulder-colorado"] },
+        { "title": "Trashcan Man", "stops": ["place.powtanville-indiana", "place.gary-indiana", "place.sterling-colorado", "place.las-vegas-nevada"] },
+        { "title": "Glen Bateman", "stops": ["place.woodsville-new-hampshire", "place.hemingford-home-nebraska", "place.boulder-colorado", "place.las-vegas-nevada"] },
+        { "title": "Nick Andros", "stops": ["place.shoyo-arkansas", "place.may-oklahoma", "place.hemingford-home-nebraska", "place.boulder-colorado"] },
+        { "title": "Tom Cullen", "stops": ["place.may-oklahoma", "place.hemingford-home-nebraska", "place.boulder-colorado", "place.las-vegas-nevada", "place.boulder-colorado"] }
+      ],
+      "settingReviewStatus": "completeForNow"
     },
     {
       "id": "stephen-king.story.the-long-walk",
       "title": "The Long Walk",
       "year": 1979,
-      "appearances": [{ "bookID": "stephen-king.the-long-walk-1979", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.the-long-walk-1979", "position": 1 }],
+      "settings": ["place.long-walk-start-maine-border", "place.old-town-maine", "place.augusta-maine", "place.lewiston-maine", "place.freeport-maine", "place.portland-maine", "place.kittery-maine", "place.danvers-massachusetts"],
+      "journeys": [{ "title": "The Walk", "stops": ["place.long-walk-start-maine-border", "place.old-town-maine", "place.augusta-maine", "place.lewiston-maine", "place.freeport-maine", "place.portland-maine", "place.kittery-maine", "place.danvers-massachusetts"] }],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.the-dead-zone",
       "title": "The Dead Zone",
       "year": 1979,
-      "appearances": [{ "bookID": "stephen-king.the-dead-zone-1979", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.the-dead-zone-1979", "position": 1 }],
+      "settings": ["place.cleaves-mills-maine", "place.castle-rock-maine", "place.ridgeway-new-hampshire", "place.durham-maine"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.firestarter",
       "title": "Firestarter",
       "year": 1980,
-      "appearances": [{ "bookID": "stephen-king.firestarter-1980", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.firestarter-1980", "position": 1 }],
+      "settings": ["place.hastings-glen-new-york", "place.longmont-virginia", "place.tashmore-vermont", "place.new-york-city"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.roadwork",
       "title": "Roadwork",
       "year": 1981,
-      "appearances": [{ "bookID": "stephen-king.roadwork-1981", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.roadwork-1981", "position": 1 }],
+      "settingReviewStatus": "completed",
+      "settingNote": "An unnamed Midwestern city, 1973–74, with no state given; the text blanks the name. A fan site compares it to Cleveland or Dayton, but the book doesn’t confirm that. Dawes works at a Blue Ribbon Laundry, the same name as in The Mangler."
     },
     {
       "id": "stephen-king.story.cujo",
       "title": "Cujo",
       "year": 1981,
-      "appearances": [{ "bookID": "stephen-king.cujo-1981", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.cujo-1981", "position": 1 }],
+      "settings": ["place.castle-rock-maine"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.danse-macabre",
       "title": "Danse Macabre",
       "year": 1981,
-      "appearances": [{ "bookID": "stephen-king.danse-macabre-1981", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.danse-macabre-1981", "position": 1 }],
+      "settingReviewStatus": "completed",
+      "settingNote": "Nonfiction survey of horror in books, film, TV and radio. Nothing happens on the page that can be pinned."
     },
     {
       "id": "stephen-king.story.the-dark-tower-i-the-gunslinger",
       "title": "The Dark Tower I: The Gunslinger",
       "year": 1982,
-      "appearances": [{ "bookID": "stephen-king.the-dark-tower-i-the-gunslinger-1982", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.the-dark-tower-i-the-gunslinger-1982", "position": 1 }],
+      "settingReviewStatus": "completeForNow",
+      "settingNote": "Set in Mid-World. Jake’s life in 1970s New York is only remembered, not shown as it happens."
     },
     {
       "id": "stephen-king.story.the-running-man",
       "title": "The Running Man",
       "year": 1982,
-      "appearances": [{ "bookID": "stephen-king.the-running-man-1982", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.the-running-man-1982", "position": 1 }],
+      "settings": ["place.co-op-city-michigan", "place.new-york-city", "place.boston-massachusetts", "place.manchester-new-hampshire", "place.portland-maine", "place.derry-maine"],
+      "journeys": [{ "title": "Ben Richards", "stops": ["place.co-op-city-michigan", "place.new-york-city", "place.boston-massachusetts", "place.manchester-new-hampshire", "place.portland-maine", "place.derry-maine", "place.co-op-city-michigan"] }],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.christine",
       "title": "Christine",
       "year": 1983,
-      "appearances": [{ "bookID": "stephen-king.christine-1983", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.christine-1983", "position": 1 }],
+      "settings": ["place.libertyville-pennsylvania"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.pet-sematary",
       "title": "Pet Sematary",
       "year": 1983,
-      "appearances": [{ "bookID": "stephen-king.pet-sematary-1983", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.pet-sematary-1983", "position": 1 }],
+      "settings": ["place.ludlow-maine", "place.orono-maine"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.cycle-of-the-werewolf",
       "title": "Cycle of the Werewolf",
       "year": 1983,
-      "appearances": [{ "bookID": "stephen-king.cycle-of-the-werewolf-1983", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.cycle-of-the-werewolf-1983", "position": 1 }],
+      "settings": ["place.tarkers-mills-maine", "place.portland-maine"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.the-talisman",
       "title": "The Talisman",
       "year": 1984,
-      "appearances": [{ "bookID": "stephen-king.the-talisman-1984", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.the-talisman-1984", "position": 1 }],
+      "settings": ["place.arcadia-beach-new-hampshire", "place.oatley-new-york", "place.angola-new-york", "place.buckeye-mall-zanesville-ohio", "place.muncie-indiana", "place.cammack-indiana", "place.sunlight-home-indiana", "place.thayer-school-springfield-illinois", "place.point-venuti-california"],
+      "journeys": [{ "title": "Jack Sawyer", "stops": ["place.arcadia-beach-new-hampshire", "place.oatley-new-york", "place.angola-new-york", "place.buckeye-mall-zanesville-ohio", "place.muncie-indiana", "place.cammack-indiana", "place.sunlight-home-indiana", "place.thayer-school-springfield-illinois", "place.point-venuti-california", "place.arcadia-beach-new-hampshire"] }],
+      "settingReviewStatus": "completeForNow"
     },
     {
       "id": "stephen-king.story.thinner",
       "title": "Thinner",
       "year": 1984,
-      "appearances": [{ "bookID": "stephen-king.thinner-1984", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.thinner-1984", "position": 1 }],
+      "settings": ["place.fairview-connecticut", "place.old-orchard-beach-maine", "place.bangor-maine", "place.bar-harbor-maine"],
+      "journeys": [{ "title": "Billy Halleck", "stops": ["place.fairview-connecticut", "place.old-orchard-beach-maine", "place.bangor-maine", "place.bar-harbor-maine", "place.bangor-maine", "place.fairview-connecticut"] }],
+      "settingReviewStatus": "completeForNow"
     },
     {
       "id": "stephen-king.story.eyes-of-the-dragon",
       "title": "Eyes of the Dragon",
       "year": 1984,
-      "appearances": [{ "bookID": "stephen-king.eyes-of-the-dragon-1984", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.eyes-of-the-dragon-1984", "position": 1 }],
+      "settingReviewStatus": "completeForNow"
     },
     {
       "id": "stephen-king.story.it",
       "title": "IT",
       "year": 1986,
-      "appearances": [{ "bookID": "stephen-king.it-1986", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.it-1986", "position": 1 }],
+      "settings": ["place.derry-maine", "place.chicago-illinois", "place.hemingford-home-nebraska", "place.new-york-city", "place.atlanta-georgia", "place.los-angeles-california", "place.london-england"],
+      "journeys": [
+        { "title": "Bill Denbrough", "stops": ["place.london-england", "place.derry-maine"] },
+        { "title": "Beverly Marsh", "stops": ["place.chicago-illinois", "place.derry-maine"] },
+        { "title": "Ben Hanscom", "stops": ["place.hemingford-home-nebraska", "place.derry-maine"] },
+        { "title": "Eddie Kaspbrak", "stops": ["place.new-york-city", "place.derry-maine"] },
+        { "title": "Richie Tozier", "stops": ["place.los-angeles-california", "place.derry-maine"] }
+      ],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.the-dark-tower-ii-the-drawing-of-the-three",
       "title": "The Dark Tower II: The Drawing of the Three",
       "year": 1987,
-      "appearances": [{ "bookID": "stephen-king.the-dark-tower-ii-the-drawing-of-the-three-1987", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.the-dark-tower-ii-the-drawing-of-the-three-1987", "position": 1 }],
+      "settings": ["place.new-york-city", "place.jfk-airport-new-york", "place.christopher-street-station-new-york"],
+      "settingReviewStatus": "completeForNow",
+      "settingNote": "Earth places only. Roland’s beach and the doors are in Mid-World, which is not entered yet. Balazar’s bar (the Leaning Tower) and Jack Mort’s scenes name no street, so they use the city pin. Eddie’s Nassau trip is remembered, not shown."
     },
     {
       "id": "stephen-king.story.misery",
       "title": "Misery",
       "year": 1987,
-      "appearances": [{ "bookID": "stephen-king.misery-1987", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.misery-1987", "position": 1 }],
+      "settings": ["place.sidewinder-colorado", "place.boulder-colorado", "place.new-york-city"],
+      "journeys": [{ "title": "Paul Sheldon", "stops": ["place.boulder-colorado", "place.sidewinder-colorado", "place.new-york-city"] }],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.the-tommyknockers",
       "title": "The Tommyknockers",
       "year": 1987,
-      "appearances": [{ "bookID": "stephen-king.the-tommyknockers-1987", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.the-tommyknockers-1987", "position": 1 }],
+      "settings": ["place.haven-maine", "place.derry-maine", "place.boston-massachusetts", "place.arcadia-beach-new-hampshire"],
+      "journeys": [{ "title": "Jim Gardener", "stops": ["place.boston-massachusetts", "place.arcadia-beach-new-hampshire", "place.haven-maine"] }],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.nightmares-in-the-sky",
       "title": "Nightmares in the Sky",
       "year": 1988,
-      "appearances": [{ "bookID": "stephen-king.nightmares-in-the-sky-1988", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.nightmares-in-the-sky-1988", "position": 1 }],
+      "settingReviewStatus": "completed",
+      "settingNote": "A photo book of gargoyles and grotesques with an introduction by King. It has no story, so nothing happens on the page that can be pinned."
     },
     {
       "id": "stephen-king.story.the-dark-half",
       "title": "The Dark Half",
       "year": 1989,
-      "appearances": [{ "bookID": "stephen-king.the-dark-half-1989", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.the-dark-half-1989", "position": 1 }],
+      "settings": ["place.ludlow-maine", "place.castle-rock-maine", "place.new-york-city", "place.washington-dc"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.needful-things",
       "title": "Needful Things",
       "year": 1991,
-      "appearances": [{ "bookID": "stephen-king.needful-things-1991", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.needful-things-1991", "position": 1 }],
+      "settings": ["place.castle-rock-maine", "place.junction-city-iowa"],
+      "journeys": [{ "title": "Leland Gaunt", "stops": ["place.castle-rock-maine", "place.junction-city-iowa"] }],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.the-dark-tower-iii-the-waste-lands",
       "title": "The Dark Tower III: The Waste Lands",
       "year": 1991,
-      "appearances": [{ "bookID": "stephen-king.the-dark-tower-iii-the-waste-lands-1991", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.the-dark-tower-iii-the-waste-lands-1991", "position": 1 }],
+      "settings": ["place.midtown-manhattan-new-york", "place.dutch-hill-brooklyn-new-york"],
+      "settingReviewStatus": "completeForNow",
+      "settingNote": "Earth places only. Most of the book is in Mid-World, which is not entered yet. Jake’s Earth scenes are in 1977 New York."
     },
     {
       "id": "stephen-king.story.dolores-claiborne",
       "title": "Dolores Claiborne",
       "year": 1992,
-      "appearances": [{ "bookID": "stephen-king.dolores-claiborne-1992", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.dolores-claiborne-1992", "position": 1 }],
+      "settings": ["place.little-tall-island-maine"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.geralds-game",
       "title": "Gerald’s Game",
       "year": 1992,
-      "appearances": [{ "bookID": "stephen-king.geralds-game-1992", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.geralds-game-1992", "position": 1 }],
+      "settings": ["place.kashwakamak-lake-maine", "place.portland-maine"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.insomnia",
       "title": "Insomnia",
       "year": 1994,
-      "appearances": [{ "bookID": "stephen-king.insomnia-1994", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.insomnia-1994", "position": 1 }],
+      "settings": ["place.derry-maine"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.rose-madder",
       "title": "Rose Madder",
       "year": 1995,
-      "appearances": [{ "bookID": "stephen-king.rose-madder-1995", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.rose-madder-1995", "position": 1 }],
+      "settingReviewStatus": "completed",
+      "settingNote": "Rosie’s hometown and the Midwestern city she flees to are never named, so neither has a pin. The painting world is not on Earth and is not entered."
     },
     {
       "id": "stephen-king.story.desperation",
       "title": "Desperation",
       "year": 1996,
-      "appearances": [{ "bookID": "stephen-king.desperation-1996", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.desperation-1996", "position": 1 }],
+      "settings": ["place.desperation-nevada"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.the-regulators",
       "title": "The Regulators",
       "year": 1996,
-      "appearances": [{ "bookID": "stephen-king.the-regulators-1996", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.the-regulators-1996", "position": 1 }],
+      "settings": ["place.wentworth-ohio"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.the-green-mile",
       "title": "The Green Mile",
       "year": 1996,
-      "appearances": [{ "bookID": "stephen-king.the-green-mile-1996", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.the-green-mile-1996", "position": 1 }],
+      "settings": ["place.cold-mountain-penitentiary-louisiana"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.the-dark-tower-iv-wizard-and-glass",
       "title": "The Dark Tower IV: Wizard and Glass",
       "year": 1997,
-      "appearances": [{ "bookID": "stephen-king.the-dark-tower-iv-wizard-and-glass-1997", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.the-dark-tower-iv-wizard-and-glass-1997", "position": 1 }],
+      "settings": ["place.topeka-kansas"],
+      "settingReviewStatus": "completeForNow",
+      "settingNote": "Earth places only. The Mejis flashback (Hambry) is in Mid-World, which is not entered yet. The Topeka frame story is the superflu-ravaged Kansas of The Stand."
     },
     {
       "id": "stephen-king.story.bag-of-bones",
       "title": "Bag of Bones",
       "year": 1998,
-      "appearances": [{ "bookID": "stephen-king.bag-of-bones-1998", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.bag-of-bones-1998", "position": 1 }],
+      "settings": ["place.dark-score-lake-maine", "place.derry-maine", "place.key-largo-florida"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.the-girl-who-loved-tom-gordon",
       "title": "The Girl Who Loved Tom Gordon",
       "year": 1999,
-      "appearances": [{ "bookID": "stephen-king.the-girl-who-loved-tom-gordon-1999", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.the-girl-who-loved-tom-gordon-1999", "position": 1 }],
+      "settings": ["place.white-mountain-national-forest-new-hampshire", "place.sanford-maine"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.storm-of-the-century",
       "title": "Storm of the Century",
       "year": 1999,
-      "appearances": [{ "bookID": "stephen-king.storm-of-the-century-1999", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.storm-of-the-century-1999", "position": 1 }],
+      "settings": ["place.little-tall-island-maine"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.on-writing",
       "title": "On Writing",
       "year": 2000,
-      "appearances": [{ "bookID": "stephen-king.on-writing-2000", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.on-writing-2000", "position": 1 }],
+      "settingReviewStatus": "completed",
+      "settingNote": "A memoir and writing guide, left without a pinned setting."
     },
     {
       "id": "stephen-king.story.secret-windows",
       "title": "Secret Windows",
       "year": 2000,
-      "appearances": [{ "bookID": "stephen-king.secret-windows-2000", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.secret-windows-2000", "position": 1 }],
+      "settingReviewStatus": "completed",
+      "settingNote": "A nonfiction collection of writings on the craft of writing, left without a pinned setting."
     },
     {
       "id": "stephen-king.story.dreamcatcher",
       "title": "Dreamcatcher",
       "year": 2001,
-      "appearances": [{ "bookID": "stephen-king.dreamcatcher-2001", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.dreamcatcher-2001", "position": 1 }],
+      "settings": ["place.jefferson-tract-maine", "place.derry-maine", "place.quabbin-reservoir-massachusetts"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.black-house",
       "title": "Black House",
       "year": 2001,
-      "appearances": [{ "bookID": "stephen-king.black-house-2001", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.black-house-2001", "position": 1 }],
+      "settings": ["place.french-landing-wisconsin", "place.tamarack-wisconsin", "place.arden-wisconsin"],
+      "settingReviewStatus": "completeForNow"
     },
     {
       "id": "stephen-king.story.from-a-buick-8",
       "title": "From a Buick 8",
       "year": 2002,
-      "appearances": [{ "bookID": "stephen-king.from-a-buick-8-2002", "position": 1 }]
+      "appearances": [{ "bookID": "stephen-king.from-a-buick-8-2002", "position": 1 }],
+      "settings": ["place.statler-pennsylvania"],
+      "settingReviewStatus": "completed"
     },
     {
       "id": "stephen-king.story.the-dark-tower-v-the-wolves-of-the-calla",
@@ -7487,6 +9141,12 @@
       "title": "Other Worlds Than These",
       "year": 2026,
       "appearances": [{ "bookID": "stephen-king.other-worlds-than-these-2026", "position": 1 }]
+    },
+    {
+      "id": "stephen-king.story.the-rock-and-roll-dead-zone",
+      "title": "The Rock and Roll Dead Zone",
+      "year": 2013,
+      "appearances": [{ "bookID": "stephen-king.hard-listening-2013", "position": 1 }]
     }
   ]
 }
